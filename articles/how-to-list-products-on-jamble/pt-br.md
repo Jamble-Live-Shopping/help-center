@@ -62,6 +62,16 @@ Toque em uma linha, como **Condição** ou **Perfil de envio**, para escolher ou
 
 O perfil de envio informa o peso e o tamanho do pacote e define o frete que o comprador paga. Com **Automático**, o app mostra entre parênteses o peso e o tamanho usados para o tipo de item. Você pode escolher **Automático**, **Informar peso e tamanho** ou um dos seus perfis personalizados. Pense no item já embalado. Veja [Escolher um Perfil de Envio](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288104).
 
+## Códigos fiscais (opcional)
+
+No fim do formulário ficam três campos opcionais, úteis se você emite nota fiscal:
+
+- **NCM**: o código fiscal do produto. Ele fica em **Automático**, que usa o código da categoria. Toque para buscar outro código na tabela oficial
+- **SKU**: o seu código interno do produto. Ele aparece como código do produto na nota fiscal
+- **Código de barras (EAN/GTIN)**: os números abaixo do código de barras da embalagem
+
+Se você deixar em branco, o anúncio é salvo normalmente.
+
 ## Antes de salvar
 
 Confira:

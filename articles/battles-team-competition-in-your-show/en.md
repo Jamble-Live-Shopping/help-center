@@ -37,7 +37,7 @@ The point rules and rewards show in the app itself, under **Exibir regras de bat
 
 With the live on air, open the live's promotions and tap **Iniciar batalha** (Start battle). The app shows the duration and the prize before you confirm.
 
-Start it when you still have plenty of selling time ahead. If the live ends first, the Battle ends with it and viewers may not get their rewards.
+Start it when you still have plenty of selling time ahead.
 
 ### Step 2: your audience joins the teams
 
@@ -56,6 +56,8 @@ Run the live as usual: pin products, start sales, and talk to the chat. Every pa
 When time runs out, the Battle ends and the winning team is announced. Each viewer sees the result and their position. Those who won a reward tap **Reivindicar** (Claim) to get the coupon.
 
 To end the Battle before time is up, open the live's promotions and tap **Encerrar batalha** (End battle).
+
+To end the live, end the Battle first. If you tap **Encerrar Live** (End live) while a Battle is running, the app shows **Batalha em andamento** (Battle in progress) and asks you to end the Battle first. The team in the lead wins right away and gets the rewards.
 
 ## Rewards
 

@@ -63,7 +63,7 @@ Com a importação por CSV, você cria muitos produtos de uma vez. Você escolhe
 1. Clique no **+** e depois em **Importar CSV**.
 2. Em **Onde você quer vender?**, escolha **Marketplace** ou uma das suas lives agendadas.
 3. Clique em **Baixar Modelo XLSX** e abra o modelo no Excel ou em outro programa de planilhas.
-4. Escolha a aba da categoria dos seus produtos e preencha uma linha por produto.
+4. Escolha a aba da categoria dos seus produtos e preencha uma linha por produto. As colunas **SKU**, **Código de barras (EAN/GTIN)** e **NCM** são opcionais.
 5. Salve o arquivo no formato **CSV**.
 6. Volte ao Seller Hub e envie o arquivo.
 

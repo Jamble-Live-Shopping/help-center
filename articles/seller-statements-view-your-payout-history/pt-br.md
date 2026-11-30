@@ -44,6 +44,8 @@ Toque em um saque para abrir **Detalhes do saque**. A tela mostra cada venda inc
 
 Use essa tela para conferir exatamente quais vendas entraram em cada saque.
 
+No Seller Hub, em **Carteira**, clique em **Ver detalhes do saque**. Cada venda mostra o **Valor**, a **Taxa de antecipação** quando houver e o **Total** que entrou no saque. Assim você entende por que uma venda paga com cartão rendeu um pouco menos. Veja [Recebimento Antecipado](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588903).
+
 ## Status dos saques
 
 - **Criado:** a solicitação foi recebida

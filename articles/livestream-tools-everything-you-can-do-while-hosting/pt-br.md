@@ -76,6 +76,8 @@ Quando a venda termina, o produto vai para **Vendido** ou **Não vendido**. Se a
 
 Se o comprador vencedor não pagar a tempo, a venda é cancelada e você pode reprisar o item.
 
+Se você sair do app durante a live, a câmera e o microfone pausam até você voltar. A live continua no ar, mas a audiência não vê nem ouve você nesse tempo.
+
 Se uma venda parecer travada em **Finalizando...**, abra o menu da live e toque em **Está preso? Desbloqueie!**.
 
 ## Menu da live
@@ -83,7 +85,7 @@ Se uma venda parecer travada em **Finalizando...**, abra o menu da live e toque 
 Toque no menu da live para ver as opções. Elas mudam conforme o momento da live:
 - **Encerrar Live**: termina a transmissão
 - **Configurações da Live**: ajustes de áudio, como a redução de ruído, e de câmera
-- **Iniciar Batalha**, **Batalha pronta** ou **Próxima batalha**: mostra quando você pode fazer sua batalha
+- **Promoções**: as promoções de frete e as Batalhas desta live, incluindo a **Batalha semanal** grátis. É por aqui que você inicia e encerra uma promoção ou uma Batalha
 - **Está preso? Desbloqueie!**: aparece quando há uma venda em andamento e destrava uma venda parada
 - **Compartilhar**: envia o link da live
 - **Como receber?**: explica como você recebe pelas vendas
@@ -94,6 +96,7 @@ Toque no menu da live para ver as opções. Elas mudam conforme o momento da liv
 - **Live Duo**: convide alguém para aparecer na sua transmissão. Veja [Convidar um co-host (Live Duo)](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288117)
 - **Raid**: ao encerrar, envie seus espectadores para a live de outro vendedor. Veja [Fazer um raid na live de outro vendedor](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288118)
 - **Dois dispositivos**: use um segundo celular, ou o computador pelo Seller Hub, como controle remoto. Veja [Usar dois dispositivos durante a live](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288120)
+- **Promoções**: desconto no frete e Battles com prêmio, pagos com seus créditos Marketing. Veja [Promoções: frete com desconto e battles nas suas lives](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/18669885)
 - **Batalhas**: uma competição por times dentro da sua live. Veja [Batalhas na sua live](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288121)
 - **Chat e moderação**: excluir mensagens, bloquear espectadores e escolher moderadores. Veja [Chat e moderação na sua live](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288119)
 

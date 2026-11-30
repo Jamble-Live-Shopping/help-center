@@ -28,14 +28,15 @@ Another way: tap a viewer's name in the chat and choose **Convidar como convidad
 
 ## Step 2: the guest accepts
 
-The guest sees the **Live Duo** screen with the invite.
+The guest sees the invite with the message **(your name) convidou você para participar da live** ((your name) invited you to join the show).
 
-![Live Duo screen seen by the guest with the invite message and the Accept and Join and Don't Join buttons](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/invite-a-co-host-live-duo__guest-invite-modal__en__v4.png)
+![Invite seen by the guest with the seller's photo, the invite message and the Go live, Not now and Decline invitation buttons](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/invite-a-co-host-live-duo__guest-invite-modal__en__v5.png)
 
-- To join, they tap **Aceitar e participar** (Accept and join; on Android, **Aceitar e Entrar**). If the app doesn't have camera and microphone access yet, it asks for permission first
-- To decline, they tap **Não participe** (Don't join; on Android, **Depois**)
+- To join, they tap **Entrar ao vivo** (Go live). If the app doesn't have camera and microphone access yet, it asks for permission first
+- To decide later, they tap **Agora não** (Not now). The screen closes without declining the invite
+- To decline, they tap **Recusar convite** (Decline invitation)
 
-If the invite isn't accepted within a few minutes, it lapses and you can invite again.
+Only one invite waits for a reply at a time. If you invite someone else, the previous invite is cancelled. On Android, if you invite the same person again, the app shows **Convite já enviado. Aguardando resposta.** (Invite already sent. Waiting for a reply.)
 
 ## Step 3: live together
 

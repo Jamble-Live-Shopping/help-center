@@ -37,6 +37,15 @@ The seller picks the sale type for each product:
 
 The highest offer when time runs out wins. After you win, you have a few minutes to pay, by card or Pix. See all the details in [How to purchase?](https://intercom.help/jamble-bb4bea116bbe/en/articles/10870621).
 
+## Shipping promotions
+
+Some sellers run a shipping promotion in their live. When it starts, the live shows a badge with the discount and the **Economize no frete** (Save on shipping) notice, with the spots still left.
+
+- Tap the promotion to see the discount, the limit per person and the spots
+- You don't need to turn anything on: on purchases you make after the promotion starts, the discount shows at checkout and is confirmed with the payment
+- Spots are limited. Once you use the promotion for the first time, your spot is kept for your next purchases in the same live, up to your limit
+- If the seller ends the promotion, discounts already in your checkout stay valid
+
 ## Items that can be opened in the live
 
 For products such as card packs, the app asks you, after payment, whether you allow the seller to open the item in the live. The app shows what changes when the item is opened before you choose. If you do not answer, the item stays sealed and is shipped that way.
