@@ -62,6 +62,16 @@ Tap a row, such as **Condição** (condition) or **Perfil de envio** (shipping p
 
 The shipping profile tells Jamble the package's weight and size and sets the shipping the buyer pays. With **Automático**, the app shows in parentheses the weight and size used for the item type. You can choose **Automático**, **Informar peso e tamanho** or one of your custom profiles. Think about the item once packed. See [Choose a Shipping Profile](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288104).
 
+## Tax codes (optional)
+
+At the end of the form there are three optional fields, useful if you issue a nota fiscal (invoice):
+
+- **NCM**: the product's tax code. It stays on **Automático** (Automatic), which uses the category's code. Tap it to search for another code in the official table
+- **SKU**: your own internal product code. It shows as the product code on the nota fiscal
+- **Código de barras (EAN/GTIN)** (Barcode): the digits under the barcode on the packaging
+
+If you leave them blank, the listing saves as usual.
+
 ## Before saving
 
 Check that:

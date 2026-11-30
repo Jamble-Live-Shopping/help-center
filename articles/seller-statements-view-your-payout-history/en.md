@@ -44,6 +44,8 @@ Tap a withdrawal to open **Detalhes do saque** (payout details). The screen show
 
 Use this screen to check exactly which sales went into each withdrawal.
 
+In the Seller Hub, under **Carteira** (Wallet), click **Ver detalhes do saque** (See payout details). Each sale shows the **Valor** (Amount), the **Taxa de antecipação** (Early payout fee) when there is one, and the **Total** that went into the withdrawal. This explains why a sale paid by card brought in a little less. See [Early payout](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588903).
+
 ## Withdrawal statuses
 
 - **Criado** (created): the request was received

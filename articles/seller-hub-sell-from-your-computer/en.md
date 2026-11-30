@@ -65,7 +65,7 @@ With the CSV import, you create many products at once. You choose where they go:
 1. Click the **+**, then **Importar CSV**.
 2. Under **Onde você quer vender?** (where do you want to sell), pick **Marketplace** or one of your scheduled lives.
 3. Click **Baixar Modelo XLSX** (download the template) and open it in Excel or another spreadsheet program.
-4. Pick the tab for your products' category and fill in one row per product.
+4. Pick the tab for your products' category and fill in one row per product. The **SKU**, **Código de barras (EAN/GTIN)** (Barcode) and **NCM** columns are optional.
 5. Save the file as **CSV**.
 6. Go back to the Seller Hub and upload the file.
 

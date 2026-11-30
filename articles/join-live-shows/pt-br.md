@@ -37,6 +37,15 @@ O vendedor escolhe o tipo de venda de cada produto:
 
 Vence quem tiver a maior oferta quando o tempo acabar. Depois de ganhar, você tem alguns minutos para pagar, no cartão ou no Pix. Veja todos os detalhes em [Como Comprar?](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/10870621).
 
+## Promoções de frete
+
+Alguns vendedores fazem uma promoção de frete na live. Quando ela começa, a live mostra um selo com o desconto e o aviso **Economize no frete**, com as vagas que ainda restam.
+
+- Toque na promoção para ver o desconto, o limite por pessoa e as vagas
+- Você não precisa ativar nada: nas compras que você fizer depois do início da promoção, o desconto aparece no checkout e é confirmado com o pagamento
+- As vagas são limitadas. Quando você usa a promoção pela primeira vez, a sua vaga fica garantida para as próximas compras na mesma live, até o seu limite
+- Se o vendedor encerrar a promoção, os descontos que já estavam no seu checkout continuam valendo
+
 ## Itens que podem ser abertos na live
 
 Em produtos como pacotes de cartas, o app pergunta, depois do pagamento, se você permite que o vendedor abra o item na live. O app mostra o que muda quando o item é aberto antes de você escolher. Se você não responder, o item fica lacrado e é enviado assim.

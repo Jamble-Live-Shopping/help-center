@@ -55,23 +55,25 @@ mockup_plan:
           - "Invite for a Duo"
           - "Invite your friend"
     - name: guest-invite-modal
-      purpose: "Guest-side Live Duo modal with image_video icon, the dynamic 'You have been invited to join (seller) as a guest!' line, and Accept and Join + Don't Join buttons."
+      purpose: "Guest-side invitation panel (iOS 5.11.2): seller avatar with the video.fill SF Symbol badge, the dynamic '(seller) invited you to join the show' title, the camera and mic line, and Go live + Not now + Decline invitation buttons."
       source: ios_required
       review_checks:
         - icons_match_ios_source
         - labels_match_xcstrings
         - no_invented_ui_state
       required_icons:
-        - image_video
+        - video.fill
       html_must_contain:
         pt-br:
-          - "Live Duo"
-          - "Aceitar e participar"
-          - "Não participe"
+          - "convidou você para participar da live"
+          - "Entrar ao vivo"
+          - "Agora não"
+          - "Recusar convite"
         en:
-          - "Live Duo"
-          - "Accept and Join"
-          - "Don't Join"
+          - "invited you to join the show"
+          - "Go live"
+          - "Not now"
+          - "Decline invitation"
     - name: remove-guest-alert
       purpose: "Native iOS UIAlertController titled 'Remove (username) From Live Duo?' with stacked Cancel + Remove (destructive) actions. Text-only by iOS source: no glyph, no image, no icon class."
       source: ios_required
@@ -95,7 +97,7 @@ mockup_plan:
 
 icons_required:
   - icon-camera-add
-  - image_video
+  - video.fill
 
 icons_fallback_feather: false
 

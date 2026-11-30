@@ -37,7 +37,7 @@ As regras de pontos e as recompensas aparecem no próprio app, em **Exibir regra
 
 Com a live no ar, abra as promoções da live e toque em **Iniciar batalha**. O app mostra a duração e o prêmio antes de você confirmar.
 
-Inicie quando você ainda tiver bastante tempo de venda pela frente. Se a live acabar antes, a Batalha termina junto e os espectadores podem não receber as recompensas.
+Inicie quando você ainda tiver bastante tempo de venda pela frente.
 
 ### Passo 2: sua audiência entra nos times
 
@@ -56,6 +56,8 @@ Siga a live normalmente: fixe produtos, inicie vendas e converse com o chat. Cad
 Quando o tempo acaba, a Batalha termina e o time vencedor é anunciado. Cada espectador vê o resultado e a sua posição. Quem ganhou recompensa toca em **Reivindicar** para pegar o cupom.
 
 Para encerrar a Batalha antes do tempo, abra as promoções da live e toque em **Encerrar batalha**.
+
+Para encerrar a live, encerre a Batalha primeiro. Se você tocar em **Encerrar Live** com uma Batalha em andamento, o app mostra **Batalha em andamento** e pede para encerrar a Batalha antes. O time que estiver na frente vence na hora e recebe as recompensas.
 
 ## Recompensas
 

@@ -28,14 +28,15 @@ Outro caminho: toque no nome de um espectador no chat e escolha **Convidar como 
 
 ## Passo 2: o convidado aceita
 
-O convidado vê a tela **Live Duo** com o convite.
+O convidado vê o convite com a mensagem **(seu nome) convidou você para participar da live**.
 
-![Tela Live Duo vista pelo convidado com a mensagem de convite e os botões Aceitar e participar e Não participe](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/invite-a-co-host-live-duo__guest-invite-modal__pt-br__v4.png)
+![Convite visto pelo convidado com a foto do vendedor, a mensagem de convite e os botões Entrar ao vivo, Agora não e Recusar convite](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/invite-a-co-host-live-duo__guest-invite-modal__pt-br__v5.png)
 
-- Para entrar, ele toca em **Aceitar e participar** (no Android, **Aceitar e Entrar**). Se o app ainda não tiver acesso à câmera e ao microfone, ele pede a permissão antes
-- Para recusar, ele toca em **Não participe** (no Android, **Depois**)
+- Para entrar, ele toca em **Entrar ao vivo**. Se o app ainda não tiver acesso à câmera e ao microfone, ele pede a permissão antes
+- Para decidir depois, ele toca em **Agora não**. A tela fecha sem recusar o convite
+- Para recusar, ele toca em **Recusar convite**
 
-Se o convite não for aceito em alguns minutos, ele expira e você pode convidar de novo.
+Só existe um convite esperando resposta por vez. Se você convidar outra pessoa, o convite anterior é cancelado. No Android, ao convidar de novo a mesma pessoa, o app avisa **Convite já enviado. Aguardando resposta.**
 
 ## Passo 3: ao vivo juntos
 

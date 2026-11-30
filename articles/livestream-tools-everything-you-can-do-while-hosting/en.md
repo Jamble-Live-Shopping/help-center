@@ -76,6 +76,8 @@ When the sale ends, the product moves to **Vendido** (Sold) or **Não vendido** 
 
 If the winning buyer doesn't pay in time, the sale is cancelled and you can rerun the item.
 
+If you leave the app during the live, your camera and microphone pause until you come back. The live stays on air, but your audience can't see or hear you in the meantime.
+
 If a sale looks stuck on **Finalizando...** (Finishing...), open the live menu and tap **Está preso? Desbloqueie!** (Stuck? Unlock!).
 
 ## Live menu
@@ -83,7 +85,7 @@ If a sale looks stuck on **Finalizando...** (Finishing...), open the live menu a
 Tap the live menu to see the options. They change depending on the moment of the live:
 - **Encerrar Live** (End live): ends the broadcast
 - **Configurações da Live** (Live settings): audio settings, such as noise reduction, and camera settings
-- **Iniciar Batalha**, **Batalha pronta**, or **Próxima batalha** (Start battle, Battle ready, or Next battle): shows when you can run your battle
+- **Promoções** (Promotions): this live's shipping promotions and Battles, including the free **Batalha semanal** (Weekly battle). This is where you start and end a promotion or a Battle
 - **Está preso? Desbloqueie!** (Stuck? Unlock!): shows while a sale is running and unlocks a stuck sale
 - **Compartilhar** (Share): sends the live link
 - **Como receber?** (How to get paid?): explains how you get paid for your sales
@@ -94,6 +96,7 @@ Tap the live menu to see the options. They change depending on the moment of the
 - **Live Duo**: invite someone to appear in your broadcast. See [Invite a co-host (Live Duo)](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288117)
 - **Raid**: when you end, send your viewers to another seller's live. See [Raid another seller's live](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288118)
 - **Two devices**: use a second phone, or your computer through the Seller Hub, as a remote control. See [Use two devices during your live](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288120)
+- **Promotions**: shipping discounts and Battles with a prize, paid with your Marketing credits. See [Promotions: shipping discounts and battles in your lives](https://intercom.help/jamble-bb4bea116bbe/en/articles/18669885)
 - **Battles**: a team competition inside your live. See [Battles in your live](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288121)
 - **Chat and moderation**: delete messages, block viewers, and choose moderators. See [Chat and moderation in your live](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288119)
 
