@@ -71,7 +71,7 @@ Confirming doesn't start the promotion: it stays **Não iniciada** (Not started)
 
 ### Step 4: start it during the live
 
-While you're live, open the live's promotions and tap **Iniciar promoção** (Start promotion) for shipping or **Iniciar battle** (Start battle).
+While you're live, open the live's promotions and tap **Iniciar promoção** (Start promotion) for shipping or **Iniciar batalha** (Start battle).
 
 - **Shipping:** the discount applies to purchases made from that moment on. Earlier purchases don't get the discount
 - **Battle:** it starts right away and lasts the chosen time, or until the live ends
@@ -96,7 +96,7 @@ Everything shows in Carteira (Wallet) > Histórico (History).
 From 11/30 to 12/04, Jamble gives you **3% of your live sales** (product value, shipping not included) as credits in your Marketing balance. Jamble pays for it, nothing comes out of your sales and your fee stays the same.
 
 - It applies to live sales confirmed during this period. Shop (Loja) sales don't count
-- The credit arrives when the live's sales are confirmed, one credit per live
+- The credit arrives when the live's sales are confirmed
 - In History, it shows with the live's name
 - You don't need to turn anything on
 - **Heads up:** what counts is when you confirm your sales. Went live on Friday? Confirm before midnight (11:59 PM on 12/04)
@@ -114,7 +114,7 @@ From 11/30 to 12/04, Jamble gives you **3% of your live sales** (product value, 
 
 **Can I withdraw my Marketing balance?** No. Credits can only be used for promotions in your lives.
 
-**Do I still get the free weekly battle?** Yes. The weekly battle offered by Jamble continues. With the Marketing balance you can run extra battles with the prize you choose. See [Battles in your live](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288121).
+**Do I still get the free weekly battle?** Yes. The **Batalha semanal** (Weekly battle) offered by Jamble continues and shows in the live's promotions. With the Marketing balance you can run extra battles with the prize you choose. See [Battles in your live](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288121).
 
 **Can I cancel a promotion?** Before it starts, yes, and the amount goes back to your credits. Once started, you can only end it, and what wasn't used comes back when it ends.
 

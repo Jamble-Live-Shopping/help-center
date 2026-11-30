@@ -71,7 +71,7 @@ Confirmar não inicia a promoção: ela fica **Não iniciada** até você inicia
 
 ### Passo 4: iniciar durante a live
 
-Com a live no ar, abra as promoções da live e toque em **Iniciar promoção** (frete) ou **Iniciar battle**.
+Com a live no ar, abra as promoções da live e toque em **Iniciar promoção** (frete) ou **Iniciar batalha**.
 
 - **Frete:** o desconto vale pras compras feitas a partir desse momento. Compras anteriores não recebem o desconto
 - **Battle:** começa na hora e dura o tempo escolhido, ou até o fim da live
@@ -96,7 +96,7 @@ Tudo aparece em Carteira > Histórico.
 De 30/11 a 04/12, a Jamble te dá de presente **3% das suas vendas em live** (valor dos produtos, sem o frete) em créditos no seu Saldo Marketing. É a Jamble que oferece, nada sai das suas vendas e sua taxa continua a mesma.
 
 - Vale pras vendas em live confirmadas nesse período. Vendas na Loja não contam
-- O crédito cai quando as vendas da live são confirmadas, um crédito por live
+- O crédito cai quando as vendas da live são confirmadas
 - No Histórico, aparece com o nome da live
 - Não precisa ativar nada
 - **Atenção:** o que conta é a hora em que você confirma as vendas. Fez live na sexta? Confirme antes da meia-noite (23h59 de 04/12)
@@ -114,7 +114,7 @@ De 30/11 a 04/12, a Jamble te dá de presente **3% das suas vendas em live** (va
 
 **Posso sacar o Saldo Marketing?** Não. Os créditos servem só pras promoções das suas lives.
 
-**Continuo tendo a battle grátis da semana?** Sim. A battle semanal oferecida pela Jamble continua. Com o Saldo Marketing você faz battles extras com o prêmio que escolher. Veja [Batalhas na sua live](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288121-batalhas-na-sua-live).
+**Continuo tendo a battle grátis da semana?** Sim. A **Batalha semanal** oferecida pela Jamble continua e aparece nas promoções da live. Com o Saldo Marketing você faz battles extras com o prêmio que escolher. Veja [Batalhas na sua live](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288121-batalhas-na-sua-live).
 
 **Posso cancelar uma promoção?** Antes de iniciar, sim, e o valor volta pros seus créditos. Depois de iniciada, só dá pra encerrar, e o que não foi usado volta quando ela termina.
 

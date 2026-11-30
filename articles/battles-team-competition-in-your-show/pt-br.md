@@ -8,21 +8,22 @@ Este guia explica como funcionam as Batalhas na Jamble. Uma Batalha é uma compe
 
 Você precisa de:
 - Uma conta de vendedor aprovada na Jamble
+- O app atualizado (iOS 5.11.2 ou Android 5.11.3, ou mais recente)
 - Uma live no ar. A Batalha só começa com a live em andamento, não no modo de prática
 - Produtos prontos para vender durante a Batalha
 
 ## Uma Batalha grátis por semana
 
-Toda semana a Jamble oferece uma Batalha grátis para você. O próprio app mostra quando ela está disponível, no menu da live:
-- **Batalha pronta**: sua Batalha da semana está liberada. Comece a live para iniciar
-- **Iniciar Batalha**: com a live no ar, toque para começar
-- **Próxima batalha** com o tempo restante: você já fez a Batalha da semana. O app mostra quando ela volta
+Toda semana a Jamble oferece uma Batalha grátis para você. Ela fica nas promoções da live, com o nome **Batalha semanal**, e o próprio app mostra quando ela está disponível:
+- **Disponível quando você entrar ao vivo**: sua Batalha da semana está liberada. Comece a live para iniciar
+- **Iniciar batalha**: com a live no ar, toque para começar
+- **Disponível em** com o tempo restante: você já fez a Batalha da semana. O app mostra quando ela volta
 
 Quer fazer mais Batalhas ou escolher o prêmio? Crie uma Battle em **Marketing** e pague com seus créditos Marketing. Veja [Promoções: frete com desconto e battles nas suas lives](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/18669885).
 
 ## Como funciona
 
-1. **Você inicia a Batalha** pelo menu da live e escolhe a duração
+1. **Você inicia a Batalha** nas promoções da live
 2. **Os espectadores entram em um time.** Ao comprar ou enviar gemas pela primeira vez, cada um entra no time vermelho ou no azul, escolhido automaticamente pela Jamble
 3. **Os times ganham pontos** com as compras pagas e as gemas enviadas durante a Batalha
 4. **Quando o tempo acaba**, o time com mais pontos vence. Se os pontos empatarem, a Batalha termina empatada
@@ -34,9 +35,9 @@ As regras de pontos e as recompensas aparecem no próprio app, em **Exibir regra
 
 ### Passo 1: inicie a Batalha
 
-Com a live no ar, abra o menu da live e toque em **Iniciar Batalha**. Escolha uma das durações que o app oferece.
+Com a live no ar, abra as promoções da live e toque em **Iniciar batalha**. O app mostra a duração e o prêmio antes de você confirmar.
 
-Escolha uma duração que combine com o tempo que você ainda vai vender. O app avisa: não termine antes do tempo, ou os espectadores podem não receber as recompensas.
+Inicie quando você ainda tiver bastante tempo de venda pela frente. Se a live acabar antes, a Batalha termina junto e os espectadores podem não receber as recompensas.
 
 ### Passo 2: sua audiência entra nos times
 
@@ -54,7 +55,7 @@ Siga a live normalmente: fixe produtos, inicie vendas e converse com o chat. Cad
 
 Quando o tempo acaba, a Batalha termina e o time vencedor é anunciado. Cada espectador vê o resultado e a sua posição. Quem ganhou recompensa toca em **Reivindicar** para pegar o cupom.
 
-Para encerrar a live com uma Batalha em andamento, encerre a Batalha primeiro, no menu da live, em **Encerrar Batalha**.
+Para encerrar a Batalha antes do tempo, abra as promoções da live e toque em **Encerrar batalha**.
 
 ## Recompensas
 
@@ -63,11 +64,11 @@ Para encerrar a live com uma Batalha em andamento, encerre a Batalha primeiro, n
 - O espectador precisa estar na live quando a Batalha termina para receber a recompensa
 - A validade aparece no próprio cupom
 
-O valor das recompensas e as durações disponíveis aparecem no app na hora de iniciar a Batalha.
+O valor das recompensas e a duração aparecem no app antes de você iniciar a Batalha.
 
 ## Dicas importantes
 
-- **Não encerre a Batalha antes do tempo.** Escolha uma duração que você consiga cumprir
+- **Não encerre a Batalha antes do tempo.** Inicie quando ainda tiver live suficiente para cumprir a duração
 - **Prefira lives longas.** A Batalha rende mais quando você tem bastante tempo de venda pela frente
 - **Continue colocando produtos à venda.** Mais vendas significam mais chances de pontos para a audiência
 - **Lembre o chat de ficar até o fim.** Só quem está na live no final recebe a recompensa
@@ -79,7 +80,7 @@ O valor das recompensas e as durações disponíveis aparecem no app na hora de 
 Não. Você pode iniciar a Batalha com qualquer número de espectadores, mas ela fica mais divertida com mais gente.
 
 **Quantas Batalhas posso fazer?**
-Uma Batalha grátis por semana, oferecida pela Jamble. O menu da live mostra quando a próxima fica disponível. Além dela, você pode fazer Battles extras pagas com seus créditos Marketing, com o prêmio que escolher.
+Uma Batalha grátis por semana, oferecida pela Jamble. As promoções da live mostram quando a próxima fica disponível. Além dela, você pode fazer Battles extras pagas com seus créditos Marketing, com o prêmio que escolher.
 
 **Posso escolher o time dos espectadores?**
 Não. A Jamble escolhe o time automaticamente. O espectador fica no mesmo time até o fim da Batalha.

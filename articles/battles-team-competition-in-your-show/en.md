@@ -8,21 +8,22 @@ This guide explains how Battles work on Jamble. A Battle is a team competition t
 
 You need:
 - An approved seller account on Jamble
+- An up-to-date app (iOS 5.11.2 or Android 5.11.3, or newer)
 - A live on air. A Battle only starts while the live is running, not in practice mode
 - Products ready to sell during the Battle
 
 ## One free Battle per week
 
-Every week Jamble offers you one free Battle. The app itself shows when it's available, in the live menu:
-- **Batalha pronta** (Battle ready): your weekly Battle is unlocked. Start the live to begin it
-- **Iniciar Batalha** (Start battle): with the live on air, tap to begin
-- **Próxima batalha** (Next battle) with the time left: you already had this week's Battle. The app shows when it comes back
+Every week Jamble offers you one free Battle. It sits in the live's promotions, named **Batalha semanal** (Weekly battle), and the app itself shows when it's available:
+- **Disponível quando você entrar ao vivo** (Available once your live starts): your weekly Battle is unlocked. Start the live to begin it
+- **Iniciar batalha** (Start battle): with the live on air, tap to begin
+- **Disponível em** (Available in) with the time left: you already had this week's Battle. The app shows when it comes back
 
 Want more Battles or to choose the prize? Create a Battle in **Marketing** and pay with your Marketing credits. See [Promotions: shipping discounts and battles in your lives](https://intercom.help/jamble-bb4bea116bbe/en/articles/18669885).
 
 ## How it works
 
-1. **You start the Battle** from the live menu and pick the duration
+1. **You start the Battle** from the live's promotions
 2. **Viewers join a team.** The first time they buy or send gems, each one joins the red or the blue team, chosen automatically by Jamble
 3. **Teams earn points** from paid purchases and gems sent during the Battle
 4. **When time runs out**, the team with more points wins. If points are tied, the Battle ends in a draw
@@ -34,9 +35,9 @@ The point rules and rewards show in the app itself, under **Exibir regras de bat
 
 ### Step 1: start the Battle
 
-With the live on air, open the live menu and tap **Iniciar Batalha** (Start battle). Pick one of the durations the app offers.
+With the live on air, open the live's promotions and tap **Iniciar batalha** (Start battle). The app shows the duration and the prize before you confirm.
 
-Choose a duration that matches the time you'll keep selling. The app warns you: don't end before time is up, or viewers may not get their rewards.
+Start it when you still have plenty of selling time ahead. If the live ends first, the Battle ends with it and viewers may not get their rewards.
 
 ### Step 2: your audience joins the teams
 
@@ -54,7 +55,7 @@ Run the live as usual: pin products, start sales, and talk to the chat. Every pa
 
 When time runs out, the Battle ends and the winning team is announced. Each viewer sees the result and their position. Those who won a reward tap **Reivindicar** (Claim) to get the coupon.
 
-To end the live while a Battle is running, end the Battle first, from the live menu, with **Encerrar Batalha** (End battle).
+To end the Battle before time is up, open the live's promotions and tap **Encerrar batalha** (End battle).
 
 ## Rewards
 
@@ -63,11 +64,11 @@ To end the live while a Battle is running, end the Battle first, from the live m
 - The viewer must be in the live when the Battle ends to get the reward
 - The expiry date shows on the coupon itself
 
-The reward amounts and the durations available show in the app when you start the Battle.
+The reward amounts and the duration show in the app before you start the Battle.
 
 ## Important tips
 
-- **Don't end the Battle early.** Pick a duration you can stick to
+- **Don't end the Battle early.** Start it when you have enough live left to cover the duration
 - **Prefer long lives.** A Battle works best when you have plenty of selling time ahead
 - **Keep putting products on sale.** More sales mean more chances for your audience to score
 - **Remind the chat to stay until the end.** Only people in the live at the end get the reward
@@ -79,7 +80,7 @@ The reward amounts and the durations available show in the app when you start th
 No. You can start a Battle with any number of viewers, but it's more fun with more people.
 
 **How many Battles can I run?**
-One free Battle per week, offered by Jamble. The live menu shows when the next one is available. On top of that, you can run extra Battles paid with your Marketing credits, with the prize you choose.
+One free Battle per week, offered by Jamble. The live's promotions show when the next one is available. On top of that, you can run extra Battles paid with your Marketing credits, with the prize you choose.
 
 **Can I choose the viewers' team?**
 No. Jamble chooses the team automatically. The viewer stays on the same team until the Battle ends.
