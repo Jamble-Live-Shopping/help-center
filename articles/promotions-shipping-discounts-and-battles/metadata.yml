@@ -1,0 +1,16 @@
+intercom_id: 18669885
+slug: promotions-shipping-discounts-and-battles
+collection_id: 19177939
+
+# Primary source = pt-br per Language Priority Policy. EN is a 1:1 mirror.
+default_locale: pt-br
+
+state: published
+
+locales:
+  pt-br:
+    title: 'Promoções: frete com desconto e battles nas suas lives'
+    description: 'Como criar, adicionar e iniciar promoções de frete e battles, o Saldo Marketing e o presente da Jamble na Cyber Week.'
+  en:
+    title: 'Promotions: shipping discounts and battles in your lives'
+    description: 'How to create, add and start shipping promotions and battles, the Marketing balance and Jamble''s Cyber Week gift.'
