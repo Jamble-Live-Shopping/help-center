@@ -44,7 +44,7 @@ Na aba **Promoções**, toque em **Criar promoção** e escolha o tipo.
 
 **Frete** (desconto pra comprar na live). Escolha o benefício:
 
-- **Desconto:** tira uma parte do frete
+- **Desconto:** tira uma porcentagem do frete, até 100%. O desconto vai até o limite por pessoa, então com 100% o frete sai grátis até esse limite
 - **Valor por pessoa:** cada comprador ganha um valor pra reduzir o frete
 
 Depois defina o limite por pessoa e quantas pessoas podem participar. O app mostra o orçamento máximo da promoção.

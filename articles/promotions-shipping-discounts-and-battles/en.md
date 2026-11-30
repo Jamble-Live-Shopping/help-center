@@ -44,7 +44,7 @@ In the **Promoções** (Promotions) tab, tap **Criar promoção** (Create promot
 
 **Frete** (Shipping), a discount for buying in the live. Choose the benefit:
 
-- **Desconto** (Discount): takes a part off the shipping cost
+- **Desconto** (Discount): takes a percentage off the shipping cost, up to 100%. The discount goes up to the limit per person, so at 100% shipping is free up to that limit
 - **Valor por pessoa** (Amount per person): each buyer gets an amount to reduce their shipping
 
 Then set the limit per person and how many people can take part. The app shows the promotion's maximum budget.
