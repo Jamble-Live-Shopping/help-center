@@ -11,12 +11,14 @@ Você precisa de:
 - Uma live no ar. A Batalha só começa com a live em andamento, não no modo de prática
 - Produtos prontos para vender durante a Batalha
 
-## Uma Batalha por semana
+## Uma Batalha grátis por semana
 
-Você tem uma Batalha por semana. O próprio app mostra quando ela está disponível, no menu da live:
+Toda semana a Jamble oferece uma Batalha grátis para você. O próprio app mostra quando ela está disponível, no menu da live:
 - **Batalha pronta**: sua Batalha da semana está liberada. Comece a live para iniciar
 - **Iniciar Batalha**: com a live no ar, toque para começar
 - **Próxima batalha** com o tempo restante: você já fez a Batalha da semana. O app mostra quando ela volta
+
+Quer fazer mais Batalhas ou escolher o prêmio? Crie uma Battle em **Marketing** e pague com seus créditos Marketing. Veja [Promoções: frete com desconto e battles nas suas lives](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/18669885).
 
 ## Como funciona
 
@@ -77,7 +79,7 @@ O valor das recompensas e as durações disponíveis aparecem no app na hora de 
 Não. Você pode iniciar a Batalha com qualquer número de espectadores, mas ela fica mais divertida com mais gente.
 
 **Quantas Batalhas posso fazer?**
-Uma por semana. O menu da live mostra quando a próxima fica disponível.
+Uma Batalha grátis por semana, oferecida pela Jamble. O menu da live mostra quando a próxima fica disponível. Além dela, você pode fazer Battles extras pagas com seus créditos Marketing, com o prêmio que escolher.
 
 **Posso escolher o time dos espectadores?**
 Não. A Jamble escolhe o time automaticamente. O espectador fica no mesmo time até o fim da Batalha.

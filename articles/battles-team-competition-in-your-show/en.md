@@ -11,12 +11,14 @@ You need:
 - A live on air. A Battle only starts while the live is running, not in practice mode
 - Products ready to sell during the Battle
 
-## One Battle per week
+## One free Battle per week
 
-You have one Battle per week. The app itself shows when it's available, in the live menu:
+Every week Jamble offers you one free Battle. The app itself shows when it's available, in the live menu:
 - **Batalha pronta** (Battle ready): your weekly Battle is unlocked. Start the live to begin it
 - **Iniciar Batalha** (Start battle): with the live on air, tap to begin
 - **Próxima batalha** (Next battle) with the time left: you already had this week's Battle. The app shows when it comes back
+
+Want more Battles or to choose the prize? Create a Battle in **Marketing** and pay with your Marketing credits. See [Promotions: shipping discounts and battles in your lives](https://intercom.help/jamble-bb4bea116bbe/en/articles/18669885).
 
 ## How it works
 
@@ -77,7 +79,7 @@ The reward amounts and the durations available show in the app when you start th
 No. You can start a Battle with any number of viewers, but it's more fun with more people.
 
 **How many Battles can I run?**
-One per week. The live menu shows when the next one is available.
+One free Battle per week, offered by Jamble. The live menu shows when the next one is available. On top of that, you can run extra Battles paid with your Marketing credits, with the prize you choose.
 
 **Can I choose the viewers' team?**
 No. Jamble chooses the team automatically. The viewer stays on the same team until the Battle ends.
