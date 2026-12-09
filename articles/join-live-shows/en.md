@@ -22,6 +22,7 @@ You can also use search to find a seller and join the live from their page.
 - Chat with the seller and other buyers
 - See the products that will be sold in the live
 - Make offers or buy when the sale of a product starts
+- Check and change your details for the live, such as payment method, address and delivery type, from the wallet button (**Meus dados nesta live**, my details in this live)
 - Send stickers with gems, to support the seller
 - Join battles, when the seller runs one, by buying or sending gems for your team
 - Share the live with friends

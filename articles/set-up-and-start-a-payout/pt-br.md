@@ -44,6 +44,8 @@ Depois de um saque, é preciso aguardar um pouco antes de fazer outro. O app mos
 
 Abra o **Histórico de saques** na carteira para ver cada saque, o valor, a data e o status.
 
+Toque em um saque para ver as vendas que entram nele. Quando há **Taxa de antecipação**, ela aparece na venda e o total já vem descontado. Toque em uma venda para abrir o pedido.
+
 ## Status dos saques
 
 - **Criado**: a solicitação foi recebida

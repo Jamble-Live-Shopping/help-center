@@ -69,7 +69,9 @@ You are responsible for making sure your shipping information is correct at the 
 
 ## Changing your address during a live
 
-You can edit your shipping address during a live:
+In a live, tap the wallet button to open **Meus dados nesta live** (my details in this live). There you check and change your payment method, address and delivery type without leaving the live. The delivery type is fixed after your first purchase in the live.
+
+You can also edit your shipping address during a live:
 
 - When you see the purchase confirmation screen
 - On your first order of the day (the screen shows once a day)
