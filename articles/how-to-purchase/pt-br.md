@@ -69,7 +69,9 @@ O usuário é responsável por garantir que as informações de entrega estejam 
 
 ## Alteração do endereço durante a live
 
-O usuário pode editar o endereço de entrega durante a live nas seguintes situações:
+Na live, toque no botão da carteira para abrir **Meus dados nesta live**. Ali você confere e altera, sem sair da live, a forma de pagamento, o endereço e o tipo de entrega. O tipo de entrega fica fixo depois da sua primeira compra na live.
+
+Você também pode editar o endereço de entrega durante a live nestas situações:
 
 - Ao visualizar o modal de confirmação da compra
 - No primeiro pedido do dia (modal exibido uma vez por dia)

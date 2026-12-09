@@ -22,6 +22,7 @@ Você também pode usar a busca para encontrar um vendedor e entrar na live pela
 - Conversar com o vendedor e com outros compradores pelo chat
 - Ver os produtos que vão ser vendidos na live
 - Fazer ofertas ou comprar quando a venda de um produto começar
+- Conferir e alterar seus dados para a live, como forma de pagamento, endereço e tipo de entrega, pelo botão da carteira (**Meus dados nesta live**)
 - Enviar stickers usando gems, para apoiar o vendedor
 - Participar das batalhas, quando o vendedor fizer uma, comprando ou enviando gems para o seu time
 - Compartilhar a live com amigos

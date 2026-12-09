@@ -44,6 +44,8 @@ After a withdrawal, you need to wait a little before making another one. The app
 
 Open the **Histórico de saques** (withdrawal history) in your wallet to see each withdrawal, its amount, date and status.
 
+Tap a withdrawal to see the sales it includes. When there is a **Taxa de antecipação** (early payout fee), it shows on the sale and the total already has it taken off. Tap a sale to open the order.
+
 ## Withdrawal statuses
 
 - **Criado** (created): the request was received
