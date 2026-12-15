@@ -19,7 +19,7 @@ Este guia explica como os compradores encontram lives, produtos e vendedores na 
 
 ## Onde os compradores encontram você
 
-A barra de baixo do app tem cinco abas: a aba de lives (**Ao vivo** no iPhone, **Live** no Android), **Loja**, **Atividade**, **Ganhos** e **Perfil**.
+A barra de baixo do app tem cinco abas: a aba de lives (**Ao vivo** no iPhone, **Live** no Android), **Loja**, **Ganhos**, **Atividade** e **Perfil**.
 
 Os compradores descobrem vendedores principalmente em três lugares:
 

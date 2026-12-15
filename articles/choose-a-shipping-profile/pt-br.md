@@ -12,9 +12,9 @@ Você escolhe o perfil de envio ao criar ou editar um anúncio, em **Perfil de e
 
 ## As opções
 
-- **Automático:** o peso e o tamanho são calculados pelo tipo de item. É a opção mais simples para produtos comuns da categoria
+- **Automático:** o peso e o tamanho são calculados pelo tipo de item. É a opção mais simples para produtos comuns da categoria. Ela não existe nas categorias Outros, Outras Peças e Outros Artigos Esportivos, nem quando o tipo do item é Outro: nesses casos, o formulário abre em **Informar peso e tamanho**
 - **Informar peso e tamanho:** você escolhe as faixas de peso e de tamanho do pacote
-- **Seus perfis personalizados:** perfis que você cria com o peso e as medidas reais do seu pacote, para usar em vários anúncios
+- **Seus perfis personalizados:** perfis que você cria com o peso e as medidas reais do seu pacote, para usar em vários anúncios. Você pode ter até 20 perfis personalizados
 
 ## Perfis personalizados
 
@@ -22,7 +22,7 @@ Se você envia sempre os mesmos tipos de pacote, crie seus próprios perfis com 
 
 - Crie e gerencie seus perfis nas configurações de envio do app, ou em **Envios** e depois **Perfis de Envio** no Seller Hub
 - Se você editar um perfil, o frete dos anúncios que usam esse perfil é atualizado. Vendas já feitas não mudam
-- Se você apagar um perfil, os anúncios que usam esse perfil vão precisar de um novo
+- Se você apagar um perfil, os anúncios que usavam esse perfil voltam ao cálculo automático. Revise o envio desses anúncios
 
 ## Como escolher o perfil certo
 

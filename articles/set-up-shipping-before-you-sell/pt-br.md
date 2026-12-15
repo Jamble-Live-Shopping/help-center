@@ -26,7 +26,7 @@ O endereço marcado como **Padrão** é o usado nas suas etiquetas. Se você tiv
 
 ## Passo 2: Abra as Preferências de envio
 
-Em **Ajustes**, na seção **Vender**, toque em **Preferências de envio**. Nessa tela você escolhe os serviços dos Correios e o formato da etiqueta. Depois de mudar o que quiser, toque em **Salvar**.
+No iPhone, abra **Ajustes** > **Minha loja** > **Preferências de envio**. No Android, abra **Configurações** e, na seção **Vender**, toque em **Preferências de Envio**. Nessa tela você escolhe os serviços dos Correios e o formato da etiqueta. Depois de mudar o que quiser, toque em **Salvar**.
 
 ### Serviços dos Correios
 

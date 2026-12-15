@@ -13,7 +13,7 @@ A Pré-oferta funciona em produtos que cumprem todas estas condições:
 - A quantidade do produto é **1**
 - O vendedor ativou as Pré-ofertas nesse produto
 
-O modo **Comprar Agora** não aceita Pré-ofertas, e produtos com mais de uma unidade também não. A Pré-oferta funciona no app para iPhone e para Android.
+O modo **Comprar Agora** não aceita Pré-ofertas, e produtos com mais de uma unidade também não. A Pré-oferta funciona no app para iPhone e para Android e no site.
 
 ## Como o vendedor ativa as Pré-ofertas
 
@@ -24,6 +24,8 @@ O modo **Comprar Agora** não aceita Pré-ofertas, e produtos com mais de uma un
 Se você mudar a quantidade para mais de 1 ou trocar para **Comprar Agora**, a opção some.
 
 ## Como o comprador faz uma Pré-oferta
+
+Para fazer uma Pré-oferta, você precisa ter um meio de pagamento válido e um endereço de entrega salvos na sua conta. Se faltar um deles quando a venda começar, a sua Pré-oferta não conta.
 
 1. Encontre o produto no calendário de lives, na página da live, no perfil do vendedor ou na página do produto
 2. Toque no botão de oferta do produto, como **Enviar oferta**
@@ -41,7 +43,7 @@ Quando o vendedor inicia a venda do produto na live, cada Pré-oferta vira autom
 
 - A venda já começa com a maior Pré-oferta na frente
 - Se duas pessoas ofertaram o mesmo valor máximo, quem ofertou primeiro fica na frente
-- Quem ganhar paga como em qualquer compra na live, com cartão ou Pix, dentro de poucos minutos
+- Quando o tempo acaba, a maior oferta é enviada ao vendedor. A compra só é fechada quando o vendedor confirma a venda, depois da live. Se ele não confirmar, o valor volta inteiro para você
 - Se alguém superar o seu máximo, você não paga nada
 
 O vendedor não precisa aceitar Pré-oferta por Pré-oferta. Tudo entra na disputa sozinho quando a venda começa. Se o vendedor mudar o preço inicial para um valor acima da sua Pré-oferta, ela deixa de valer.
@@ -83,7 +85,7 @@ Sim, desde que o produto ainda não tenha entrado em venda. Quando a venda do pr
 Não. O app mostra o aviso **Você não pode fazer ofertas no seu próprio produto**.
 
 **A Pré-oferta funciona no Android?**
-Sim. Você pode fazer e acompanhar Pré-ofertas no app para iPhone e para Android.
+Sim. Você pode fazer e acompanhar Pré-ofertas no app para iPhone e para Android e no site.
 
 ## Precisa de ajuda?
 

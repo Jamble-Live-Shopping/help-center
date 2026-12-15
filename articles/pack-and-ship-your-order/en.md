@@ -14,9 +14,9 @@ You need:
 
 ## Your shipping deadline
 
-The deadline to ship is usually about 10 days after the sale is confirmed. In exceptional situations, such as a Correios strike, it can be extended to up to 20 days. The exact deadline always appears in the order, under **Prazo de envio** (Shipping deadline).
+The shipping deadline is shown on the order, under **Prazo de envio** (Shipping deadline). Today it is 20 days from when the sale is confirmed.
 
-If the deadline passes, the order shows **Envio atrasado** (Shipping overdue). You can still ship, but do it as soon as possible: after a few days, the sale is canceled and the buyer is refunded automatically.
+If the deadline passes, the order shows as **Envio atrasado** (Shipping overdue). You can still ship, but do it as soon as possible: if the parcel is not dropped off within 5 days, it is canceled and the buyer is refunded.
 
 ## Step 1: Find the parcel
 
@@ -67,7 +67,7 @@ Sometimes tracking stops updating after the first scan. Open the parcel in **Env
 
 ## Step 7: Order completion
 
-After delivery, the buyer can confirm they received it. If they do not confirm, the order is completed automatically a few days after delivery. Once the order is completed, the amount moves on to your wallet. Learn more in [How you get paid](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288155).
+After delivery, the buyer can confirm they received it. If they do not confirm, the order is completed automatically a few days after delivery. Once the order is completed, the amount moves on to your wallet. Sellers enabled by Jamble for early release (repasse antecipado) can have their money released from when the product is shipped. Learn more in [How you get paid](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288155).
 
 ## Best practices
 

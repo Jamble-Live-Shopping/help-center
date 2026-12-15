@@ -29,13 +29,15 @@ Live titles and descriptions, pinned notes and chat messages go through an autom
 - Offensive content or inappropriate language
 - Spam
 
+Direct messages between users also go through an automatic check. A message, in a live chat or in a direct message, may be hidden or removed after it is sent.
+
 When a text is blocked, the app shows the reason, for example: **Compartilhar contatos ou outras plataformas não é permitido e pode levar à suspensão da conta.** (sharing contacts or other platforms isn't allowed and may lead to account suspension). Edit the text and try again.
 
 For your safety, do not share personal information in the chat.
 
 ## Suspicious activity
 
-Jamble also watches for repeated or coordinated messages, accounts used together to manipulate lives and attempts to get around the rules or the security systems. For security reasons, the criteria used are not disclosed.
+Jamble also watches for repeated or coordinated messages, accounts used together to manipulate lives and attempts to get around the rules or the security systems. If a measure is applied, Jamble tells you the measure and the reason. You can challenge it through support, within the time given in the notice, and ask for a person to review an automated decision by writing to support@jamble.com: you get an answer within 15 days.
 
 ## Moderation by the Jamble team
 

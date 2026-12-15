@@ -40,11 +40,11 @@ Scroll the list to see older withdrawals. Pull the screen down to refresh.
 
 ## Step 4: See the details of a withdrawal
 
-Tap a withdrawal to open **Detalhes do saque** (payout details). The screen shows each sale included in that withdrawal, with the buyer, the product, the order number, the amount and the date.
+Tap a withdrawal to open **Detalhes do saque** (payout details). The screen lists each sale included in that withdrawal, with its title, the order number and the date, and the **Total** that went into the withdrawal. When there was an early payout fee, the sale also shows the **Valor** (amount) and the **Taxa de antecipação** (early payout fee). If the amount was reduced by an adjustment, the total shows as **Total ajustado** (adjusted total). Tap a sale to open it.
 
 Use this screen to check exactly which sales went into each withdrawal.
 
-In the Seller Hub, under **Carteira** (Wallet), click **Ver detalhes do saque** (See payout details). Each sale shows the **Valor** (Amount), the **Taxa de antecipação** (Early payout fee) when there is one, and the **Total** that went into the withdrawal. This explains why a sale paid by card brought in a little less. See [Early payout](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588903).
+In the Seller Hub, under **Carteira** (Wallet), click **Ver detalhes do saque** (See payout details) to see the same information. This explains why a sale paid by card brought in a little less. See [Early payout](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588903).
 
 ## Withdrawal statuses
 
@@ -54,7 +54,7 @@ In the Seller Hub, under **Carteira** (Wallet), click **Ver detalhes do saque** 
 - **Falhou** (failed): the transfer was not completed. See the reason on the withdrawal
 - **Cancelado** (cancelled): the withdrawal was cancelled
 
-If a withdrawal is **Criado** or **Pendente** and the money has not arrived yet, tap **Não recebeu ainda?** (didn't receive yet?) and then **Atualizar** (refresh) to see the latest status.
+If a withdrawal is **Criado** or **Pendente** and the money has not arrived yet, tap **Não recebeu ainda?** (on Android, **Ainda não recebeu?**; both mean didn't receive yet?) and then **Atualizar** (refresh) to see the latest status.
 
 ## Important tips
 

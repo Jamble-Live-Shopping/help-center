@@ -2,7 +2,7 @@
 
 ## What you'll learn
 
-A Pre-offer (**Pré-oferta**) lets a buyer place an offer on a product in a live before it goes on sale. When the seller starts the sale, the Pre-offers join the bidding on their own. This guide shows when Pre-offers are available, how a buyer places one, and how the seller turns them on and follows them.
+A Pre-offer (**Pré-oferta**) lets a buyer place an offer on a product in a live before it goes on sale. When the seller starts the sale, the Pre-offers join the offers on their own. This guide shows when Pre-offers are available, how a buyer places one, and how the seller turns them on and follows them.
 
 ## When Pre-offers are available
 
@@ -13,7 +13,7 @@ Pre-offers work on products that meet all of these conditions:
 - The product quantity is **1**
 - The seller turned on Pre-offers for that product
 
-**Comprar Agora** (Buy It Now) does not accept Pre-offers, and products with more than one unit do not either. Pre-offers work in the app on iPhone and on Android.
+**Comprar Agora** (Buy It Now) does not accept Pre-offers, and products with more than one unit do not either. Pre-offers work in the app on iPhone and on Android and on the website.
 
 ## How the seller turns on Pre-offers
 
@@ -24,6 +24,8 @@ Pre-offers work on products that meet all of these conditions:
 If you change the quantity to more than 1 or switch to **Comprar Agora** (Buy It Now), the option disappears.
 
 ## How a buyer places a Pre-offer
+
+To place a Pre-offer, you need a valid payment method and a delivery address saved in your account. If one of them is missing when the sale starts, your Pre-offer doesn't count.
 
 1. Find the product in the lives calendar, on the live page, on the seller's profile or on the product page
 2. Tap the product's offer button, such as **Enviar oferta** (Submit offer)
@@ -41,16 +43,16 @@ When the seller starts the product's sale in the live, each Pre-offer automatica
 
 - The sale starts with the highest Pre-offer in the lead
 - If two people set the same maximum, whoever offered first stays in the lead
-- The winner pays like any live purchase, by card or Pix, within a few minutes
+- When time runs out, the highest offer goes to the seller. The purchase is only final once the seller confirms the sale after the live. If they don't, you get the full amount back
 - If someone beats your maximum, you pay nothing
 
-The seller does not need to accept Pre-offers one by one. They all join the bidding on their own when the sale starts. If the seller changes the starting price to an amount above your Pre-offer, it no longer counts.
+The seller does not need to accept Pre-offers one by one. They all join the offers on their own when the sale starts. If the seller changes the starting price to an amount above your Pre-offer, it no longer counts.
 
 ## How the seller follows Pre-offers
 
 In your live's product list, each product card shows the highest Pre-offer amount and how many offers it has received. That way you know which items arrive already in demand.
 
-If the winner does not pay in time and you rerun the product's sale, the Pre-offers placed before the sale join the bidding again.
+If the winner does not pay in time and you rerun the product's sale, the Pre-offers placed before the sale join the offers again.
 
 ## Where the buyer follows their Pre-offers
 
@@ -83,7 +85,7 @@ Yes, as long as the product has not gone on sale yet. Once the product's sale st
 No. The app shows the alert **Você não pode fazer ofertas no seu próprio produto** (You cannot make offers on your own product).
 
 **Do Pre-offers work on Android?**
-Yes. You can place and follow Pre-offers in the app on iPhone and on Android.
+Yes. You can place and follow Pre-offers in the app on iPhone and on Android and on the website.
 
 ## Need help?
 

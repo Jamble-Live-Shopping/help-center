@@ -31,7 +31,7 @@ Quando o Recebimento Antecipado está ativado, os seus compradores podem parcela
 1. Abra a sua carteira no app, ou **Carteira** no Seller Hub.
 2. Toque em **Recebimento Antecipado** e siga as instruções.
 
-**Atenção:** essa ação não pode ser desfeita. Depois de ativar, o Recebimento Antecipado fica ligado na sua conta.
+**Atenção:** a carteira não tem opção para desativar. Depois de ativar, o Recebimento Antecipado fica ligado na sua conta. Se quiser desativar, fale com o suporte: o pedido depende das condições da instituição de pagamento.
 
 ## Perguntas frequentes
 
@@ -45,7 +45,10 @@ Não. A taxa de aproximadamente 1% vale apenas para pagamentos com cartão.
 As taxas de antecipação são descontadas da carteira e podem reduzir um saque, inclusive por vendas anteriores ou por vendas que foram reembolsadas depois. Confira os detalhes na sua carteira.
 
 **Posso desativar depois?**
-Não. Ativar o Recebimento Antecipado não pode ser desfeito.
+Não pela carteira, que não tem opção para desativar. Você pode pedir ao suporte, e o pedido depende das condições da instituição de pagamento.
+
+**As condições podem mudar?**
+Mudanças nas taxas, nos prazos ou nas regras de quem pode usar o Recebimento Antecipado são avisadas com 30 dias de antecedência.
 
 **Meus compradores só podem parcelar se eu ativar?**
 Sim. O parcelamento no cartão só aparece para os compradores de vendedores com o Recebimento Antecipado ativado.

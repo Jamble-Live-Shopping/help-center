@@ -2,7 +2,7 @@
 
 ## What you'll learn
 
-This guide explains how Battles work on Jamble. A Battle is a team competition that happens inside your own live: your audience splits into two teams, which earn points by buying and sending gems. The top players on the winning team get shipping coupons, and your live gets more energy and more sales.
+This guide explains how Battles work on Jamble. A Battle is a team competition that happens inside your own live: your audience splits into two teams, which earn points from product purchases and gems sent. Gems are free, so taking part needs no purchase. The top players on the winning team get a personal shipping discount coupon, and your live gets more energy and more sales.
 
 ## Before you start
 
@@ -26,8 +26,8 @@ Want more Battles or to choose the prize? Create a Battle in **Marketing** and p
 1. **You start the Battle** from the live's promotions
 2. **Viewers join a team.** The first time they buy or send gems, each one joins the red or the blue team, chosen automatically by Jamble
 3. **Teams earn points** from paid purchases and gems sent during the Battle
-4. **When time runs out**, the team with more points wins. If points are tied, the Battle ends in a draw
-5. **The top players on the winning team** get shipping coupons
+4. **When time runs out**, the team with more points wins. If points are tied, the Battle ends in a draw and no one gets a reward
+5. **The top players on the winning team** get a personal shipping discount coupon
 
 The point rules and rewards show in the app itself, under **Exibir regras de batalha** (Show battle rules) and **Como ganhar pontos?** (How to earn points?).
 
@@ -61,7 +61,8 @@ To end the live, end the Battle first. If you tap **Encerrar Live** (End live) w
 
 ## Rewards
 
-- Rewards are **shipping coupons**, to use on purchases in lives
+- Rewards are **personal shipping discount coupons**, to use on purchases in lives
+- The coupon is only valid on Jamble and can't be exchanged for cash
 - Only the top-ranked players on the winning team get one. The Battle screen shows how much each position can win
 - The viewer must be in the live when the Battle ends to get the reward
 - The expiry date shows on the coupon itself
@@ -88,7 +89,7 @@ One free Battle per week, offered by Jamble. The live's promotions show when the
 No. Jamble chooses the team automatically. The viewer stays on the same team until the Battle ends.
 
 **What earns points?**
-Paid purchases and gems sent during the Battle. The full rules show in the app, under **Como ganhar pontos?** (How to earn points?).
+Paid product purchases and gems sent during the Battle. Gems are free, so taking part needs no purchase. The full rules show in the app, under **Como ganhar pontos?** (How to earn points?).
 
 **What happens if a viewer leaves before the end?**
 They don't get the reward, even if their team wins.

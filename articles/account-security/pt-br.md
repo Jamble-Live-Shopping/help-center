@@ -32,11 +32,11 @@ Depois de tocar em **Continuar**, a tela **Por favor, digite o código** aparece
 
 ## Entrar no Seller Hub pelo computador
 
-Se você é vendedor aprovado, também pode usar o Seller Hub no navegador, em jamble.com/seller/dashboard. Entre com o **mesmo método que você usa no app**: o mesmo número de telefone (o código chega pelo WhatsApp), ou a mesma conta Google ou Apple. Não é possível criar uma conta nova pelo Seller Hub. [Veja como usar o Seller Hub](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588489).
+Se você é vendedor aprovado, também pode usar o Seller Hub no navegador, em jamble.com/seller/dashboard. Entre com o **mesmo método que você usa no app**: o mesmo número de telefone (o código chega pelo WhatsApp), ou a mesma conta Google ou Apple. Se você entrar no site com um número que ainda não tem conta, uma conta nova é criada. O pedido para vender é feito só no app. [Veja como usar o Seller Hub](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588489).
 
 ## Seus dados pessoais
 
-No app, abra **Ajustes** e vá na seção **Conta** > **Informações Pessoais**. Lá você encontra:
+No app, abra **Ajustes** (no Android, **Configurações**) e vá em **Informações Pessoais**, na seção **Minha conta** (no Android, **Conta**). Lá você encontra:
 
 - **Informações Pessoais:** Nome, Sobrenome e Data de nascimento
 - **Informações de Contato:** E-mail e Número de Telefone
@@ -44,7 +44,7 @@ No app, abra **Ajustes** e vá na seção **Conta** > **Informações Pessoais**
 
 Para trocar o e-mail ou o número de telefone, toque em **Editar** no campo e siga as instruções. Pode ser pedido um código de verificação para confirmar o novo dado. O CPF não pode ser alterado no app depois de salvo. Se ele estiver errado, fale com a gente pelo chat do app.
 
-Na mesma seção **Conta**, você também encontra **Notificações**, **Editar meu perfil** e **Perfis bloqueados**.
+Na mesma seção, você também encontra **Editar meu perfil** e **Perfis bloqueados**. As **Notificações** ficam na seção **Preferências** no iPhone e na seção **Conta** no Android.
 
 ## Moderadores das suas lives
 
@@ -61,7 +61,9 @@ Para encerrar a sessão no aparelho, abra **Ajustes**, role até o final e toque
 3. Toque em **Excluir conta**
 4. Confirme
 
-**Essa ação não pode ser desfeita.** Seus dados são removidos de forma definitiva. Antes de excluir, termine seus pedidos em andamento e, se você vende, faça o saque do saldo disponível na sua carteira.
+Sua conta é encerrada e seu perfil deixa de aparecer na hora. Após 30 dias, seus dados pessoais são excluídos ou anonimizados, exceto os que a lei exige guardar ou que são necessários para prevenir fraudes e resolver disputas. Até lá, você pode desistir escrevendo para o suporte.
+
+Créditos, cupons e gems deixam de poder ser usados. Pedidos, devoluções e disputas em andamento continuam até o fim. Antes de excluir, termine seus pedidos em andamento e, se você vende, faça o saque do saldo disponível na sua carteira. Saiba mais na [Política de Privacidade](https://jamble.com/privacy).
 
 ## Dicas de segurança
 
@@ -80,7 +82,7 @@ Aguarde o contador e peça um novo código. Confira o WhatsApp e o SMS, e veja s
 Tente primeiro pelo número de telefone. Se aparecer o cadastro de uma conta nova em vez da sua, volte e tente com Google ou Apple.
 
 **Posso entrar no Seller Hub com outro número?**
-Não. Use o mesmo número, ou a mesma conta Google ou Apple, que você usa no app.
+Não. Outro número entra em outra conta. Use o mesmo número, ou a mesma conta Google ou Apple, que você usa no app.
 
 **Posso ter mais de uma conta?**
 Cada número de telefone, conta Google ou conta Apple fica ligado a uma única conta Jamble.

@@ -21,7 +21,7 @@ Quando o mesmo comprador compra vários itens seus, a Jamble junta esses itens e
 
 O agrupamento é automático. Você não precisa fazer nada.
 
-- **Na live:** os itens que o mesmo comprador leva com você na mesma live vão para o mesmo pacote
+- **Na live:** os itens que o mesmo comprador leva com você na mesma live vão para o mesmo pacote. Se os itens forem muitos ou grandes, o app pode dividir esse envio em alguns pacotes, cada um com sua etiqueta
 - **Em lives diferentes:** cada live gera seus próprios pacotes
 - **Na Loja:** cada compra finalizada no checkout com você vira um envio. Se os itens forem muitos ou grandes, o app pode dividir esse envio em alguns pacotes, cada um com sua etiqueta
 - **Compradores diferentes:** cada comprador tem o seu pacote
@@ -43,7 +43,7 @@ Você gera **uma etiqueta por pacote**, não uma por item.
 3. Conclua a etapa da nota fiscal, se aparecer **Adicionar NF** ou **Isentar NF**
 4. Toque em **Adicionar Etiqueta** e depois abra em **Ver Etiqueta**
 
-No painel da live, você também pode gerar as etiquetas de todos os pacotes de uma vez. No Seller Hub, use **Envios** e **Imprimir Etiqueta**. Veja [Gere e imprima etiquetas de envio](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288141).
+No painel da live, você também pode gerar as etiquetas de todos os pacotes de uma vez. Os pacotes que ainda precisam da nota fiscal ficam de fora: conclua a nota fiscal deles e gere essas etiquetas depois. No Seller Hub, use **Envios** e **Imprimir Etiqueta**. Veja [Gere e imprima etiquetas de envio](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288141).
 
 **Regra de ouro:** todos os itens do pacote vão juntos na mesma caixa, com a etiqueta do pacote.
 
@@ -66,7 +66,7 @@ Ela sai do pacote e o comprador é reembolsado por ela. Os outros itens continua
 Uma por pacote. Todos os itens do pacote vão juntos.
 
 **E se os itens não couberem em uma caixa?**
-Fale com o suporte antes de gerar a etiqueta.
+O app já divide os itens em alguns pacotes quando eles não cabem em um só, cada um com sua etiqueta. Se ainda assim houver um problema, fale com o suporte antes de gerar a etiqueta.
 
 **Itens de lives diferentes podem ir juntos?**
 Não. Cada live gera seus próprios pacotes.

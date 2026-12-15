@@ -13,7 +13,7 @@ This guide explains how to choose which Jamble notifications you get on your pho
 
 ### Step 1: Open the notification settings
 
-In the app, open your **profile** and tap the **gear icon** to open the settings. In the **Conta** (Account) section, tap **Notificações** (Notifications).
+In the app, open your **profile** and tap the **gear icon**. On iPhone, this opens **Ajustes** (Settings): tap **Notificações** (Notifications), in the **Preferências** (Preferences) section. On Android, this opens **Configurações** (Settings): tap **Notificações**, in the **Conta** (Account) section.
 
 ### Step 2: Choose what you want to receive
 
@@ -50,7 +50,7 @@ Changes are saved right away. You don't need to tap a save button.
 ## Frequently asked questions
 
 **Where do I find the notification settings?**
-On your profile, tap the gear icon and, in the **Conta** (Account) section, tap **Notificações** (Notifications).
+On your profile, tap the gear icon. On iPhone, **Notificações** (Notifications) is in the **Preferências** (Preferences) section. On Android, it is in the **Conta** (Account) section.
 
 **I'm not getting notifications. What should I do?**
 First, check that Jamble notifications are allowed in your phone settings. Then check in the app that the notifications you want are turned on.

@@ -40,11 +40,11 @@ Role a lista para ver saques mais antigos. Puxe a tela para baixo para atualizar
 
 ## Passo 4: Veja os detalhes de um saque
 
-Toque em um saque para abrir **Detalhes do saque**. A tela mostra cada venda incluída naquele saque, com o comprador, o produto, o número do pedido, o valor e a data.
+Toque em um saque para abrir **Detalhes do saque**. A tela lista cada venda incluída naquele saque, com o título, o número do pedido e a data, e o **Total** que entrou no saque. Quando houve taxa de antecipação, a venda mostra também o **Valor** e a **Taxa de antecipação**. Se o valor foi reduzido por um ajuste, o total aparece como **Total ajustado**. Toque em uma venda para abri-la.
 
 Use essa tela para conferir exatamente quais vendas entraram em cada saque.
 
-No Seller Hub, em **Carteira**, clique em **Ver detalhes do saque**. Cada venda mostra o **Valor**, a **Taxa de antecipação** quando houver e o **Total** que entrou no saque. Assim você entende por que uma venda paga com cartão rendeu um pouco menos. Veja [Recebimento Antecipado](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588903).
+No Seller Hub, em **Carteira**, clique em **Ver detalhes do saque** para ver as mesmas informações. Assim você entende por que uma venda paga com cartão rendeu um pouco menos. Veja [Recebimento Antecipado](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588903).
 
 ## Status dos saques
 
@@ -54,7 +54,7 @@ No Seller Hub, em **Carteira**, clique em **Ver detalhes do saque**. Cada venda 
 - **Falhou:** a transferência não foi concluída. Veja o motivo no saque
 - **Cancelado:** o saque foi cancelado
 
-Se um saque está como **Criado** ou **Pendente** e o dinheiro ainda não chegou, toque em **Não recebeu ainda?** e depois em **Atualizar** para ver o status mais recente.
+Se um saque está como **Criado** ou **Pendente** e o dinheiro ainda não chegou, toque em **Não recebeu ainda?** (no Android, **Ainda não recebeu?**) e depois em **Atualizar** para ver o status mais recente.
 
 ## Dicas importantes
 

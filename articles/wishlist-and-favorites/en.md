@@ -12,7 +12,7 @@ When notifications are on, Jamble lets you know when the saved live starts.
 
 Where to find your saved lives:
 
-- **On iPhone**: open your profile, tap the gear icon and choose **Lives salvas** (Bookmarked shows)
+- **On iPhone**: open your profile, tap the gear icon, choose **Favoritos** (Bookmarks) and open the **Lives** tab
 - **On Android**: open your profile and tap the **Favoritos** (Favorites) tab
 
 To take a live off the list, tap the save button again.
@@ -21,7 +21,7 @@ To take a live off the list, tap the save button again.
 
 Tap the heart, on the product card or on the product page. The heart is filled when the product is saved. To remove it, tap again.
 
-On iPhone, saved products are in the **Favoritos** (Bookmarks) tab of your profile.
+On iPhone, saved products are in the **Favoritos** (Bookmarks) tab of your profile and also in the settings (gear icon) > **Favoritos**, in the **Produtos** (Products) tab.
 
 ## Follow your pre-offers
 
@@ -49,10 +49,10 @@ Without notifications, everything stays saved, but you only see updates when you
 ## Frequently asked questions
 
 **Where are the lives I saved?**
-On iPhone, in the settings (gear icon on your profile) > **Lives salvas** (Bookmarked shows). On Android, in the **Favoritos** (Favorites) tab of your profile.
+On iPhone, in the settings (gear icon on your profile) > **Favoritos** (Bookmarks), in the **Lives** tab. On Android, in the **Favoritos** (Favorites) tab of your profile.
 
 **Where are the products I saved?**
-On iPhone, in the **Favoritos** (Bookmarks) tab of your profile.
+On iPhone, in the **Favoritos** (Bookmarks) tab of your profile, or in the settings (gear icon on your profile) > **Favoritos**, in the **Produtos** (Products) tab.
 
 **What's the difference between saving a product and making a pre-offer?**
 Saving keeps the product for you to see later. A pre-offer is an offer made before the live starts, placed automatically when the sale opens. Products with a pre-offer are in the **Ofertas** (Offers) tab.

@@ -21,7 +21,7 @@ A maioria dos colecionáveis, como cartas e miniaturas, não tem tamanho nem cor
 
 ## Onde tamanho e cor aparecem no formulário
 
-Nas categorias de moda, como roupas e calçados, o formulário de criação do produto mostra os campos **Tamanho** e **Cor**, depois que você escolhe a categoria do item.
+Nas categorias de moda, como roupas e calçados, o formulário de criação do produto mostra os campos **Tamanho** e **Cor**. O campo **Tamanho** aparece depois que você escolhe o **Gênero** e o **Tipo** do item.
 
 ![Campos Tamanho e Cor no formulário de criação de produto, cada um com um valor selecionado](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/variants-for-sellers-sizes-and-colors__screen-1__pt-br__v3.png)
 
@@ -62,7 +62,7 @@ Cada anúncio tem a sua própria quantidade. Quando uma unidade é vendida, a qu
 
 - **Coloque o tamanho no título.** Os compradores olham rápido durante a live. "Nike Air Max 90, 42, preto" fica claro na hora
 - **Use Colorido para itens com várias cores.** Se o item tem mais de uma cor principal, como uma camiseta estampada, escolha **Colorido** em vez de uma cor só
-- **Use Tamanho único para itens universais.** Bonés, bolsas e a maioria dos acessórios usam **Tamanho único**
+- **Use Tamanho único para peças de tamanho universal.** Bolsas não têm campo de tamanho. Em Acessórios, o tamanho só aparece para Cinto, então bonés não têm tamanho
 - **Use Outros tamanhos quando o seu não está na lista.** Escolha **Outros tamanhos** e coloque o tamanho exato no título ou na descrição
 - **Revise a cópia antes de publicar.** A cópia mantém tudo do original. Confira foto, preço e tamanho antes de salvar
 
@@ -75,10 +75,10 @@ Não. Cada anúncio tem um tamanho. Se você tem o mesmo item em vários tamanho
 Não. Cada anúncio tem uma cor. Se o item tem várias cores, escolha **Colorido**.
 
 **Por que não vejo o campo Tamanho?**
-O campo **Tamanho** aparece nas categorias de moda, como roupas e calçados, depois que você escolhe a categoria do item. Em categorias como cartas e colecionáveis, ele não aparece.
+O campo **Tamanho** aparece nas categorias de moda, como roupas e calçados, depois que você escolhe o **Gênero** e o **Tipo** do item. Em Bolsas ele não aparece, e em Acessórios só aparece para Cinto. Em categorias como cartas e colecionáveis, ele também não aparece.
 
 **Tamanho e cor são obrigatórios?**
-Não, mas recomendamos preencher. O comprador usa essas informações para decidir a compra.
+Na maioria das categorias, não, mas recomendamos preencher. Em Artigos Esportivos > Futebol, o **Tamanho** é obrigatório para camisas de time, calções e agasalhos. O comprador usa essas informações para decidir a compra.
 
 ## Precisa de ajuda?
 

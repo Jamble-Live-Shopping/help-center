@@ -12,7 +12,7 @@ Quando as notificações estão ligadas, a Jamble avisa quando a live salva come
 
 Onde encontrar suas lives salvas:
 
-- **No iPhone**: abra seu perfil, toque no ícone de engrenagem e escolha **Lives salvas**
+- **No iPhone**: abra seu perfil, toque no ícone de engrenagem, escolha **Favoritos** e abra a aba **Lives**
 - **No Android**: abra seu perfil e toque na aba **Favoritos**
 
 Para tirar uma live da lista, toque de novo no botão de salvar.
@@ -21,7 +21,7 @@ Para tirar uma live da lista, toque de novo no botão de salvar.
 
 Toque no coração, no card do produto ou na página do produto. O coração fica preenchido quando o produto está salvo. Para remover, toque de novo.
 
-No iPhone, os produtos salvos ficam na aba **Favoritos** do seu perfil.
+No iPhone, os produtos salvos ficam na aba **Favoritos** do seu perfil e também em ajustes (ícone de engrenagem) > **Favoritos**, na aba **Produtos**.
 
 ## Acompanhar suas pré-ofertas
 
@@ -49,10 +49,10 @@ Sem as notificações, tudo continua salvo, mas você só vê as novidades quand
 ## Perguntas frequentes
 
 **Onde ficam as lives que eu salvei?**
-No iPhone, em ajustes (ícone de engrenagem no perfil) > **Lives salvas**. No Android, na aba **Favoritos** do seu perfil.
+No iPhone, em ajustes (ícone de engrenagem no perfil) > **Favoritos**, na aba **Lives**. No Android, na aba **Favoritos** do seu perfil.
 
 **Onde ficam os produtos que eu salvei?**
-No iPhone, na aba **Favoritos** do seu perfil.
+No iPhone, na aba **Favoritos** do seu perfil ou em ajustes (ícone de engrenagem no perfil) > **Favoritos**, na aba **Produtos**.
 
 **Qual é a diferença entre salvar um produto e fazer uma pré-oferta?**
 Salvar guarda o produto para você ver depois. A pré-oferta é uma oferta feita antes da live começar, que entra automaticamente quando a venda abrir. Os produtos com pré-oferta ficam na aba **Ofertas**.

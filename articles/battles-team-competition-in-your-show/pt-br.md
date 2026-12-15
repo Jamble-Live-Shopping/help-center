@@ -2,7 +2,7 @@
 
 ## O que você vai aprender
 
-Este guia explica como funcionam as Batalhas na Jamble. Uma Batalha é uma competição por times que acontece dentro da sua própria live: sua audiência se divide em dois times, que ganham pontos comprando e enviando gemas. Os melhores jogadores do time vencedor ganham cupons de frete, e a sua live ganha mais energia e mais vendas.
+Este guia explica como funcionam as Batalhas na Jamble. Uma Batalha é uma competição por times que acontece dentro da sua própria live: sua audiência se divide em dois times, que ganham pontos com as compras de produtos e as gemas enviadas. As gemas são grátis, então participar não exige compra. Os melhores jogadores do time vencedor ganham um cupom pessoal de desconto no frete, e a sua live ganha mais energia e mais vendas.
 
 ## Antes de começar
 
@@ -26,8 +26,8 @@ Quer fazer mais Batalhas ou escolher o prêmio? Crie uma Battle em **Marketing**
 1. **Você inicia a Batalha** nas promoções da live
 2. **Os espectadores entram em um time.** Ao comprar ou enviar gemas pela primeira vez, cada um entra no time vermelho ou no azul, escolhido automaticamente pela Jamble
 3. **Os times ganham pontos** com as compras pagas e as gemas enviadas durante a Batalha
-4. **Quando o tempo acaba**, o time com mais pontos vence. Se os pontos empatarem, a Batalha termina empatada
-5. **Os melhores jogadores do time vencedor** recebem cupons de frete
+4. **Quando o tempo acaba**, o time com mais pontos vence. Se os pontos empatarem, a Batalha termina empatada e ninguém recebe recompensa
+5. **Os melhores jogadores do time vencedor** recebem um cupom pessoal de desconto no frete
 
 As regras de pontos e as recompensas aparecem no próprio app, em **Exibir regras de batalha** e em **Como ganhar pontos?**.
 
@@ -61,7 +61,8 @@ Para encerrar a live, encerre a Batalha primeiro. Se você tocar em **Encerrar L
 
 ## Recompensas
 
-- As recompensas são **cupons de frete**, para usar em compras nas lives
+- As recompensas são **cupons pessoais de desconto no frete**, para usar em compras nas lives
+- O cupom só vale na Jamble e não pode ser trocado por dinheiro
 - Só os melhores colocados do time vencedor recebem. A tela da Batalha mostra quanto cada posição pode ganhar
 - O espectador precisa estar na live quando a Batalha termina para receber a recompensa
 - A validade aparece no próprio cupom
@@ -88,7 +89,7 @@ Uma Batalha grátis por semana, oferecida pela Jamble. As promoções da live mo
 Não. A Jamble escolhe o time automaticamente. O espectador fica no mesmo time até o fim da Batalha.
 
 **O que conta pontos?**
-Compras pagas e gemas enviadas durante a Batalha. As regras completas aparecem no app, em **Como ganhar pontos?**.
+Compras de produtos pagas e gemas enviadas durante a Batalha. As gemas são grátis, então participar não exige compra. As regras completas aparecem no app, em **Como ganhar pontos?**.
 
 **O que acontece se o espectador sair antes do fim?**
 Ele não recebe a recompensa, mesmo que o time dele vença.

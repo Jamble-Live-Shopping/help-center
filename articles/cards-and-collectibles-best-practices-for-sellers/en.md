@@ -99,16 +99,18 @@ Use a plain background, soft light from above and sharp focus. Avoid flash on ho
 
 When you create a product, you say whether it can be opened in the live, with the **Abrir em Live** (open on live) question: answer **Sim** (yes) or **Não** (no). For card and TCG products, such as booster packs, boxes and other sealed items, an answer is required. In older app versions, the same option shows as the **Abertura ao Vivo** (live opening) switch.
 
-**Important:** only items opened with the buyer's permission cannot be refunded for a change of mind. If the buyer chooses to receive the item sealed, or does not answer, the item follows the normal cancellation and refund rules. So answer **Sim** only for items you will open in the live. See the buyer rules in [Opening items live](https://intercom.help/jamble-bb4bea116bbe/en/articles/13440855). The full rules are in the [Terms of Use](https://www.jamble.com/terms); always check the latest version.
+**Important:** only items opened with the buyer's permission cannot be refunded for a change of mind, but the legal warranty and disputes still apply, including when the contents don't match the listing. If the buyer chooses to receive the item sealed, or does not answer, the item follows the normal cancellation and refund rules. So answer **Sim** only for items you will open in the live. See the buyer rules in [Opening items live](https://intercom.help/jamble-bb4bea116bbe/en/articles/13440855). The full rules are in the [Terms of Use](https://www.jamble.com/terms); always check the latest version.
 
 How it works:
 
 1. When you create the product, answer **Sim** to **Abrir em Live** (or turn on **Abertura ao Vivo**)
-2. After paying, the buyer chooses whether you open the item in the live (**Abrir**, Open) or whether they prefer to receive it sealed (**Manter lacrado**, Keep sealed)
+2. After paying, the buyer chooses whether you open the item in the live (**Abrir**, Open) or whether they prefer to receive it sealed (**Não abrir**, Don't open; on iPhone, **Não abra**)
 3. If the buyer does not answer, the item stays sealed
 4. In your sold list, each purchase shows the buyer's choice, such as **Aberto** (Open) or **Lacrado** (Sealed)
 
-Only open the item when the buyer chooses **Abrir**. If they choose to open, you open it on camera and ship what came out of the pack. If they choose to keep it sealed, ship the product closed.
+The buyer can also set a preference for the whole live, in **Meus dados nesta live** (My details in this live) > **Abertura de produtos** (Product opening): **Perguntar a cada compra** (Ask for each purchase), **Abrir na live** (Open in the live) or **Manter lacrado** (Keep sealed). That choice applies to each of their purchases in that live.
+
+Only open the item when the buyer chooses to open it. If they choose to open, you open it on camera and ship what came out of the pack. If they choose to keep it sealed, ship the product closed.
 
 Tips for a good opening:
 
@@ -149,7 +151,7 @@ Yes. Pokémon, Magic, Yu-Gi-Oh!, One Piece, Lorcana and other TCGs are welcome. 
 Use **Novo**.
 
 **Can the buyer choose not to open the product?**
-Yes. After paying, they choose **Abrir** or **Manter lacrado**. If they do not answer, the item stays sealed.
+Yes. After paying, they choose **Abrir** (Open) or **Não abrir** (Don't open; on iPhone, **Não abra**). They can also choose **Manter lacrado** (Keep sealed) for the whole live, in **Meus dados nesta live**. If they do not answer, the item stays sealed.
 
 **Can I sell a booster that has already been opened?**
 Not as sealed. Once it is opened, sell the cards that came out of the pack.

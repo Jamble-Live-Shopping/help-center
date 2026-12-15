@@ -24,20 +24,20 @@ Os envios da Jamble são feitos pelos **Correios**, com a etiqueta gerada pelo a
 
 ## Prazo de envio
 
-O prazo para enviar costuma ser de cerca de 10 dias depois que a venda é confirmada. Em situações excepcionais, como uma greve dos Correios, ele pode ser estendido para até 20 dias. O prazo exato aparece sempre no pedido, em **Prazo de envio**. Envie o quanto antes, sem esperar o último dia.
+O prazo para enviar aparece no pedido, em **Prazo de envio**. Hoje, ele é de 20 dias a partir da confirmação da venda. Envie o quanto antes, sem esperar o último dia.
 
 - **Vendas em live** precisam ser confirmadas por você no painel da live, em **Confirmar Vendas**, depois que a live termina. O prazo de envio começa quando você confirma, não na hora da compra
 - **Vendas na Loja** precisam ser confirmadas por você dentro do prazo mostrado no app. O prazo de envio começa quando você confirma
 
 ## O que acontece se você atrasar
 
-Se o prazo passar sem envio, o pedido aparece como **Envio atrasado**. Envie o quanto antes: depois de alguns dias, a venda é cancelada e o comprador é reembolsado automaticamente.
+Se o prazo passar sem envio, o pedido aparece como **Envio atrasado**. Envie o quanto antes: se o pacote não for postado em 5 dias, ele é cancelado e o comprador é reembolsado.
 
 Atrasos frequentes também prejudicam sua reputação como vendedor e podem gerar restrições na conta.
 
 ## O que o comprador paga
 
-O comprador paga o frete no checkout. O valor é calculado automaticamente com base em:
+O comprador paga o frete no checkout, exceto quando o frete é grátis ou fica mais barato com um cupom ou uma promoção de frete. O valor é calculado automaticamente com base em:
 
 - O **perfil de envio** do produto (peso e tamanho do pacote)
 - O seu **endereço de envio** (origem)
@@ -104,22 +104,22 @@ Você encontra suas notas em **Notas Fiscais**, no app e no Seller Hub.
 - **Envie dentro do prazo.** É a regra mais importante
 - **Escolha o perfil de envio certo.** Ele define o frete que o comprador paga
 - **Embale com cuidado.** Itens danificados geram devoluções e avaliações ruins
-- **Mantenha seu endereço de envio atualizado** nas Preferências de envio
+- **Mantenha seu endereço de envio atualizado** em **Endereços de remessa** (no Android, **Endereços de Entrega**)
 - **Avise o comprador se houver atraso,** pelas mensagens
 
 ## Perguntas frequentes
 
 **Quem paga o frete?**
-O comprador. O valor é calculado automaticamente e aparece no checkout.
+O comprador, exceto quando o frete é grátis ou fica mais barato com um cupom ou uma promoção de frete. O valor é calculado automaticamente e aparece no checkout.
 
 **Posso usar outra transportadora além dos Correios?**
 Hoje, as etiquetas da Jamble são dos Correios.
 
 **Quantos dias tenho para enviar?**
-Costuma ser de cerca de 10 dias depois que a venda é confirmada, e pode chegar a até 20 dias em situações excepcionais, como uma greve dos Correios. O prazo exato aparece no pedido, em **Prazo de envio**.
+Hoje, são 20 dias a partir da confirmação da venda. O prazo aparece no pedido, em **Prazo de envio**.
 
 **E se eu não conseguir enviar no prazo?**
-O pedido aparece como **Envio atrasado**. Envie o quanto antes: depois de alguns dias, a venda é cancelada e o comprador é reembolsado.
+O pedido aparece como **Envio atrasado**. Envie o quanto antes: se o pacote não for postado em 5 dias, ele é cancelado e o comprador é reembolsado.
 
 **E se o comprador reclamar do frete?**
 O frete depende do perfil de envio, do peso, do tamanho e da distância. Confira se o perfil de envio do produto está correto. Se algo parecer errado, fale com o suporte.

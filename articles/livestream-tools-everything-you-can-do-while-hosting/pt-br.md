@@ -46,11 +46,11 @@ Você pode buscar um produto em **Pesquisar uma listagem** e arrastar os itens p
 
 ### Adicionar produtos durante a live
 
-![Menu com as opções Nova listagem rápida, Clonar listagens de lives anteriores e Cancelar](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/livestream-tools-everything-you-can-do-while-hosting__add-products-sheet__pt-br__v3.png)
+![Menu com as opções Nova listagem rápida, Clonar anúncios e Cancelar](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/livestream-tools-everything-you-can-do-while-hosting__add-products-sheet__pt-br__v3.png)
 
 Toque no botão **+** e escolha:
 - **Nova listagem rápida**: cria um produto sem sair da live
-- **Clonar listagens de lives anteriores**: traz produtos de uma live passada
+- **Clonar anúncios**: abre uma tela para clonar produtos da sua Loja ou de lives anteriores
 
 ## Vendas
 
@@ -127,7 +127,7 @@ No painel você vê o resumo da live (total vendido, valor depois das taxas, ite
 ## Perguntas frequentes
 
 **Posso adicionar produtos com a live em andamento?**
-Sim. Toque em **+** e crie uma **Nova listagem rápida** ou clone produtos de uma live anterior.
+Sim. Toque em **+** e crie uma **Nova listagem rápida** ou toque em **Clonar anúncios** para trazer produtos da sua Loja ou de uma live anterior.
 
 **Posso rodar duas vendas de ofertas ao mesmo tempo?**
 Não. Só uma venda fica em destaque por vez. Itens de **Comprar Agora** com estoque continuam disponíveis enquanto você apresenta outro produto.

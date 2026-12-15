@@ -10,6 +10,7 @@ Este guia explica como funciona o modo de venda **Comprar agora** nas suas lives
 2. Os compradores veem o produto com o seu preço fixo.
 3. Quem tocar para comprar leva o produto por esse preço, mais o frete.
 4. Se você tiver várias unidades, o app mostra quantas ainda restam.
+5. Depois da live, você confirma as vendas em **Confirmar Vendas**. A venda só é fechada quando você a confirma.
 
 Não há cronômetro nem disputa. O preço que você definiu é o preço que o comprador paga.
 

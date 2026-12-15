@@ -7,7 +7,7 @@ Promotions are a tool to attract buyers and make your live more exciting. There 
 - **Shipping:** people who buy in your live get a shipping discount. The screen shows "Economize no frete" (Save on shipping) and how many spots are left, a good reason to buy right away.
 - **Battle:** buyers compete in teams and the best players of the winning team take the prizes. Your live turns into a game.
 
-Here you'll see how to create, add and start a promotion, how the Saldo Marketing (Marketing balance) works and Jamble's Cyber Week gift.
+Here you'll see how to create, add and start a promotion, and how the Saldo Marketing (Marketing balance) works.
 
 ## Before you start
 
@@ -19,7 +19,7 @@ You need:
 
 ## Where to find it
 
-In the app, open **Configurações** (Settings) and tap **Marketing**. The screen has three tabs:
+On iPhone, open **Ajustes** (Settings) > **Minha loja** (My shop) > **Marketing**. On Android, open **Configurações** (Settings) and, in the **Vender** (Sell) section, tap **Marketing**. The screen has three tabs:
 
 - **Carteira** (Wallet): your Marketing balance, the **Adicionar créditos** (Add credits) button and the **Histórico** (History) of your credits
 - **Promoções** (Promotions): the promotions you created, ready to use in any live
@@ -31,7 +31,7 @@ In My lives, lives with a promotion are marked and take you straight to this scr
 
 The Marketing balance is separate from your sales and can only be used for promotions in your lives. It can hold two kinds of credit:
 
-- **Créditos Jamble** (Jamble credits): offered by Jamble, like the Cyber Week gift
+- **Créditos Jamble** (Jamble credits): offered by Jamble, for example in campaigns
 - **Créditos comprados** (Purchased credits): credits you add yourself, if you want
 
 Jamble credits are used first. Credits can't be withdrawn and don't change anything in your sales earnings.
@@ -55,7 +55,7 @@ Then set the limit per person and how many people can take part. The app shows t
 - The **Divisão do prêmio** (Prize split): Proporcional (by each person's points in the winning team), Igual (same amount for each winner) or Por posição (by ranking)
 - The number of **Vencedores** (Winners) and the **Duração** (Duration)
 
-Battle prizes reach the winners as shipping coupons.
+Battle prizes arrive as shipping discount coupons for the players of the winning team that the app names and who are still in the live when the battle ends. The coupon is personal, can't be transferred and can only be used on Jamble. The result depends only on each team's points, and taking part doesn't require a purchase.
 
 After you create it, only the promotion's name can be changed. It stays saved in Promoções (Promotions) and can be used in several lives.
 
@@ -71,7 +71,7 @@ Confirming doesn't start the promotion: it stays **Não iniciada** (Not started)
 
 ### Step 4: start it during the live
 
-While you're live, open the live's promotions and tap **Iniciar promoção** (Start promotion) for shipping or **Iniciar batalha** (Start battle).
+While you're live, open the live's promotions and tap **Iniciar promoção** (Start promotion) for shipping or **Iniciar battle** (Start battle).
 
 - **Shipping:** the discount applies to purchases made from that moment on. Earlier purchases don't get the discount
 - **Battle:** it starts right away and lasts the chosen time, or until the live ends
@@ -91,22 +91,9 @@ In **Lives promovidos** (Promoted lives), open the promotion to see the budget, 
 
 Everything shows in Carteira (Wallet) > Histórico (History).
 
-## Cyber Week: a gift from Jamble
-
-From 11/30 to 12/04, Jamble gives you **3% of your live sales** (product value, shipping not included) as credits in your Marketing balance. Jamble pays for it, nothing comes out of your sales and your fee stays the same.
-
-- It applies to live sales confirmed during this period. Shop (Loja) sales don't count
-- The credit arrives when the live's sales are confirmed
-- In History, it shows with the live's name
-- You don't need to turn anything on
-- **Heads up:** what counts is when you confirm your sales. Went live on Friday? Confirm before midnight (11:59 PM on 12/04)
-
-**Example:** sold $10,000 in lives this week? Jamble gives you $300 in credits. That's enough to take $10 off shipping for 30 buyers in your next live.
-
 ## Tips
 
 - Announce the promotion at the start of the live and start it early: only purchases after it starts get the shipping discount
-- Use your Cyber Week credits on a shipping promotion to encourage buyers who purchase several items
 - Pick a battle duration you can keep to and remind the chat to stay until the end
 - Check your History to see where each credit came from
 
@@ -121,10 +108,6 @@ From 11/30 to 12/04, Jamble gives you **3% of your live sales** (product value, 
 **If I end a shipping promotion, do buyers who already bought lose the discount?** No. New orders stop getting the discount, but discounts already reserved stay valid.
 
 **Does the buyer need to do anything?** No. The discount shows at checkout for purchases in the live and is confirmed with the payment.
-
-**When do I get the Cyber Week gift?** When the live's sales are confirmed. The credit shows in Carteira (Wallet) > Histórico (History).
-
-**Does it apply to Shop sales?** No. Only to live sales from 11/30 to 12/04.
 
 ## Need help?
 

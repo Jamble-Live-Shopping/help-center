@@ -14,12 +14,12 @@ Se o vídeo não abrir, assista no [YouTube](https://www.youtube.com/watch?v=QFt
 
 O Seller Hub é para quem já vende no Jamble. Se você ainda não é vendedor, faça sua solicitação pelo app. Veja [Solicitar para Vender na Jamble](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288078).
 
-Entrar no site não cria uma conta nova e não muda nada no seu perfil.
+Entre com o mesmo telefone, ou a mesma conta Google ou Apple, que você usa no app. Se o número ainda não tem conta, o site cria uma conta nova, mas o pedido para vender é feito só pelo app. Entrar no site não muda nada no seu perfil.
 
 ## Como entrar
 
 1. No computador, acesse **jamble.com/seller/dashboard**.
-2. Digite o mesmo telefone da sua conta no app e clique em **Receber código no WhatsApp**. Se o código não chegar, clique em **Reenviar por SMS**.
+2. Digite o mesmo telefone da sua conta no app e clique em **Receber código**. O código chega pelo WhatsApp. Se o código não chegar, clique em **Reenviar por SMS**.
 3. Digite o código de 6 números.
 
 Se você entra no app com Google ou Apple, também pode usar **Entrar com Google** ou **Entrar com Apple**.
@@ -112,7 +112,7 @@ Não. O Seller Hub funciona no navegador. O OBS é opcional, só se você quiser
 Sim. É a mesma conta, então produtos, lives, vendas e mensagens aparecem nos dois.
 
 **Posso criar uma conta ou pedir para vender pelo site?**
-Não. A conta e a solicitação para vender são feitas pelo app. Depois de aprovado, você entra no Seller Hub com a mesma conta.
+Você pode criar uma conta pelo site, mas a solicitação para vender é feita pelo app. Depois de aprovado, você entra no Seller Hub com a mesma conta.
 
 **O Seller Hub mostra "Desative sua VPN". O que eu faço?**
 Desligue a VPN do computador ou do navegador e recarregue a página. Com a VPN desligada, o Seller Hub abre normalmente.

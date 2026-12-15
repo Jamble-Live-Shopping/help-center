@@ -21,7 +21,7 @@ Most collectibles, such as cards and diecast models, have no size or color. In t
 
 ## Where size and color show up in the form
 
-In fashion categories, such as clothing and footwear, the product creation form shows the **Size** and **Color** fields once you choose the item's category.
+In fashion categories, such as clothing and footwear, the product creation form shows the **Size** and **Color** fields. The **Size** field shows up once you choose the item's **Gender** and **Type**.
 
 ![Size and Color fields in the product creation form, each with a selected value](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/variants-for-sellers-sizes-and-colors__screen-1__en__v3.png)
 
@@ -62,7 +62,7 @@ Each listing has its own quantity. When a unit sells, that listing's quantity go
 
 - **Put the size in the title.** Buyers look quickly during a live. "Nike Air Max 90, 42, black" is clear right away
 - **Use Multi for items with several colors.** If the item has more than one main color, such as a printed T-shirt, choose **Multi** instead of a single color
-- **Use One Size for universal items.** Caps, bags and most accessories use **One Size**
+- **Use One Size for one-size-fits-all pieces.** Bags have no size field. In Accessories, size only shows up for Belt, so caps have no size
 - **Use Other Size when yours is not in the list.** Choose **Other Size** and put the exact size in the title or description
 - **Review the copy before publishing.** The copy keeps everything from the original. Check the photo, price and size before saving
 
@@ -75,10 +75,10 @@ No. Each listing has one size. If you have the same item in several sizes, creat
 No. Each listing has one color. If the item has several colors, choose **Multi**.
 
 **Why don't I see the Size field?**
-The **Size** field shows up in fashion categories, such as clothing and footwear, once you choose the item's category. In categories like cards and collectibles, it doesn't show up.
+The **Size** field shows up in fashion categories, such as clothing and footwear, once you choose the item's **Gender** and **Type**. It doesn't show up in Bags, and in Accessories it only shows up for Belt. In categories like cards and collectibles, it doesn't show up either.
 
 **Are size and color required?**
-No, but we recommend filling them in. Buyers use this information to decide.
+In most categories, no, but we recommend filling them in. In Sporting Goods > Soccer, **Size** is required for jerseys, shorts and tracksuits. Buyers use this information to decide.
 
 ## Need help?
 

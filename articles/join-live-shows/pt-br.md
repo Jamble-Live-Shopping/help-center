@@ -24,7 +24,7 @@ Você também pode usar a busca para encontrar um vendedor e entrar na live pela
 - Fazer ofertas ou comprar quando a venda de um produto começar
 - Conferir e alterar seus dados para a live, como forma de pagamento, endereço e tipo de entrega, pelo botão da carteira (**Meus dados nesta live**)
 - Enviar stickers usando gems, para apoiar o vendedor
-- Participar das batalhas, quando o vendedor fizer uma, comprando ou enviando gems para o seu time
+- Participar das batalhas, quando o vendedor fizer uma. Você soma pontos para o seu time com as ações mostradas nas regras da batalha, como compras e gems enviadas. As gems são grátis e não podem ser compradas, e participar não exige compra
 - Compartilhar a live com amigos
 - Denunciar um problema na live
 
@@ -36,7 +36,7 @@ O vendedor escolhe o tipo de venda de cada produto:
 - **Morte Súbita:** funciona como as ofertas em tempo real, mas o cronômetro não muda. Quando chega a zero, a venda acaba
 - **Comprar Agora:** preço fixo. Quem comprar primeiro leva
 
-Vence quem tiver a maior oferta quando o tempo acabar. Depois de ganhar, você tem alguns minutos para pagar, no cartão ou no Pix. Veja todos os detalhes em [Como Comprar?](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/10870621).
+Quando o tempo acaba, a maior oferta é enviada ao vendedor. Se ela for sua, você tem alguns minutos para pagar, no cartão ou no Pix. A compra só é fechada quando o vendedor confirma a venda, depois da live. Se ele não confirmar, o valor volta inteiro para você. Veja todos os detalhes em [Como Comprar?](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/10870621).
 
 ## Promoções de frete
 
@@ -51,10 +51,14 @@ Alguns vendedores fazem uma promoção de frete na live. Quando ela começa, a l
 
 Em produtos como pacotes de cartas, o app pergunta, depois do pagamento, se você permite que o vendedor abra o item na live. O app mostra o que muda quando o item é aberto antes de você escolher. Se você não responder, o item fica lacrado e é enviado assim.
 
+Você também pode definir uma preferência para a live inteira: abra **Meus dados nesta live** > **Abertura de produtos** e escolha **Perguntar a cada compra**, **Abrir na live** ou **Manter lacrado**.
+
+Um item aberto na live a seu pedido não pode mais ser devolvido por arrependimento. A garantia legal continua valendo, inclusive se o conteúdo não corresponder ao anunciado.
+
 ## Dicas importantes
 
 - Para fazer ofertas, sua conta precisa estar pronta para comprar, com CPF, endereço e forma de pagamento. Veja [Como configurar sua conta para comprar?](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/10373403)
-- Uma oferta enviada é um compromisso de compra. Se você ganhar, faça o pagamento a tempo
+- Uma oferta enviada é um compromisso de compra. Se a sua oferta for a maior, faça o pagamento a tempo
 - Alguns vendedores informam condições específicas durante a live. Fique atento ao que o vendedor diz e às informações do produto
 
 ## Precisa de ajuda?

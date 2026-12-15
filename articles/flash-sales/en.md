@@ -26,11 +26,11 @@ When creating or editing a listing, select **Buy It Now** as the sell mode. You'
 
 ![Buy It Now sell mode screen with the Flash sale toggle on, showing Discount and Timer fields](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/flash-sales__flash-sales-config__en__v2.png)
 
-The section shows three fields to fill in when the **Flash sale** toggle is on.
+With the **Flash sale** toggle on, you fill in the price and the two new fields.
 
 - **Price.** The full price of the product. The discount is calculated from here.
-- **Discount (%).** The percentage off. You can set any value between 10 and 90 percent. On a $200.00 product with a 30 percent discount, the buyer pays $140.00.
-- **Timer (Seconds).** How long the Flash Sale lasts. You choose it within the limits shown in the app.
+- **Discount (%)** on iPhone, **Discount** on Android. The percentage off. You can set any value between 10 and 90 percent. On a $200.00 product with a 30 percent discount, the buyer pays $140.00.
+- **Timer.** How long the Flash Sale lasts, in seconds. You choose it within the limits shown in the app.
 
 Save the listing. The Flash Sale is configured and ready to be activated during your show.
 
@@ -120,4 +120,4 @@ No. The discount and timer are set when you create the listing. To change them, 
 
 ## Need help?
 
-Contact us through the app chat or email support@jambleapp.com.
+Contact us through the app chat or email support@jamble.com.

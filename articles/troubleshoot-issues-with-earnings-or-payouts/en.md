@@ -49,7 +49,7 @@ If the withdrawal keeps failing with the correct details, contact support and sh
 A withdrawal usually arrives within 5 business days, depending on your bank.
 
 - Check the status in **Histórico de saques**
-- If it is **Criado** (created) or **Pendente** (pending), tap **Não recebeu ainda?** (didn't receive yet?) and then **Atualizar** (refresh) to see the latest status
+- If it is **Criado** (created) or **Pendente** (pending), tap **Não recebeu ainda?** (on Android, **Ainda não recebeu?**; both mean didn't receive yet?) and then **Atualizar** (refresh) to see the latest status
 - If it has taken longer than that, contact support and share the withdrawal number
 
 ## Issue 5: My registration was refused
@@ -68,6 +68,7 @@ While the change is being finalized, withdrawals may be paused. Afterwards, the 
 - Shipping is paid by the buyer and is not part of your earnings
 - Cancelled or refunded sales do not reach the wallet
 - Sales still in **Vendas pendentes** go into a later withdrawal
+- If you use [Recebimento Antecipado](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588903) (early payout), early payout fees, including for earlier sales, can reduce your withdrawal. In **Detalhes do saque** (payout details), the sales with a fee show the **Taxa de antecipação** (early payout fee) taken off
 
 To see each sale, open **Ajustes** > **Minhas vendas** (my sales).
 

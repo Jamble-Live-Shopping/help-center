@@ -3,6 +3,8 @@ slug: cancel-an-order-as-a-seller
 collection_id: 19177937
 default_locale: pt-br
 
+state: published
+
 locales:
   pt-br:
     title: 'Confirmar, recusar ou cancelar uma venda'

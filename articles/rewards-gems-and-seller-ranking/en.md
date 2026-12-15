@@ -6,7 +6,7 @@ This guide explains what **gems** are, how buyers earn and use gems in your live
 
 ## What gems are
 
-Gems are Jamble's way for buyers to show support. They have no cash value, they are not coupons and they do not turn into discounts. Buyers use them to send animated emojis during lives and show support to sellers.
+Gems are Jamble's way for buyers to show support. They are free, cannot be bought and have no cash value. They are not coupons either, and they do not turn into discounts. Buyers use them to send animated emojis during lives and show support to sellers.
 
 As a seller, you don't need to do anything to take part. It all happens automatically during your lives.
 
@@ -66,7 +66,7 @@ The seller ranking is separate from battles. Each has its own rules and scoring.
 No. Gems have no cash value. They count for the ranking and for battles. Your income comes from your sales.
 
 **Are gems coupons?**
-No. Gems are for sending emojis in lives. Coupons give a shipping discount and are a different thing.
+No. Gems are for sending emojis in lives. Coupons give a discount on purchases or shipping and are a different thing.
 
 **How often does the ranking change?**
 Your position updates during the month as you earn points, and the ranking restarts at the beginning of the next month.

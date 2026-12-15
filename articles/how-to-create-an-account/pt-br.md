@@ -11,10 +11,10 @@ Criar uma conta na Jamble é rápido e gratuito. Você precisa ter **18 anos ou 
 ## Passo a passo
 
 1. Baixe o app Jamble na App Store ou no Google Play.
-2. Abra o app e informe o seu número de telefone. Você também pode entrar com Google ou, no iPhone, com Apple, em **Outros Métodos de Login**.
+2. Abra o app e informe o seu número de telefone. Você também pode entrar com Google: no Android, toque em **Continuar com Google**. No iPhone, toque em **Outros Métodos de Login** para entrar com Google ou Apple.
 3. Digite o código que você recebeu por WhatsApp ou SMS.
 4. Complete os seus dados, como nome, CPF e e-mail.
-5. Se alguém indicou a Jamble para você, use o código de convite durante o cadastro.
+5. Se alguém indicou a Jamble para você, use o código de convite durante o cadastro. O código precisa ser usado antes da sua primeira compra.
 6. Escolha as categorias que você curte para personalizar as lives que aparecem para você.
 
 Ao continuar, você concorda com os **Termos de serviço** e a **Política de Privacidade** da Jamble.

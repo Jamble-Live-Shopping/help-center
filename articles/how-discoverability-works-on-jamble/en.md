@@ -19,7 +19,7 @@ This guide explains how buyers find lives, products and sellers on Jamble, and w
 
 ## Where buyers find you
 
-The bottom bar of the app has five tabs: the lives tab (**Ao vivo** (Live) on iPhone, **Live** on Android), **Loja** (Shop), **Atividade** (Activity), **Ganhos** (Rewards) and **Perfil** (Profile).
+The bottom bar of the app has five tabs: the lives tab (**Ao vivo** (Live) on iPhone, **Live** on Android), **Loja** (Shop), **Ganhos** (Rewards), **Atividade** (Activity) and **Perfil** (Profile).
 
 Buyers discover sellers mainly in three places:
 

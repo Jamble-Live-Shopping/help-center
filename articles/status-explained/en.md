@@ -12,27 +12,27 @@ Each purchase on Jamble has a status that shows which step your order is at, fro
 ## Where to see your orders
 
 1. Open your profile.
-2. Tap **Minhas compras** (My purchases). You also find this option in **Ajustes** (Settings).
+2. Tap **Minhas compras** (My purchases). You also find this option in **Ajustes** (Settings; on Android, **Configurações**).
 3. Tap the order to see the details, the shipping address and the tracking.
 
-In the list, you can filter your orders by step, such as **Aguardando o vendedor** (Awaiting the seller, for Loja purchases the seller has not confirmed yet), **Aguardando Envio** (Awaiting shipment), **Em Entrega** (In delivery) or **Concluído** (Completed).
+In the list, you can filter your orders by step, such as **Aguardando o vendedor** (Awaiting the seller, for purchases made in a live or in the Loja that the seller has not confirmed yet), **Aguardando Envio** (Awaiting shipment), **Em Entrega** (In delivery) or **Concluído** (Completed).
 
 ## What each status means
 
-- **Aguardando Confirmação do Vendedor** (Awaiting seller confirmation): shows for Loja (shop) purchases. The seller still has to confirm that the product is available. If they do not confirm in time, the purchase is canceled and you are refunded automatically
-- **Confirmado** (Confirmed) or **Aguardando Envio** (Awaiting shipment): the purchase is confirmed and the seller is preparing the shipment. For purchases made in lives, the seller confirms the sales after the live ends. If they do not confirm in time, you get a refund
+- **Aguardando Confirmação do Vendedor** (Awaiting seller confirmation): shows for purchases made in a live or in the Loja (shop) that the seller has not confirmed yet. For purchases made in lives, the seller confirms the sales after the live ends. At this step, you can cancel the order by tapping **Cancelar Pedido** (Cancel order). If the seller does not confirm in time, the purchase is canceled and you are refunded automatically
+- **Confirmado** (Confirmed) or **Aguardando Envio** (Awaiting shipment): the purchase is confirmed and the seller is preparing the shipment
 - **Em Entrega** (In delivery): the seller dropped off the package. You can now follow the tracking in the order
 - **Entregue** (Delivered): the package was delivered. Check the product and tap **Confirmar Pedido** (Confirm order)
-- **Concluído** (Completed): the order is finished
+- **Concluído** (Completed): the order is finished. You keep your right to withdraw from the purchase within 7 days of receiving it, and the legal warranty
 - **Cancelado** (Canceled): the purchase was canceled. When there is money to give back, the refund goes to the same payment method
 - **Sob Investigação** (Under investigation): you or the seller contacted support about a problem, and our team is looking into it
 - **Devolução em Andamento** (Return in progress): the package is going back to the seller
 
 ## Shipping deadline
 
-The shipping deadline is usually about 10 days after the sale is confirmed. In exceptional situations, such as a Correios strike, it can be extended to up to 20 days. The exact deadline always shows in the order, under **Prazo de envio** (Shipping deadline).
+The shipping deadline is shown on the order. Today it is 20 days from when the sale is confirmed.
 
-If the seller does not ship within the deadline, the purchase is canceled automatically a few days later and you get a refund.
+If the seller does not ship within the deadline and the package is not dropped off in the next 5 days, the purchase is canceled automatically and you get a refund.
 
 ## Tracking the delivery
 
@@ -44,14 +44,14 @@ When the order is **Em Entrega** (In delivery), open it in **Minhas compras** (M
 
 ## When the package arrives
 
-- If tracking does not show the delivery yet, you can tell us you received it: in the order, tap **Recebido?** (Received?) and then **Pacote recebido** (Package received)
+- If tracking does not show the delivery yet, you can tell us you received it: in the order, tap **Marcar como Recebido** (Mark as received) and, in the **Já recebeu?** (Already received?) window, tap **Pacote recebido** (Package received)
 - Check the product and confirm the order. If you do not confirm it, the order is completed automatically a few days after delivery. The deadline shows in the app
-- If there is a problem with the product, contact support as soon as possible, ideally before you confirm the order
+- If there is a problem with the product, contact support as soon as possible, ideally before you confirm the order. Once the order is completed, you still have your right to withdraw and the legal warranty. See [Returns & Refunds](https://intercom.help/jamble-bb4bea116bbe/en/articles/10374377)
 
 ## Key tips
 
 - Check your shipping address before you pay. If you notice a mistake afterwards, contact the seller and support as soon as possible
-- To report a problem, go to **Ajustes** (Settings) > **Contate o suporte** (Contact support) > **Ajuda com pedidos** (Help with orders) and pick the order
+- To report a problem, go to **Ajustes** (Settings) > **Contate o suporte** (Contact support) > **Ajuda com pedidos** (Help with orders) and pick the order. On Android, go to **Configurações** (Settings) > **Contate o Suporte** (Contact support) > **Problema com um pedido** (Issue with an order)
 
 ## Frequently asked questions
 

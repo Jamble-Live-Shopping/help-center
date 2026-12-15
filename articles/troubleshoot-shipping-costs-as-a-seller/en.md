@@ -14,7 +14,7 @@ You do not set the shipping cost. Jamble calculates it automatically based on:
 - **The buyer's delivery preference**: **Mais barato** (Cheapest) or **Premium**
 - **How many items the buyer gets** from you. Each extra item only adds the difference in shipping
 
-The buyer sees the shipping cost before paying and pays it at checkout. Jamble's commission is calculated on the product price, without shipping.
+The buyer sees the shipping cost before paying and pays it at checkout, except when shipping is free or reduced by a coupon or a shipping promotion. Jamble's commission is calculated on the product price, without shipping.
 
 ## Common issues
 
@@ -31,6 +31,7 @@ The buyer sees the shipping cost before paying and pays it at checkout. Jamble's
 2. **Review your Preferências de envio** (Shipping preferences). If your items allow it, keep Mini and PAC on
 3. **Encourage buying several items.** In the same live, shipping for extra items is only the difference
 4. **Explain to the buyer** that shipping depends on weight, size, distance and service
+5. **Create a shipping promotion.** In **Marketing**, you can give a shipping discount in your lives. See [Promotions: shipping discounts and battles in your lives](https://intercom.help/jamble-bb4bea116bbe/en/articles/18669885)
 
 ### "Shipping looks too cheap"
 
@@ -42,7 +43,7 @@ The buyer sees the shipping cost before paying and pays it at checkout. Jamble's
 
 ### "Different buyers see different shipping costs for the same product"
 
-This is normal. Shipping depends on the distance to each buyer, each buyer's delivery preference and how many items each one gets.
+This is normal. Shipping depends on the distance to each buyer, each buyer's delivery preference and how many items each one gets. A buyer can also have a coupon, including a free-shipping one, or benefit from a shipping promotion in your live.
 
 ### "Shipping changed for the same product"
 
@@ -72,10 +73,10 @@ If you edit a shipping profile, the products that use it also use the new measur
 ## Frequently asked questions
 
 **Can I set the shipping price?**
-No. Shipping is calculated automatically.
+No. Shipping is calculated automatically. To lower shipping for buyers, you can create a shipping promotion.
 
 **Can I change shipping after the sale?**
-No. The buyer pays for shipping at the time of purchase, and that amount does not change afterwards.
+No. The buyer pays for shipping at the time of purchase, except when shipping is free or reduced by a coupon or a shipping promotion. That amount does not change afterwards.
 
 **Why is shipping to some regions more expensive?**
 Shipping depends on distance. Shipping to more distant regions usually costs more.

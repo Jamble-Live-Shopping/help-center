@@ -22,14 +22,14 @@ Você pode usar os dois juntos. Por exemplo, quantidade 5 de um lote com 3 boost
 
 Ao criar ou editar um produto, no app ou no Seller Hub, procure o campo **Quantidade**. O valor começa em 1.
 
-Toque em **+** para aumentar, em **−** para diminuir, ou digite o número. A quantidade mínima é 1. Existe um limite máximo por anúncio: quando você chega nele, o botão **+** fica desativado. Salve o produto para confirmar.
+Toque em **+** para aumentar, em **−** para diminuir, ou digite o número. A quantidade vai de 1 a 1000 por anúncio: quando você chega no máximo, o botão **+** fica desativado. Salve o produto para confirmar.
 
 ## Vender em Lote
 
 Logo abaixo da quantidade fica a opção **Lote**, com a descrição "Várias unidades idênticas vendidas como um único anúncio".
 
 1. Ative **Lote**
-2. O campo **Unidades do lote** aparece. Ele começa em 2
+2. O campo **Unidades do lote** aparece. Ele começa em 2 e vai até 10
 3. Ajuste quantas unidades vão em cada lote
 4. Coloque no preço o valor do lote inteiro
 
@@ -57,7 +57,7 @@ Quando você fixa um produto com várias unidades, o comprador vê quantas resta
 
 **Ofertas em Tempo Real e Morte Súbita**
 
-- Cada venda vale para uma unidade, e quem ganha leva essa unidade
+- Cada venda vale para uma unidade. Quando o tempo acaba, a maior oferta é enviada a você, e essa unidade só é vendida quando você confirma a venda em **Confirmar Vendas**, depois da live
 - Depois de cada venda, a contagem de unidades restantes é atualizada, e você pode iniciar a venda da próxima unidade
 
 Quando a última unidade é vendida, o produto fica esgotado.

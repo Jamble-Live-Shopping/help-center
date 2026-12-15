@@ -59,7 +59,7 @@ Você acompanha o pedido e o rastreio no app.
 
 ## Cancelar uma compra da Loja
 
-Você pode cancelar o pedido enquanto o vendedor ainda não confirmou a venda. Abra o pedido e toque em **Cancelar pedido**. Depois que o vendedor confirma, o pedido segue para o envio e, se precisar de ajuda, fale com o nosso suporte.
+Você pode cancelar o pedido enquanto o vendedor ainda não confirmou a venda. Abra o pedido e toque em **Cancelar Pedido**. Depois que o vendedor confirma, você ainda pode cancelar até o envio, com reembolso integral: fale primeiro com o vendedor pelas **Mensagens** e, se ele não resolver, com o nosso suporte.
 
 O reembolso volta para a mesma forma de pagamento, em até 5 dias úteis. O prazo pode variar conforme o seu banco ou cartão.
 

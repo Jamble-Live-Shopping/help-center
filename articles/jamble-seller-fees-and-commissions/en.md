@@ -8,7 +8,7 @@ This guide shows how much Jamble charges per sale, how the commission is calcula
 
 Jamble's standard commission is **10%** of the price of the product sold. It is deducted automatically before the amount reaches your wallet. You never have to pay anything manually.
 
-The commission applies to sales in lives and to sales in the Loja (shop).
+The commission applies to sales in lives and to sales in the Loja (shop). In campaigns and promotions announced in the app, the rate can be lower.
 
 ### How it works in practice
 
@@ -30,9 +30,9 @@ The payment processing fee (Pix or card) is paid by the buyer and shows in the o
 
 ## When is the commission charged?
 
-The commission is deducted **when the sale is completed**, after the buyer receives the item. Your wallet always shows the amount you receive, with the commission already taken out.
+The commission is deducted automatically **when the buyer pays**: your share arrives without it. Your wallet always shows the amount you receive, with the commission already taken out.
 
-If an order is **cancelled or refunded**, no commission is charged.
+If an order is **cancelled or refunded**, the commission is reversed. You pay no commission on that order.
 
 ## Where to see the fees for each sale
 
@@ -61,10 +61,10 @@ No. The commission is calculated only on the product price.
 The buyer. It shows in the order summary before payment and does not come out of your earnings.
 
 **What if the order is cancelled?**
-No commission is charged on cancelled or refunded orders.
+The commission is reversed. You pay no commission on cancelled or refunded orders.
 
 **Is the commission deducted before or after I see my earnings?**
 Before. Your wallet always shows the amount you receive, with the commission already taken out.
 
 **Can the commission change?**
-If it changes, Jamble lets you know in advance.
+Yes. An increase is announced at least 15 days ahead. A reduction, including a lower campaign rate, can apply right away, for the period shown in the app.

@@ -26,7 +26,7 @@ The address marked **Padrão** (Default) is the one used on your labels. If you 
 
 ## Step 2: Open your shipping preferences
 
-In **Ajustes**, in the **Vender** (Sell) section, tap **Preferências de envio** (Shipping preferences). On this screen you choose the Correios services and the label format. After changing what you want, tap **Salvar** (Save).
+On iPhone, open **Ajustes** (Settings) > **Minha loja** (My shop) > **Preferências de envio** (Shipping preferences). On Android, open **Configurações** (Settings) and, in the **Vender** (Sell) section, tap **Preferências de Envio**. On this screen you choose the Correios services and the label format. After changing what you want, tap **Salvar** (Save).
 
 ### Correios services
 

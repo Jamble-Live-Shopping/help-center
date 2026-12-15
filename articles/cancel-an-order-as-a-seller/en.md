@@ -29,9 +29,9 @@ You have a few days after the live ends to confirm, and the time left shows on t
 
 Once every sale in the package is confirmed, you can create the label and ship. If you decline a sale, the buyer is refunded. This action cannot be undone.
 
-You can also open the sale in **Ajustes** > **Minhas vendas** (my sales) and use the **Confirmar** or **Recusar** buttons at the bottom of the screen.
+You can also open the sale in **Ajustes** > **Minhas vendas** (my sales) and use the **Confirmar** (confirm) or **Rejeitar** (reject) buttons at the bottom of the screen.
 
-As long as you have not confirmed yet, the buyer can cancel the Loja order in the app. In that case, the sale disappears from your pending sales and the buyer is refunded.
+As long as you have not confirmed yet, the buyer can cancel the order in the app, whether it is from a live or the Loja. In that case, the sale disappears from your pending sales and the buyer is refunded.
 
 ## Cancel a sale you already confirmed
 
@@ -73,9 +73,9 @@ If the package has already been dropped off, cancelling in the app may not be av
 
 ## Automatic cancellation for late shipping
 
-The shipping deadline is usually about 10 days after the sale is confirmed. In exceptional situations, such as a Correios strike, it can be extended to up to 20 days. The exact deadline always appears on the order, under Prazo de envio (shipping deadline).
+The shipping deadline is shown on the order, under Prazo de envio (shipping deadline). Today it is 20 days from when the sale is confirmed.
 
-If the deadline passes, the order shows **Envio atrasado** (shipping overdue). If the item is still not dropped off a few days later, the sale is cancelled and the buyer is refunded automatically.
+If the deadline passes, the order shows as **Envio atrasado** (shipping overdue) and, if the parcel is not dropped off within 5 days, it is cancelled and the buyer is refunded.
 
 ## Important tips
 
@@ -97,7 +97,7 @@ No. Confirmation only becomes available after the live ends.
 The sale is cancelled when the time shown in the app runs out, and the buyer is refunded.
 
 **Can the buyer cancel?**
-Yes, for Loja orders, as long as you have not confirmed the sale yet. Purchases made in a live cannot be cancelled by the buyer in the app.
+Yes. The buyer can cancel any purchase, including one made in a live, until it ships. As long as you have not confirmed the sale, they cancel in the app. After that, they ask you for the cancellation in the chat or ask support.
 
 **Does cancelling hurt my account?**
 An occasional cancellation for a real reason is normal. Frequent cancellations can lead to restrictions on the account.

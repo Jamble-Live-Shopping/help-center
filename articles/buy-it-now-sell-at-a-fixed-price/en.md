@@ -10,6 +10,7 @@ This guide explains how the **Comprar agora** (buy now) sell mode works in your 
 2. Buyers see the product with your fixed price.
 3. Whoever taps to buy gets the product at that price, plus shipping.
 4. If you have several units, the app shows how many are left.
+5. After the live, you confirm the sales in **Confirm Sales**. The sale is only final once you confirm it.
 
 There is no timer and no competition. The price you set is the price the buyer pays.
 

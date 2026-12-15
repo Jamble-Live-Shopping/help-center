@@ -19,7 +19,7 @@ You need:
 **Common causes and fixes:**
 
 1. **Missing shipping address**
-   - Go to **Preferências de envio** (shipping preferences) and make sure your shipping address is complete
+   - Go to **Endereços de remessa** (shipping addresses; on Android, **Endereços de Entrega**) and make sure your shipping address is complete
    - Your CEP, street, number, city, and state must all be filled in
    - Try updating your CEP, the app auto-fills your address from the postal code
 
@@ -40,13 +40,21 @@ You need:
    - The label system uses a partner service to generate Correios labels. If this service is temporarily unavailable, label generation will fail
    - Wait a few minutes and try again. If it persists after 30 minutes, contact support
 
+6. **Invoice step pending**
+   - If the package shows **Adicionar NF** or **Isentar NF** (add or exempt the invoice), complete that step before generating the label. Without it, the app shows **Nota fiscal obrigatória** (invoice required)
+   - If the invoice is still being authorized, wait for the authorization and try generating the label again
+
+7. **Missing phone number**
+   - The shipping address needs a phone number
+   - Check that your address has a phone number in **Endereços de remessa** (shipping addresses; on Android, **Endereços de Entrega**)
+
 ### Error: Label generated but looks wrong
 
 **What it looks like:** The label PDF opens but the information doesn't look right.
 
 **What to check:**
 
-1. **Wrong sender address**: Your shipping address on the label should match the address in your shipping preferences. If it doesn't, update your address in **Preferências de envio** (shipping preferences) before generating new labels
+1. **Wrong sender address**: Your shipping address on the label should match the address saved in **Endereços de remessa** (shipping addresses; on Android, **Endereços de Entrega**). If it doesn't, update your address there before generating new labels
 2. **Wrong label format**: If the PDF size doesn't match your printer, change your label format in **Preferências de envio** (shipping preferences) (Meia página, Página inteira or Térmica)
 3. **Wrong items listed**: If the content declaration lists wrong items, this may be a bundling issue. Check if the right products are grouped in the correct bundle
 
@@ -67,7 +75,6 @@ Contact support if:
 - The label keeps failing after multiple attempts and you've verified your address
 - The buyer's address seems to be the problem and you can't fix it yourself
 - A label was generated with wrong information and you need it replaced
-- You've been charged for a label that couldn't be used
 - The label generation service has been down for more than an hour
 
 ## Important tips
@@ -79,18 +86,15 @@ Contact support if:
 
 ## Common questions
 
-**I was charged for a label but it didn't generate properly. Will I get a refund?**
-Contact support. If the label was purchased but couldn't be used, they can process a refund for the label cost.
-
 **Can I generate a label from a computer?**
 Yes. In the Seller Hub (jamble.com/seller/dashboard), open **Envios** to create and print your labels straight from your computer.
 
 **The label service is down. What should I do?**
-Wait and try again later. If it's been more than an hour, contact support. In the meantime, you can generate your own Correios label externally and add the tracking number to the order manually.
+Wait and try again later. If it's been more than an hour, contact support.
 
 **My CEP isn't recognized. What do I do?**
 Double-check that you're entering a valid 8-digit CEP. If your area is very new or remote, the CEP may not be in the database yet. Contact support for assistance.
 
 ## Need help?
 
-Contact us through the app chat or email support@jambleapp.com.
+Contact us through the app chat or email support@jamble.com.

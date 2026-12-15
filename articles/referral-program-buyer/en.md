@@ -8,8 +8,8 @@ How to invite friends to shop on Jamble, what you both get and when a referral c
 
 1. You share your invite link or code with a friend who does not use Jamble yet.
 2. Your friend creates an account and uses your code.
-3. Your friend gets a shipping coupon for their first purchases.
-4. When your friend makes purchases within the deadline, you get a reward too.
+3. Your friend gets a bonus for their first purchases, such as free shipping or a shipping coupon. The bonus shows in the app.
+4. When your friend's purchases reach the minimum product amount shown in the app, shipping not included, within the deadline, you get a reward too.
 
 The amounts and conditions always show on the app's referral screen, under **Indicar compradores** (refer buyers). They can change during special events, such as double dates.
 
@@ -25,21 +25,23 @@ Send the link or code through WhatsApp, Instagram or any other app.
 
 ### Step 3: Your friend uses the code
 
-Your friend needs to use the code soon after creating their account, within the time shown in the app. If the link does not apply the code on its own, they can tap **Tenho um código de convite** (I have an invite code) and type it in.
+Your friend needs to use the code soon after creating their account, within the time shown in the app and before their first purchase. If the link does not apply the code on its own, they can tap **Tenho um código de convite** (I have an invite code) and type it in.
 
 ### Step 4: The referral is completed
 
-The referral counts when your friend makes their first purchases within the deadline. You follow everything under **Suas Indicações** (your referrals).
+The referral counts when your friend's purchases reach the minimum product amount shown in the app, shipping not included, within the deadline. You follow everything under **Suas Indicações** (your referrals).
 
-## Shipping coupons
+## Your friend's bonus
 
-- Your friend's coupon gives a discount on the **shipping** of their purchases
+- Your friend's bonus gives a discount on the **shipping** of their purchases
 - Coupons have an expiration date, shown on the **Cupons** screen
 - See [Coupons on Jamble](https://intercom.help/jamble-bb4bea116bbe/en/articles/14431863)
 
 ## Important rules
 
 - **Only for people who do not have a Jamble account yet**
+- **The code must be used before your friend's first purchase**
+- **Only one code per account and per device**
 - **The code must be used by your friend, on their own device.** Codes used on your device do not count
 - **Fake referrals are cancelled,** such as accounts created only to get the reward
 
@@ -49,7 +51,7 @@ The referral counts when your friend makes their first purchases within the dead
 The amounts and conditions show on the app's referral screen, under **Indicar compradores**.
 
 **How long does my friend have to use the code?**
-Soon after creating their account, within the time shown in the app.
+Soon after creating their account, within the time shown in the app and before their first purchase.
 
 **My friend already had the app installed. Does the link work?**
 If the code is not applied on its own, your friend can tap **Tenho um código de convite** and type the code.

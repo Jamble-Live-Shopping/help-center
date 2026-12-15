@@ -31,7 +31,7 @@ When Recebimento Antecipado is on, your buyers can pay for eligible card purchas
 1. Open your wallet in the app, or **Carteira** (wallet) in the Seller Hub.
 2. Tap **Recebimento Antecipado** and follow the instructions.
 
-**Heads up:** this cannot be undone. Once you turn it on, Recebimento Antecipado stays on for your account.
+**Heads up:** the wallet has no option to turn it off. Once you turn it on, Recebimento Antecipado stays on for your account. If you want to turn it off, contact support: the request depends on the payment institution's conditions.
 
 ## Frequently asked questions
 
@@ -45,7 +45,10 @@ No. The fee of about 1% only applies to card payments.
 Early payout fees are taken from your wallet and can reduce a withdrawal, including for earlier sales or for sales that were refunded later. Check the details in your wallet.
 
 **Can I turn it off later?**
-No. Turning on Recebimento Antecipado cannot be undone.
+Not from the wallet, which has no option to turn it off. You can ask support, and the request depends on the payment institution's conditions.
+
+**Can the conditions change?**
+Changes to the fees, the timing or the rules on who can use Recebimento Antecipado are announced 30 days ahead.
 
 **Can my buyers only pay in installments if I turn it on?**
 Yes. Card installments are only offered to buyers of sellers who have Recebimento Antecipado on.

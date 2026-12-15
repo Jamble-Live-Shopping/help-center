@@ -63,7 +63,7 @@ If a buyer takes several of your products in the same purchase, they are shipped
 
 ## Fees
 
-The standard 10% commission also applies to Loja sales. Shipping is paid by the buyer. See [Jamble Seller Fees and Commissions](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288149).
+The standard 10% commission, unless a special condition is shown in the app, also applies to Loja sales. Shipping is paid by the buyer. See [Jamble Seller Fees and Commissions](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288149).
 
 ## Frequently asked questions
 

@@ -13,7 +13,7 @@ Este guia explica como escolher quais notificações você recebe da Jamble no s
 
 ### Passo 1: Abra as configurações de notificações
 
-No app, abra seu **perfil** e toque no **ícone de engrenagem** para abrir os ajustes. Na seção **Conta**, toque em **Notificações**.
+No app, abra seu **perfil** e toque no **ícone de engrenagem**. No iPhone, isso abre **Ajustes**: toque em **Notificações**, na seção **Preferências**. No Android, isso abre **Configurações**: toque em **Notificações**, na seção **Conta**.
 
 ### Passo 2: Escolha o que quer receber
 
@@ -50,7 +50,7 @@ As mudanças são salvas na hora. Não é preciso tocar em nenhum botão para sa
 ## Perguntas frequentes
 
 **Onde encontro as configurações de notificação?**
-No seu perfil, toque no ícone de engrenagem e, na seção **Conta**, toque em **Notificações**.
+No seu perfil, toque no ícone de engrenagem. No iPhone, a opção **Notificações** fica na seção **Preferências**. No Android, fica na seção **Conta**.
 
 **Não estou recebendo notificações. O que fazer?**
 Primeiro, confira se as notificações da Jamble estão permitidas nos ajustes do seu celular. Depois, confira no app se as notificações que você quer estão ligadas.

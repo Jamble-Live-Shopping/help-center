@@ -21,7 +21,7 @@ Average timings, after the buyer pays:
 - **Card:** up to 30 days
 - **Card with Recebimento Antecipado (early payout) on:** about 15 days, with an additional fee of about 1% on card payments
 
-The amount only becomes available to withdraw when both things happen: the payment is released **and** the order is completed. See [Recebimento Antecipado (early payout) and installments](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588903).
+The amount only becomes available to withdraw when both things happen: the payment is released **and** the order is completed. Sellers enabled by Jamble for early release can have their money released from when the product is shipped, without waiting for the order to be completed. See [Recebimento Antecipado (early payout) and installments](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588903).
 
 ## What your wallet shows
 
@@ -43,6 +43,10 @@ When your balance under **Disponível para saque** is above the minimum shown in
 
 The full step-by-step is in [Set Up and Start a Payout](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288148).
 
+## Bonuses and compensation
+
+Referral bonuses and compensation from Jamble are not part of your sales balance. They sit in a separate wallet, **Bônus e compensações** (bonuses and compensation), and are paid by Pix. In the Seller Hub, it is a tab of **Carteira** (wallet). Withdrawals of your sales still go to your registered bank account.
+
 ## Key tips
 
 - **Register your payout account before your first live.** You need it to host lives and to withdraw
@@ -62,7 +66,7 @@ Yes. If the buyer does not confirm, the order is completed automatically a few d
 No. Only the amount under **Disponível para saque** can be withdrawn.
 
 **Is the withdrawal made by Pix?**
-No. The withdrawal is a transfer to your registered bank account. You cannot withdraw to a Pix key.
+No. The withdrawal of your sales is a transfer to your registered bank account. You cannot withdraw your sales to a Pix key. Only referral bonuses and compensation from Jamble are paid by Pix, in **Bônus e compensações**.
 
 **What if the buyer reports a problem with the order?**
 Our support team reviews the case. The amount for that order is held until the case is resolved.

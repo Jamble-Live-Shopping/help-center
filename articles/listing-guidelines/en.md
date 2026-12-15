@@ -27,13 +27,13 @@ The **Title** uses the actual card name with identifiers (set, rarity, grading).
 
 Listings with a generic title, an out-of-range price, promotional copy and an empty category rarely sell, and may be flagged by the Jamble team.
 
-![Bad listing form with all-caps title RARE CARD MUST BUY, price $1,850.00 above limit, empty description](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/listing-guidelines__bad-listing-form__en__v2.png)
+![Bad listing form with all-caps title RARE CARD MUST BUY, price $1,850.00, empty description](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/listing-guidelines__bad-listing-form__en__v2.png)
 
-The 4 flagged mistakes are the most common: **title** in all caps with no item name, **price** above the platform max, **description** full of hype with no useful info, **category** left empty.
+The most common mistakes are: **title** in all caps with no item name, **description** full of hype with no useful info, **category** left empty. The maximum price today is $50,000.00, so the price flagged in this image is not above the limit.
 
 ## Photos: do and don't
 
-Photos are optional, but listings with photos sell far more. Compare examples of good photos and photos to avoid.
+The [Terms of Use](https://jamble.com/terms) require real photos of the listed product, enough to identify it. And listings with good photos sell far more. Compare examples of good photos and photos to avoid.
 
 ![Photo comparison: three good photos of Pokémon cards and a Hot Wheels diecast on clean backgrounds, against three bad photos (blurry, watermarked STOCK, multiple mixed items)](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/listing-guidelines__photo-do-dont__en__v2.png)
 
@@ -43,12 +43,12 @@ Photos are optional, but listings with photos sell far more. Compare examples of
 
 ## Title guidelines
 
-Your title has a maximum of **60 characters**. Every character counts.
+Your title has a maximum of **40 characters**. Every character counts.
 
 **Do:**
 - Use the actual item name: "Charizard VMAX Holo Swsh Promo PSA 10"
-- Include brand, set, rarity, grading when relevant: "Hot Wheels Super Treasure Hunt 2019 Datsun"
-- For sealed boosters, name the set: "Pokémon TCG Scarlet & Violet Sealed Booster"
+- Include brand, set, rarity, grading when relevant: "Hot Wheels Super Treasure Hunt Datsun"
+- For sealed boosters, name the set: "Scarlet & Violet Sealed Booster"
 
 **Don't:**
 - Use vague titles: "Cool card" or "Item for sale"
@@ -59,7 +59,7 @@ Your title has a maximum of **60 characters**. Every character counts.
 
 ## Photo guidelines
 
-You can add up to **10 photos** per listing. Photos are optional when listing for a show, but they make a major difference in the buying decision.
+You can add up to **10 photos** per listing. Use real photos of the item, enough to identify it. They make a major difference in the buying decision.
 
 **Do:**
 - Use natural light near a window
@@ -90,14 +90,14 @@ Descriptions are limited to **120 characters**. Use that space well.
 
 ## Condition accuracy
 
-Jamble has 5 condition levels: New with Tags, New without Tags, Very Good, Good, and Satisfactory.
+The condition options depend on the category. [See the conditions for each category](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288101).
 
 The golden rule: **if in doubt, rate one level lower.** A buyer who receives a "Good" item rated as "Good" is happy. A buyer who receives a "Good" item rated as "Very Good" is disappointed and may open a dispute.
 
 ## Pricing guidelines
 
-- Minimum price: **$0.85**
-- Maximum price: **$850.00**
+- Minimum price: **$5.00**
+- Maximum price: **$50,000.00**
 
 Set your price based on condition, rarity, and what similar items sell for. There's no rule against pricing high, but unrealistic prices don't sell.
 
@@ -107,8 +107,8 @@ If you add a **retail price**, make sure it's the actual retail price of the ite
 
 When selecting category, brand, color, and other attributes:
 
-- Pick the **accurate category and subcategory**: a card belongs in Trading Cards, not Other
-- Select the **right brand** (Pokémon, Hot Wheels, Mattel, etc.)
+- Pick the **accurate category and subcategory**: a card belongs in TCG, not Others
+- Select the **right brand** when the field appears (sports cards, fashion, sporting goods). TCG and diecast cars have no brand field
 - Pick the **accurate color** dominant on the item, use "Multi" for multicolored items
 
 Misclassified products confuse buyers and may be flagged by the platform.
@@ -123,10 +123,18 @@ Jamble Brazil is focused on collectibles. Listings must be physical products tha
 - **Resealed products**, items opened and sealed again as if they were new
 - **Stolen goods**, items you don't have the legal right to sell
 - **Illegal items**, anything prohibited by Brazilian law
-- **Weapons, drugs, or hazardous materials**
+- **Firearms, ammunition, explosives** and other hazardous materials
+- **Illegal drugs and drug paraphernalia**
+- **Tobacco or nicotine products**
+- **Obscene material or pornography**
+- **Human body parts**
 - **Items not matching their listing**, listing one thing and shipping another
 - **Empty listings**, with no actual product (every listing must represent an item you have in hand)
 - **Digital-only items**, everything sold on Jamble must be physical and shipped
+
+**Cosmetics** (makeup, skincare, fragrances and similar) can only be sold sealed in their original packaging, not expired, and less than 3 years from the batch code, unless you show that code in the live. Opened or used cosmetics are not allowed, except those opened in the live only for a demonstration, with no use.
+
+In a listing, don't add a phone number, social media profiles, websites or other sales channels. Selling on other channels is allowed; using Jamble to send buyers to them is not.
 
 Replicas of other items, such as novelty coins, can only be sold if they are clearly marked as a replica in the title and description and cannot be mistaken for the original.
 
@@ -139,13 +147,17 @@ When a listing is reported by a buyer or flagged by the Jamble team:
 1. The listing (and sometimes the show) may be **removed from search results**
 2. You may receive a **warning** from the support team
 3. For repeated or serious violations, your **selling privileges may be restricted**
+4. In the most serious cases, your account may be **suspended or closed**
+5. Affected buyers may be **refunded**, with the amount deducted from the seller
+
+Jamble tells you the measure and the reason. You can appeal through support, within the time given in the notice, and ask for a person to review an automated decision by writing to support@jamble.com: you get an answer within 15 days.
 
 Jamble's operations team reviews reports and takes action to keep the marketplace safe.
 
 ## Important tips
 
 - **List only items you have in hand.** Don't list items you plan to buy or items in transit. Buyers expect fast shipping
-- **One listing per item.** Don't duplicate the same card across different shows. Use the Clone feature to move products between shows
+- **One listing per item.** Don't duplicate the same card across different shows. To bring a product to another show, use Clone: it makes a copy, and the original stays where it was
 - **Keep your listings updated.** If you find a flaw or the packaging gets damaged, update before the show
 - **Respond to buyer questions.** When a buyer asks about condition or edition during the show, be honest and specific
 - **Build your reputation.** Accurate listings lead to good reviews, and good reviews bring more buyers
@@ -168,8 +180,8 @@ The same general guidelines apply. For cards, be especially precise about condit
 Yes, as long as the item is in Brazil and can be shipped via Correios. Mentioning that an item is imported is helpful for buyers.
 
 **Is there a minimum number of photos required?**
-No. Photos are optional. But listings with photos sell significantly better. We recommend at least 3 to 4 photos showing the item from different angles.
+There is no fixed number, but the [Terms of Use](https://jamble.com/terms) require real photos of the product, enough to identify it. We recommend at least 3 to 4 photos showing the item from different angles.
 
 ## Need help?
 
-Contact us through the app chat or email support@jambleapp.com.
+Contact us through the app chat or email support@jamble.com.

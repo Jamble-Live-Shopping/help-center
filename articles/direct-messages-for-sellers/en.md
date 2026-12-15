@@ -164,4 +164,4 @@ Yes. Messaging works on both platforms. Some details differ, such as the photo l
 
 ## Need help?
 
-Contact us through the app chat or email support@jambleapp.com.
+Contact us through the app chat or email support@jamble.com.

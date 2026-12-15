@@ -19,7 +19,7 @@ Você precisa de:
 **Causas comuns e soluções:**
 
 1. **Endereço de envio ausente**
-   - Vá em **Preferências de envio** e verifique se seu endereço está completo
+   - Vá em **Endereços de remessa** (no Android, **Endereços de Entrega**) e verifique se seu endereço está completo
    - CEP, rua, número, cidade e estado devem estar todos preenchidos
    - Tente atualizar seu CEP, o app preenche automaticamente o endereço a partir do código postal
 
@@ -40,13 +40,21 @@ Você precisa de:
    - O sistema de etiquetas usa um serviço parceiro para gerar etiquetas dos Correios. Se este serviço estiver temporariamente indisponível, a geração falhará
    - Aguarde alguns minutos e tente novamente. Se persistir após 30 minutos, entre em contato com o suporte
 
+6. **Etapa da nota fiscal pendente**
+   - Se o pacote mostra **Adicionar NF** ou **Isentar NF**, conclua essa etapa antes de gerar a etiqueta. Sem ela, o app avisa **Nota fiscal obrigatória**
+   - Se a nota ainda está em autorização, aguarde a autorização e tente gerar a etiqueta de novo
+
+7. **Telefone ausente**
+   - O endereço do envio precisa de um número de telefone
+   - Confira se o seu endereço tem telefone em **Endereços de remessa** (no Android, **Endereços de Entrega**)
+
 ### Erro: Etiqueta gerada mas parece errada
 
 **Como aparece:** O PDF da etiqueta abre mas as informações não parecem corretas.
 
 **O que verificar:**
 
-1. **Endereço do remetente errado**: Seu endereço na etiqueta deve corresponder ao endereço nas suas Preferências de envio. Se não corresponder, atualize seu endereço em **Preferências de envio** antes de gerar novas etiquetas
+1. **Endereço do remetente errado**: Seu endereço na etiqueta deve corresponder ao endereço cadastrado em **Endereços de remessa** (no Android, **Endereços de Entrega**). Se não corresponder, atualize seu endereço ali antes de gerar novas etiquetas
 2. **Formato de etiqueta errado**: Se o tamanho do PDF não corresponde à sua impressora, mude o formato em **Preferências de envio** (Meia página, Página inteira ou Térmica)
 3. **Itens listados errados**: Se a declaração de conteúdo lista itens errados, pode ser um problema de agrupamento. Verifique se os produtos corretos estão no pacote certo
 
@@ -67,7 +75,6 @@ Entre em contato com o suporte se:
 - A etiqueta continua falhando após múltiplas tentativas e você verificou seu endereço
 - O problema parece ser no endereço do comprador e você não consegue resolver sozinho
 - Uma etiqueta foi gerada com informações erradas e você precisa de substituição
-- Você foi cobrado por uma etiqueta que não pôde ser usada
 - O serviço de geração de etiquetas está fora do ar há mais de uma hora
 
 ## Dicas importantes
@@ -79,18 +86,15 @@ Entre em contato com o suporte se:
 
 ## Perguntas frequentes
 
-**Fui cobrado por uma etiqueta mas ela não foi gerada corretamente. Vou receber reembolso?**
-Entre em contato com o suporte. Se a etiqueta foi comprada mas não pôde ser usada, eles podem processar um reembolso do custo da etiqueta.
-
 **Posso gerar uma etiqueta pelo computador?**
 Sim. No Seller Hub (jamble.com/seller/dashboard), abra **Envios** para gerar e imprimir suas etiquetas direto do computador.
 
 **O serviço de etiquetas está fora do ar. O que devo fazer?**
-Aguarde e tente novamente mais tarde. Se já passou de uma hora, entre em contato com o suporte. Enquanto isso, você pode gerar sua própria etiqueta dos Correios externamente e adicionar o número de rastreio ao pedido manualmente.
+Aguarde e tente novamente mais tarde. Se já passou de uma hora, entre em contato com o suporte.
 
 **Meu CEP não é reconhecido. O que faço?**
 Confira se está digitando um CEP válido de 8 dígitos. Se sua área é muito nova ou remota, o CEP pode ainda não estar no banco de dados. Entre em contato com o suporte para assistência.
 
 ## Precisa de ajuda?
 
-Entre em contato pelo chat do app ou envie um email para support@jambleapp.com.
+Entre em contato pelo chat do app ou envie um email para support@jamble.com.

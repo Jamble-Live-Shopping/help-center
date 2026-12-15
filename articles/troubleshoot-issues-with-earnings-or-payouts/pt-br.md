@@ -49,7 +49,7 @@ Se o saque continuar falhando com os dados corretos, fale com o suporte e inform
 O saque costuma chegar em até 5 dias úteis, dependendo do seu banco.
 
 - Confira o status no **Histórico de saques**
-- Se ele está como **Criado** ou **Pendente**, toque em **Não recebeu ainda?** e depois em **Atualizar** para ver o status mais recente
+- Se ele está como **Criado** ou **Pendente**, toque em **Não recebeu ainda?** (no Android, **Ainda não recebeu?**) e depois em **Atualizar** para ver o status mais recente
 - Se passou desse prazo, fale com o suporte e informe o número do saque
 
 ## Problema 5: Meu cadastro foi recusado
@@ -68,6 +68,7 @@ Enquanto a mudança é finalizada, os saques podem ficar pausados. Depois, a car
 - O frete é pago pelo comprador e não faz parte dos seus ganhos
 - Vendas canceladas ou reembolsadas não entram na carteira
 - Vendas que ainda estão em **Vendas pendentes** entram em um próximo saque
+- Se você usa o [Recebimento Antecipado](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588903), as taxas de antecipação, inclusive de vendas anteriores, podem reduzir o saque. Em **Detalhes do saque**, as vendas com taxa mostram a **Taxa de antecipação** descontada
 
 Para ver cada venda, abra **Ajustes** > **Minhas vendas**.
 

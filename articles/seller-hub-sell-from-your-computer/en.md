@@ -16,12 +16,12 @@ If the video does not load, watch it on [YouTube](https://www.youtube.com/watch?
 
 The Seller Hub is for people who already sell on Jamble. If you are not a seller yet, apply in the app. See [Apply to Sell on Jamble](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288078).
 
-Signing in on the website does not create a new account and does not change anything on your profile.
+Sign in with the same phone number, or the same Google or Apple account, that you use in the app. If the number has no account yet, the website creates a new account, but applying to sell is only done in the app. Signing in on the website does not change anything on your profile.
 
 ## How to sign in
 
 1. On your computer, go to **jamble.com/seller/dashboard**.
-2. Enter the same phone number as your app account and click **Receber código no WhatsApp** (get the code on WhatsApp). If the code does not arrive, click **Reenviar por SMS** (resend by SMS).
+2. Enter the same phone number as your app account and click **Receber código** (get the code). The code arrives on WhatsApp. If the code does not arrive, click **Reenviar por SMS** (resend by SMS).
 3. Enter the 6-digit code.
 
 If you sign in to the app with Google or Apple, you can also use **Entrar com Google** or **Entrar com Apple**.
@@ -114,7 +114,7 @@ No. The Seller Hub works in your browser. OBS is optional, only if you want to b
 Yes. It is the same account, so products, lives, sales and messages show up on both.
 
 **Can I create an account or apply to sell on the website?**
-No. Your account and your application to sell are done in the app. Once approved, you sign in to the Seller Hub with the same account.
+You can create an account on the website, but your application to sell is done in the app. Once approved, you sign in to the Seller Hub with the same account.
 
 **The Seller Hub shows "Desative sua VPN". What do I do?**
 Turn off the VPN on your computer or browser and reload the page. With the VPN off, the Seller Hub opens normally.

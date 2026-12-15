@@ -12,9 +12,9 @@ You choose the shipping profile when you create or edit a listing, under **Perfi
 
 ## The options
 
-- **Automático** (automatic): the weight and size are worked out from the item type. It is the simplest option for common products in the category
+- **Automático** (automatic): the weight and size are worked out from the item type. It is the simplest option for common products in the category. It doesn't exist in the Outros (Others), Outras Peças (Other Fashion) and Outros Artigos Esportivos (Other Sporting Goods) categories, or when the item type is Outro (Other): there, the form opens on **Informar peso e tamanho**
 - **Informar peso e tamanho** (enter weight and size): you choose the package's weight and size ranges
-- **Your custom profiles:** profiles you create with your package's real weight and measurements, to reuse across listings
+- **Your custom profiles:** profiles you create with your package's real weight and measurements, to reuse across listings. You can have up to 20 custom profiles
 
 ## Custom profiles
 
@@ -22,7 +22,7 @@ If you always ship the same kinds of package, create your own profiles with the 
 
 - Create and manage your profiles in the app's shipping settings, or under **Envios** and then **Perfis de Envio** in the Seller Hub
 - If you edit a profile, shipping is updated on the listings that use it. Sales already made do not change
-- If you delete a profile, the listings that use it will need a new one
+- If you delete a profile, the listings that used it go back to the automatic calculation. Review the shipping on those listings
 
 ## How to choose the right profile
 
