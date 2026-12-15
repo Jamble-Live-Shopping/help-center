@@ -22,14 +22,14 @@ You can use both together. For example, quantity 5 of a bundle of 3 boosters mea
 
 When you create or edit a product, in the app or in the Seller Hub, look for the **Quantidade** field. The value starts at 1.
 
-Tap **+** to increase, **−** to decrease, or type the number. The minimum quantity is 1. There is a maximum per listing: when you reach it, the **+** button is disabled. Save the product to confirm.
+Tap **+** to increase, **−** to decrease, or type the number. The quantity goes from 1 to 1000 per listing: when you reach the maximum, the **+** button is disabled. Save the product to confirm.
 
 ## Sell as a Bundle
 
 Right below the quantity is the **Lote** option, with the description "Várias unidades idênticas vendidas como um único anúncio" (Several identical units sold as one listing).
 
 1. Turn on **Lote**
-2. The **Unidades do lote** (Bundle units) field appears. It starts at 2
+2. The **Unidades do lote** (Bundle units) field appears. It starts at 2 and goes up to 10
 3. Set how many units go in each bundle
 4. Set the price for the whole bundle
 
@@ -57,7 +57,7 @@ When you pin a product with several units, buyers see how many are left, for exa
 
 **Real-time offers and Sudden death**
 
-- Each sale is for one unit, and the winner takes that unit
+- Each sale is for one unit. When time runs out, the highest offer is sent to you, and that unit is only sold once you confirm the sale in **Confirmar Vendas** (Confirm Sales) after the live
 - After each sale, the count of remaining units is updated, and you can start the sale for the next unit
 
 When the last unit is sold, the product is sold out.

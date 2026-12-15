@@ -21,7 +21,7 @@ Prazos médios, depois do pagamento do comprador:
 - **Cartão:** até 30 dias
 - **Cartão com Recebimento Antecipado ativado:** cerca de 15 dias, com uma taxa adicional de aproximadamente 1% sobre os pagamentos com cartão
 
-O valor só fica disponível para saque quando as duas coisas acontecem: o pagamento foi liberado **e** o pedido foi concluído. Veja [Recebimento Antecipado e parcelamento](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588903).
+O valor só fica disponível para saque quando as duas coisas acontecem: o pagamento foi liberado **e** o pedido foi concluído. Os vendedores habilitados pela Jamble ao repasse antecipado podem ter os valores liberados a partir do envio do produto, sem esperar o pedido ser concluído. Veja [Recebimento Antecipado e parcelamento](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588903).
 
 ## O que aparece na sua carteira
 
@@ -43,6 +43,10 @@ Quando você tiver saldo em **Disponível para saque** acima do valor mínimo mo
 
 O passo a passo completo está em [Configurar e Iniciar um Saque](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288148).
 
+## Bônus e compensações
+
+Os bônus de indicação e as compensações da Jamble não entram no saldo das suas vendas. Eles ficam em uma carteira separada, **Bônus e compensações**, e são pagos por Pix. No Seller Hub, ela é uma aba da **Carteira**. Os saques das suas vendas continuam indo para a conta bancária cadastrada.
+
 ## Dicas importantes
 
 - **Cadastre sua conta de recebimento antes da primeira live.** Ela é necessária para fazer lives e para sacar
@@ -62,7 +66,7 @@ Sim. Se o comprador não confirmar, o pedido é concluído automaticamente algun
 Não. Só o valor em **Disponível para saque** pode ser sacado.
 
 **O saque é feito por Pix?**
-Não. O saque é uma transferência para a conta bancária cadastrada. Não é possível sacar para uma chave Pix.
+Não. O saque das vendas é uma transferência para a conta bancária cadastrada. Não é possível sacar as vendas para uma chave Pix. Só os bônus de indicação e as compensações da Jamble são pagos por Pix, em **Bônus e compensações**.
 
 **E se o comprador reportar um problema com o pedido?**
 A nossa equipe de suporte analisa o caso. O valor daquele pedido fica retido até o caso ser resolvido.

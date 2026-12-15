@@ -101,7 +101,7 @@ Example: the current offer is $10 and you set a max offer of $20. If nobody else
 
 ## Pre-offer
 
-For some products in scheduled lives, the seller allows a **Pré-oferta** (pre-offer) before the live starts. You choose your maximum amount and, when the sale of that product starts, your pre-offer works as a max offer. You only pay if you win the sale.
+For some products in scheduled lives, the seller allows a **Pré-oferta** (pre-offer) before the sale of that product starts, even once the live is under way. You choose your maximum amount and, when the sale of that product starts, your pre-offer works as a max offer. Once sent, a pre-offer cannot be withdrawn, only raised. You only pay if you win the sale.
 
 ## The timer
 
@@ -109,11 +109,13 @@ For some products in scheduled lives, the seller allows a **Pré-oferta** (pre-o
 - **Morte súbita** (sudden death): the timer does not change. When it reaches zero, the sale ends
 - **Comprar agora** (buy now): there is no competition. Whoever buys first gets it, at the fixed price
 
-The highest offer when time runs out wins. If two offers have the same amount, the one that came in first wins.
+When time runs out, the highest offer goes to the seller. If two offers have the same amount, the one that came in first wins.
 
 ## After you win
 
 You have a few minutes to complete the payment, by card or Pix. If the payment is not completed in time, the purchase is cancelled.
+
+The purchase is only final once the seller confirms the sale after the live. If they don't, you get the full amount back.
 
 ## Buying without a live
 

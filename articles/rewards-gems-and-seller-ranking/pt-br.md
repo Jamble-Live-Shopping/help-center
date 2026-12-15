@@ -6,7 +6,7 @@ Este guia explica o que são as **gemas**, como os compradores ganham e usam gem
 
 ## O que são as gemas
 
-As gemas são a moeda de apoio da Jamble. Elas não têm valor em dinheiro, não são cupons e não viram desconto. Elas servem para os compradores enviarem emojis animados durante as lives e mostrarem apoio aos vendedores.
+As gemas são a moeda de apoio da Jamble. Elas são gratuitas, não podem ser compradas e não têm valor em dinheiro. Também não são cupons e não viram desconto. Elas servem para os compradores enviarem emojis animados durante as lives e mostrarem apoio aos vendedores.
 
 Como vendedor, você não precisa fazer nada para participar. Tudo acontece automaticamente durante suas lives.
 
@@ -66,7 +66,7 @@ O ranking de vendedores é separado das batalhas. Cada um tem suas próprias reg
 Não. As gemas não têm valor em dinheiro. Elas contam para o ranking e para as batalhas. Sua renda vem das suas vendas.
 
 **As gemas são cupons?**
-Não. Gemas servem para enviar emojis nas lives. Cupons dão desconto no frete e são outra coisa.
+Não. Gemas servem para enviar emojis nas lives. Cupons dão desconto nas compras ou no frete e são outra coisa.
 
 **Com que frequência o ranking muda?**
 Sua posição é atualizada ao longo do mês conforme você soma pontos, e o ranking recomeça no início do mês seguinte.

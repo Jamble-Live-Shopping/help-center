@@ -9,7 +9,9 @@ This guide explains how to use **Modo de férias** (Vacation mode) on Jamble. Wh
 You need:
 
 - A seller account on Jamble
-- An up to date Jamble app
+- The Jamble iPhone app, up to date
+
+Vacation mode is available in the iPhone app. It doesn't appear in the Android app or on the website yet.
 
 ## How Vacation mode works
 
@@ -25,11 +27,11 @@ When you turn it off, your items become available for purchase again.
 
 ### Step 1: Open Settings
 
-In the app, go to your profile and open **Ajustes** (Settings).
+In the iPhone app, go to your profile and open **Ajustes** (Settings).
 
 ### Step 2: Find Vacation mode
 
-In the **Vender** (Sell) section, tap **Modo de férias**.
+In the **Minha loja** (My shop) section, tap **Modo de férias**.
 
 ### Step 3: Turn it on
 
@@ -39,13 +41,13 @@ After that, the row in Settings shows **Modo de férias: Ativado** (Vacation mod
 
 ### Step 4: Turn it off when you want to come back
 
-Go back to **Ajustes** > **Vender** and tap **Modo de férias: Ativado**. The message tells you that turning it off makes all your items available for purchase again. Tap **Desativar** (Turn off).
+Go back to **Ajustes** > **Minha loja** and tap **Modo de férias: Ativado**. The message tells you that turning it off makes all your items available for purchase again. Tap **Desativar** (Turn off).
 
 ## Important tips
 
 - **Turn it on before you leave.** If you know you will not be able to ship orders for a few days, turn on Vacation mode before your break. This avoids sales you cannot ship on time
 - **Ship your pending orders.** Vacation mode blocks new purchases, but it does not cancel existing orders. The shipping deadline of each order always appears in the order, under **Prazo de envio** (Shipping deadline)
-- **Take care of your scheduled lives.** With Vacation mode on, nobody can buy in your lives. If you will not go live during your break, cancel or reschedule your scheduled lives
+- **Take care of your scheduled lives.** With Vacation mode on, the live won't start: the app shows "Desative para iniciar a live" (Turn it off to start the live). If you will not go live during your break, cancel or reschedule your scheduled lives
 - **Do not forget to turn it off.** While it is on, you do not get new sales
 
 ## Frequently asked questions
@@ -54,7 +56,7 @@ Go back to **Ajustes** > **Vender** and tap **Modo de férias: Ativado**. The me
 Yes. Your profile and your listings stay visible, but nobody can complete a purchase until you turn it off.
 
 **Can I go live with Vacation mode on?**
-Buyers cannot buy in your lives while it is on. Turn it off before you go live.
+No. With Vacation mode on, the live won't start and the message "Desative para iniciar a live" (Turn it off to start the live) appears. Turn the mode off before you go live.
 
 **What happens to orders that were already placed?**
 Nothing changes. You still need to ship every order placed before you turned on Vacation mode.

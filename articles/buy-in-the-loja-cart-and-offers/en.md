@@ -59,7 +59,7 @@ You follow your order and its tracking in the app.
 
 ## Cancel a Loja purchase
 
-You can cancel the order as long as the seller has not confirmed the sale yet. Open the order and tap **Cancelar pedido** (cancel order). Once the seller confirms, the order moves on to shipping, and if you need help, contact our support team.
+You can cancel the order as long as the seller has not confirmed the sale yet. Open the order and tap **Cancelar Pedido** (cancel order). Once the seller confirms, you can still cancel until the item ships, with a full refund: first message the seller in **Mensagens** (messages) and, if they don't sort it out, contact our support team.
 
 The refund goes back to the same payment method, within 5 business days. Timing can vary depending on your bank or card.
 

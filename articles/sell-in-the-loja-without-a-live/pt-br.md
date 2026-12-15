@@ -63,7 +63,7 @@ Se o comprador levar vários produtos seus na mesma compra, eles são enviados j
 
 ## Taxas
 
-A comissão padrão de 10% vale também para as vendas na Loja. O frete é pago pelo comprador. Veja [Taxas e Comissões da Jamble](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288149).
+A comissão padrão de 10%, salvo condição especial informada no app, vale também para as vendas na Loja. O frete é pago pelo comprador. Veja [Taxas e Comissões da Jamble](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288149).
 
 ## Perguntas frequentes
 

@@ -10,7 +10,7 @@ Você precisa de:
 
 - Uma venda confirmada
 - Uma impressora (comum ou térmica)
-- Endereço e formato de etiqueta configurados nas suas preferências de envio
+- Seu endereço cadastrado em **Endereços de remessa** (no Android, **Endereços de Entrega**)
 
 ## Como funciona a geração da etiqueta
 
@@ -31,7 +31,7 @@ Você não precisa acessar nenhum site externo.
 
 Abra o painel da sua live ou **Envios**, nas configurações do app, e toque no pacote que você quer enviar.
 
-![Card do pedido no dashboard com o botão Gerar etiquetas de remessa](./assets/mockups/generate-and-print-shipping-labels__order-to-ship-card__pt-br__v2.png)
+![Card do pedido no dashboard com o botão Gerar Etiquetas de Envio](./assets/mockups/generate-and-print-shipping-labels__order-to-ship-card__pt-br__v2.png)
 
 ### Passo 2: Gere a etiqueta
 
@@ -41,7 +41,7 @@ A etiqueta é emitida em alguns segundos. Depois, você a encontra em **Ver Etiq
 
 ### Passo 3: Verifique o formato da etiqueta
 
-Se você ainda não escolheu um formato padrão, o app pede para selecionar antes de emitir. Abra **Configurações > Preferências de envio > Formato da etiqueta** e escolha uma das três opções:
+Sempre existe um formato padrão: **Meia página**, se você não escolheu outro. O app não pergunta antes de emitir. Para mudar, abra **Ajustes** (no Android, **Configurações**) > **Preferências de envio** > **Tipo de arquivo da etiqueta** e escolha uma das três opções:
 
 ![Seletor de formato com Meia página, Página inteira e Térmica](./assets/mockups/generate-and-print-shipping-labels__label-format-picker__pt-br__v2.png)
 
@@ -53,7 +53,7 @@ A etiqueta aparece em PDF dentro do app. Você pode visualizar, compartilhar em 
 
 ![Visualização da etiqueta de remessa com botão Imprimir](./assets/mockups/generate-and-print-shipping-labels__shipping-label-ready__pt-br__v2.png)
 
-A etiqueta também chega no seu email cadastrado como backup.
+A etiqueta também chega no seu email cadastrado quando o pacote é de uma venda da Loja com um item só, ou quando você gera as etiquetas da live com **Gerar Etiquetas de Envio**, no painel da live. Nas vendas da live, **Reenviar Etiquetas de Envio**, no painel da live, manda o email de novo.
 
 ### Passo 5: Cole a etiqueta no pacote e leve aos Correios
 
@@ -65,7 +65,7 @@ No Seller Hub (jamble.com/seller/dashboard), abra **Envios** e use **Imprimir Et
 
 ## Formatos de etiqueta
 
-A Jamble suporta três formatos. Você define o padrão em **Preferências de envio** e todas as etiquetas seguintes usam esse formato.
+A Jamble suporta três formatos. Você define o padrão em **Preferências de envio** > **Tipo de arquivo da etiqueta** e todas as etiquetas seguintes usam esse formato.
 
 **Meia página (8,5 x 11)**
 - Padrão. Funciona em qualquer impressora comum
@@ -111,7 +111,7 @@ Sim. O app gera, visualiza e compartilha o PDF direto do celular. Para imprimir,
 Sim. Entre no Seller Hub, abra **Envios** e use **Imprimir Etiqueta**. Você não precisa mandar o PDF para você mesmo por email.
 
 **E se a etiqueta não gerar?**
-Confira se suas preferências de envio estão completas (endereço, formato) e se a etapa da nota fiscal foi concluída. Se tudo estiver certo e o botão não funcionar, fale com o suporte. As causas mais comuns são validação do endereço ou instabilidade temporária do sistema.
+Confira se o seu endereço está cadastrado em **Endereços de remessa** (no Android, **Endereços de Entrega**) e se a etapa da nota fiscal foi concluída. Se tudo estiver certo e o botão não funcionar, fale com o suporte. As causas mais comuns são validação do endereço ou instabilidade temporária do sistema.
 
 **Posso regerar uma etiqueta?**
 Se a primeira saiu mal impressa ou venceu, pode ser possível regerar. Entre em contato com o suporte para pedir uma etiqueta substituta.
@@ -121,4 +121,4 @@ Sim. Toda etiqueta inclui número e código de barras dos Correios. Você e o co
 
 ## Precisa de ajuda?
 
-Fale com a gente pelo chat do app ou por email em support@jambleapp.com.
+Fale com a gente pelo chat do app ou por email em support@jamble.com.

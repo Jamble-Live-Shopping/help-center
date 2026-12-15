@@ -24,20 +24,20 @@ Jamble shipments go through **Correios**, with the label created in the app or i
 
 ## Shipping deadline
 
-The shipping deadline is usually about 10 days after the sale is confirmed. In exceptional situations, such as a Correios strike, it can be extended to up to 20 days. The exact deadline always shows on the order, under **Prazo de envio**. Ship as soon as you can, without waiting for the last day.
+The shipping deadline is shown on the order, under **Prazo de envio**. Today it is 20 days from when the sale is confirmed. Ship as soon as you can, without waiting for the last day.
 
 - **Live sales** need to be confirmed by you on the live dashboard, with **Confirmar Vendas** (Confirm sales), after the live ends. The shipping deadline starts when you confirm, not at the time of purchase
 - **Loja (shop) sales** need to be confirmed by you within the time shown in the app. The shipping deadline starts when you confirm
 
 ## What happens if you are late
 
-If the deadline passes without shipping, the order shows as **Envio atrasado** (late shipment). Ship as soon as you can: after a few days, the sale is cancelled and the buyer is refunded automatically.
+If the deadline passes without shipping, the order shows as **Envio atrasado** (late shipment). Ship as soon as you can: if the parcel is not dropped off within 5 days, it is cancelled and the buyer is refunded.
 
 Frequent delays also hurt your seller reputation and can lead to account restrictions.
 
 ## What the buyer pays
 
-The buyer pays for shipping at checkout. The amount is calculated automatically based on:
+The buyer pays for shipping at checkout, except when shipping is free or reduced by a coupon or a shipping promotion. The amount is calculated automatically based on:
 
 - The product's **shipping profile** (package weight and size)
 - Your **shipping address** (origin)
@@ -104,22 +104,22 @@ You find your invoices under **Notas Fiscais**, in the app and in the Seller Hub
 - **Ship on time.** It is the most important rule
 - **Choose the right shipping profile.** It sets the shipping the buyer pays
 - **Pack carefully.** Damaged items lead to returns and bad reviews
-- **Keep your shipping address up to date** in your shipping preferences
+- **Keep your shipping address up to date** in **Endereços de remessa** (shipping addresses; on Android, **Endereços de Entrega**)
 - **Let the buyer know if there is a delay,** through messages
 
 ## Frequently asked questions
 
 **Who pays for shipping?**
-The buyer. The amount is calculated automatically and shows at checkout.
+The buyer, except when shipping is free or reduced by a coupon or a shipping promotion. The amount is calculated automatically and shows at checkout.
 
 **Can I use a carrier other than Correios?**
 Today, Jamble labels are Correios labels.
 
 **How many days do I have to ship?**
-Usually about 10 days after the sale is confirmed, and up to 20 days in exceptional situations, such as a Correios strike. The exact deadline shows on the order, under **Prazo de envio**.
+Today it is 20 days from when the sale is confirmed. The deadline shows on the order, under **Prazo de envio**.
 
 **What if I cannot ship on time?**
-The order shows as **Envio atrasado**. Ship as soon as you can: after a few days, the sale is cancelled and the buyer is refunded.
+The order shows as **Envio atrasado**. Ship as soon as you can: if the parcel is not dropped off within 5 days, it is cancelled and the buyer is refunded.
 
 **What if the buyer complains about shipping?**
 Shipping depends on the shipping profile, weight, size and distance. Check that the product's shipping profile is correct. If something looks wrong, contact support.

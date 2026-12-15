@@ -56,7 +56,7 @@ Coupons give a discount on shipping and are applied automatically at checkout. T
 
 ## How do I invite friends?
 
-In the app, open **Indicar compradores** (Invite buyers) and share your link or invite code. The amounts and conditions show on that screen. See [Buyer Referral Program](https://intercom.help/jamble-bb4bea116bbe/en/articles/14975215).
+In the app, open **Convide Amigos** (Invite friends) in the settings and share your link or invite code. The amounts and conditions show on that screen. See [Buyer Referral Program](https://intercom.help/jamble-bb4bea116bbe/en/articles/14975215).
 
 ## What are gems for?
 

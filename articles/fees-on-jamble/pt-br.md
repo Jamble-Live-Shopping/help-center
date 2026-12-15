@@ -7,6 +7,8 @@
 
 Todas as taxas aparecem no resumo do pedido antes de você pagar. O Jamble não adiciona cobranças depois que a compra é confirmada.
 
+Se a compra for cancelada ou reembolsada por inteiro, a taxa de processamento também é devolvida integralmente.
+
 ## Como o frete é calculado
 
 O frete depende do peso e do tamanho do pacote e da distância entre o vendedor e você.

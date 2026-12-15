@@ -29,6 +29,10 @@ Harassment, intimidation, misleading information or behavior that disrupts lives
 - Only open live the items the buyer allowed to be opened
 - Confirm Loja (shop) sales within the time shown in the app
 - Ship orders within the time shown on the order, under **Prazo de envio** (shipping deadline)
+- Do not promote other sales channels in lives, listings or chats, or invite buyers to buy or pay outside Jamble
+- Do not put flyers, coupons or notes in packages that invite the buyer to order outside Jamble
+
+Selling on other channels is allowed. What is not allowed is using Jamble to send buyers to them.
 
 ## Buyer responsibilities
 

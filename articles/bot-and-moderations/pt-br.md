@@ -29,13 +29,15 @@ Títulos e descrições das lives, notas fixadas e mensagens do chat passam por 
 - Conteúdo ofensivo ou linguagem imprópria
 - Spam
 
+As mensagens diretas entre usuários também passam por uma verificação automática. Uma mensagem, no chat da live ou numa mensagem direta, pode ser ocultada ou removida depois de enviada.
+
 Quando um texto é bloqueado, o app mostra o motivo, por exemplo: **Compartilhar contatos ou outras plataformas não é permitido e pode levar à suspensão da conta.** Ajuste o texto e tente de novo.
 
 Por segurança, não compartilhe dados pessoais no chat.
 
 ## Atividades suspeitas
 
-O Jamble também fica atento a mensagens repetidas ou combinadas, contas usadas em conjunto para manipular lives e tentativas de burlar as regras ou os sistemas de segurança. Por segurança, os critérios usados não são divulgados.
+O Jamble também fica atento a mensagens repetidas ou combinadas, contas usadas em conjunto para manipular lives e tentativas de burlar as regras ou os sistemas de segurança. Se uma medida for aplicada, a Jamble informa a medida e o motivo. Você pode contestar pelo suporte, no prazo indicado no aviso, e pedir que uma pessoa revise uma decisão automática escrevendo para support@jamble.com: a resposta chega em até 15 dias.
 
 ## Moderação feita pela equipe
 

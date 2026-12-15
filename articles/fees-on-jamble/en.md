@@ -7,6 +7,8 @@
 
 All fees show in the order summary before you pay. Jamble does not add charges after the purchase is confirmed.
 
+If the purchase is cancelled or fully refunded, the processing fee is also refunded in full.
+
 ## How shipping is calculated
 
 Shipping depends on the package's weight and size and the distance between the seller and you.

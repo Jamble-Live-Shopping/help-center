@@ -30,9 +30,11 @@ Em casos mais graves, o Jamble pode limitar funções da conta, suspender a cont
 
 ## O que pode levar a uma restrição
 
-O Jamble pode aplicar medidas quando identifica sinais de fraude ou de uso indevido, como pagamentos que não são concluídos, contas criadas para burlar regras ou compras feitas com dados de outras pessoas. As medidas são proporcionais à situação e podem ser aplicadas sem aviso prévio para proteger a comunidade.
+O Jamble pode aplicar medidas quando identifica sinais de fraude ou de uso indevido, como pagamentos que não são concluídos, contas criadas para burlar regras ou compras feitas com dados de outras pessoas. As medidas são proporcionais à situação. Durante uma análise, uma medida temporária pode ser aplicada primeiro, por precaução. A Jamble informa a medida e o motivo.
 
-Por segurança, o Jamble não divulga os critérios usados nessas análises.
+Parte dessas análises é automática. Elas levam em conta, por exemplo, o histórico de incidentes e de chargebacks (contestações de compras no cartão), a idade e a atividade da conta.
+
+Contas que usam o mesmo aparelho ou a mesma rede podem ser tratadas como vinculadas. Uma medida tomada contra uma delas pode atingir as outras, inclusive quando pessoas da mesma casa dividem um aparelho.
 
 ## Como se proteger
 
@@ -57,7 +59,7 @@ Em algumas compras, a opção disponível pode ser só o Pix. Você pode conclui
 O app mostra até quando as compras estão pausadas. Se você acha que isso foi um engano, fale com o suporte pelo chat do app.
 
 **Por que minha conta foi restrita?**
-Por segurança, os detalhes das análises não são divulgados. Se você acredita que houve um engano, fale com o suporte e explique a situação.
+A Jamble informa a medida e o motivo. Você pode contestar pelo suporte, no prazo indicado no aviso, e pedir que uma pessoa revise uma decisão automática escrevendo para support@jamble.com: a resposta chega em até 15 dias.
 
 ## Precisa de ajuda?
 

@@ -26,15 +26,13 @@ Everything starts on the same screen, **Clone listings**:
 
 Both sources work before the live and during the live.
 
-**Where it's available:** the **From your shop** source is in the iPhone app and in the Seller Hub. In the Android app, for now, you can only clone from past lives.
+**Where it's available:** both sources are in the iPhone app, the Android app and the Seller Hub.
 
 ## Where to find it
 
 **In the app:** open your live and tap the **+** button. You'll see an action sheet. Tap **Clone listings**. You also find **Clone listings** right after you create a live.
 
 ![iOS action sheet with three options to add products to your live: New Quickie Listing, Clone listings, and Cancel](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/cloning-items__add-products-action-sheet__en__v3.png)
-
-On Android, use the option to clone from past shows, in the same menu.
 
 **In the Seller Hub:** open the live and click **Clone listings**.
 
@@ -69,6 +67,15 @@ You can go back and select products from **multiple lives** before cloning. The 
 
 When you're done selecting, tap **Clone N listings** at the bottom (where N is the number of selected products). The selected products are copied into your live.
 
+## Clone a product from the live's list
+
+In your live's product list, each product card also has a **Clone** option:
+
+- **Upcoming or unsold product:** Clone makes a copy of the product in the same live
+- **Sold and paid product:** Clone lists the item again, as a new product in the same live
+
+The original doesn't change. **In the Seller Hub**, the same action is called **Duplicate**, in each product's menu in **Catalog**: the product is duplicated into the live it is already in.
+
 ## What gets copied when you clone
 
 When you clone a product, these details are copied:
@@ -96,7 +103,7 @@ The clone is a **new product** in your live. You can edit any field on the clone
 
 ## Rules and limitations
 
-- **You can't clone the same product twice** into the same live. If a product has already been cloned into your current live, it appears greyed out with **(Added)** and can't be selected again
+- **On the Clone listings screen, you can't pick the same product twice** for the same live. If a product has already been cloned into your current live, it appears greyed out with **(Added)** and can't be selected again
 - **You can select from multiple lives.** Browse different lives and select products from each before cloning them all at once
 - **You can't clone into a live that has ended**
 - **Edits on a clone are independent.** Changing the price, title, or any detail on a cloned product does not affect the original
@@ -120,7 +127,7 @@ No. You can only clone your own products, from your lives and your Shop.
 Yes. You can clone from your Shop and from past lives while you're live. This is useful if you forgot to add a product or if a buyer asks about something from a previous live.
 
 **Why don't I see the From your shop option?**
-It only shows when you have listings in your Shop. In the Android app, it isn't available yet: use the iPhone app or the Seller Hub.
+It only shows when you have listings in your Shop.
 
 **Can I clone a product and change its sell mode?**
 Yes. After cloning, you can edit the clone and change any field, including the sell mode. For example, you could clone a Buy It Now product and change it to Real-time offers.
@@ -130,4 +137,4 @@ Nothing happens to the clone. Once a product is cloned, it's an independent list
 
 ## Need help?
 
-Contact us through the app chat or email support@jambleapp.com.
+Contact us through the app chat or email support@jamble.com.

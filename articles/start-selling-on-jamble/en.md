@@ -47,7 +47,7 @@ Everything stays in sync with the app, so you can start on your phone and contin
 
 Download Jamble from the App Store (iPhone) or Google Play Store (Android). Open the app and start signing up.
 
-![Jamble welcome screen with signup options by email and phone](./assets/mockups/start-selling-on-jamble__welcome-signup__en.png)
+![Jamble welcome screen to create your account by phone, Google or Apple](./assets/mockups/start-selling-on-jamble__welcome-signup__en.png)
 
 The flow is quick:
 
@@ -158,7 +158,7 @@ You do not need to show your face. Many sellers point the camera only at the pro
 
 As soon as the live ends, tap **Meu painel de controle** (My dashboard) to see the live dashboard, with all the sales and packages. Confirm the sales with **Confirmar Vendas** (Confirm sales) within the time shown on the dashboard. Only then can you buy the labels. If you do not confirm in time, the sales are cancelled and the buyers are refunded. You also find your packages under **Envios** (shipments), in the app and in the Seller Hub. **Loja** sales need to be confirmed by you within the time shown in the app.
 
-The shipping deadline is usually about 10 days after the sale is confirmed. In exceptional situations, such as a Correios strike, it can be extended to up to 20 days. The exact deadline always shows on the order, under **Prazo de envio**.
+The shipping deadline is shown on the order, under **Prazo de envio** (shipping deadline). Today it is 20 days from when the sale is confirmed.
 
 For each package:
 
@@ -213,11 +213,11 @@ Jamble's standard commission is 10% of the price of the product sold. The paymen
 First, the order needs to be completed and the payment released. Then you request a withdrawal of the available balance and follow it in your wallet. [See the payment and withdrawal steps](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288155).
 
 **Can I sell anything?**
-Jamble focuses on collectibles (Pokémon TCG, Hot Wheels, One Piece TCG, Magic, diecast, etc.). Illegal, counterfeit or dangerous items are not allowed. See the Terms of Use, section 10 on acceptable use.
+Jamble focuses on collectibles (Pokémon TCG, Hot Wheels, One Piece TCG, Magic, diecast, etc.). Illegal, counterfeit or dangerous items are not allowed. See the Terms of Use, section 7 on acceptable use.
 
 **Who pays for shipping?**
 The buyer pays for shipping. The cost is calculated automatically based on the package size and the buyer's location.
 
 ## Need help?
 
-Talk to us through the in-app chat or email [support@jambleapp.com](mailto:support@jambleapp.com).
+Talk to us through the in-app chat or email [support@jamble.com](mailto:support@jamble.com).

@@ -8,7 +8,7 @@ Como convidar outras pessoas para vender na Jamble, quando a indicação conta e
 
 1. Você compartilha o seu link ou código de convite com alguém que ainda não vende na Jamble.
 2. A pessoa se cadastra e é aprovada como vendedora.
-3. A indicação é concluída quando ela faz a primeira venda dentro do prazo, para um comprador que não seja você.
+3. A indicação é concluída quando ela faz a primeira venda em uma live, dentro do prazo, para um comprador que não seja você. Vendas fora de uma live não contam.
 4. Vocês dois ganham uma recompensa.
 
 Os valores e as condições da recompensa aparecem sempre na tela de indicações do app, em **Indicar vendedores**. Eles podem mudar em ações especiais, como as datas duplas.
@@ -29,11 +29,11 @@ Envie o seu link ou código pelo WhatsApp, Instagram ou qualquer outro app. O li
 
 ### Passo 3: A pessoa se cadastra como vendedora
 
-Ela usa o seu código, se cadastra como vendedora e precisa ser aprovada. Depois, ela tem um prazo para fazer a primeira venda, mostrado na tela de indicações.
+Ela usa o seu código, se cadastra como vendedora e precisa ser aprovada. Depois, ela tem um prazo para fazer a primeira venda em uma live, mostrado na tela de indicações.
 
 ### Passo 4: A indicação é concluída
 
-Quando a primeira venda acontece dentro do prazo, a indicação aparece como concluída e a recompensa é liberada.
+Quando a primeira venda em uma live acontece dentro do prazo, a indicação aparece como concluída e a recompensa é liberada.
 
 ## Como acompanhar suas indicações
 
@@ -41,7 +41,7 @@ Em **Suas Indicações**, você vê:
 
 - **Indicações Pendentes:** quem usou o seu código e ainda está dentro do prazo
 - **Indicações Finalizadas:** indicações concluídas
-- **Indicações Expiradas:** quem não fez a primeira venda dentro do prazo
+- **Indicações Expiradas:** quem não fez a primeira venda em uma live dentro do prazo
 
 ## Regras importantes
 
@@ -54,7 +54,7 @@ Em **Suas Indicações**, você vê:
 **Quanto eu ganho por indicação?**
 Os valores e as condições aparecem na tela de indicações do app, em **Indicar vendedores**.
 
-**Quanto tempo a pessoa tem para fazer a primeira venda?**
+**Quanto tempo a pessoa tem para fazer a primeira venda em uma live?**
 O prazo aparece na tela de indicações do app.
 
 **Não consigo indicar vendedores. Por quê?**

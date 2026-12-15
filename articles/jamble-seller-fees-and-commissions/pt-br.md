@@ -8,7 +8,7 @@ Este guia mostra quanto a Jamble cobra por venda, como a comissão é calculada 
 
 A comissão padrão da Jamble é de **10%** sobre o preço do produto vendido. Ela é descontada automaticamente antes de o valor entrar na sua carteira. Você nunca precisa pagar nada manualmente.
 
-A comissão vale para vendas em lives e para vendas na Loja.
+A comissão vale para vendas em lives e para vendas na Loja. Em campanhas e promoções informadas no app, a taxa pode ser menor.
 
 ### Como funciona na prática
 
@@ -30,9 +30,9 @@ A taxa de processamento do pagamento (Pix ou cartão) é paga pelo comprador e a
 
 ## Quando a comissão é cobrada?
 
-A comissão é descontada **quando a venda é concluída**, depois que o comprador recebe o item. Sua carteira mostra sempre o valor que você recebe, já sem a comissão.
+A comissão é descontada automaticamente **no momento do pagamento** pelo comprador: a sua parte já chega sem ela. Sua carteira mostra sempre o valor que você recebe, já sem a comissão.
 
-Se um pedido for **cancelado ou reembolsado**, nenhuma comissão é cobrada.
+Se um pedido for **cancelado ou reembolsado**, a comissão é estornada. Você não paga comissão sobre esse pedido.
 
 ## Onde ver as taxas de cada venda
 
@@ -61,10 +61,10 @@ Não. A comissão é calculada só sobre o preço do produto.
 O comprador. Ela aparece no resumo do pedido antes do pagamento e não sai dos seus ganhos.
 
 **E se o pedido for cancelado?**
-Nenhuma comissão é cobrada em pedidos cancelados ou reembolsados.
+A comissão é estornada. Você não paga comissão em pedidos cancelados ou reembolsados.
 
 **A comissão é descontada antes ou depois de eu ver meus ganhos?**
 Antes. Sua carteira mostra sempre o valor que você recebe, já sem a comissão.
 
 **A comissão pode mudar?**
-Se houver mudança, a Jamble avisa com antecedência.
+Sim. Um aumento é avisado com pelo menos 15 dias de antecedência. Uma redução, inclusive uma taxa menor em campanha, pode valer na hora, pelo período indicado no app.

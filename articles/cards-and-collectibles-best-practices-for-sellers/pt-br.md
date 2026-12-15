@@ -99,16 +99,18 @@ Use um fundo liso, luz suave vinda de cima e foco nítido. Evite o flash em cart
 
 Ao criar um produto, você diz se ele pode ser aberto na live, na pergunta **Abrir em Live**: responda **Sim** ou **Não**. Nos produtos de cartas e TCG, como booster packs, boxes e outros itens lacrados, a resposta é obrigatória. Em versões mais antigas do app, a mesma opção aparece como o botão **Abertura ao Vivo**.
 
-**Importante:** só os itens abertos com a autorização do comprador não podem ser reembolsados por arrependimento. Se o comprador escolher receber lacrado, ou não responder, o item segue as regras normais de cancelamento e reembolso. Por isso, responda **Sim** apenas nos itens que você vai abrir na live. Veja as regras para o comprador em [Abertura de itens ao vivo](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/13440855). As regras completas estão nos [Termos de Uso](https://www.jamble.com/terms); confira sempre a versão mais recente.
+**Importante:** só os itens abertos com a autorização do comprador não podem ser reembolsados por arrependimento, mas a garantia legal e as disputas continuam valendo, inclusive se o conteúdo não corresponder ao anúncio. Se o comprador escolher receber lacrado, ou não responder, o item segue as regras normais de cancelamento e reembolso. Por isso, responda **Sim** apenas nos itens que você vai abrir na live. Veja as regras para o comprador em [Abertura de itens ao vivo](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/13440855). As regras completas estão nos [Termos de Uso](https://www.jamble.com/terms); confira sempre a versão mais recente.
 
 Como funciona:
 
 1. Ao criar o produto, responda **Sim** em **Abrir em Live** (ou ative **Abertura ao Vivo**)
-2. Depois de pagar, o comprador escolhe se quer que você abra o item na live (**Abrir**) ou se prefere receber lacrado (**Manter lacrado**)
+2. Depois de pagar, o comprador escolhe se quer que você abra o item na live (**Abrir**) ou se prefere receber lacrado (**Não abrir**; no iPhone, **Não abra**)
 3. Se o comprador não responder, o item fica lacrado
 4. Na sua lista de vendidos, cada compra mostra a escolha do comprador, como **Aberto** ou **Lacrado**
 
-Só abra o item quando o comprador escolher **Abrir**. Se ele escolher abrir, você abre na câmera e envia o que saiu do pacote. Se escolher manter lacrado, envie o produto fechado.
+O comprador também pode definir uma preferência para a live inteira, em **Meus dados nesta live** > **Abertura de produtos**: **Perguntar a cada compra**, **Abrir na live** ou **Manter lacrado**. Essa escolha vale para cada compra dele nessa live.
+
+Só abra o item quando o comprador escolher abrir. Se ele escolher abrir, você abre na câmera e envia o que saiu do pacote. Se escolher manter lacrado, envie o produto fechado.
 
 Dicas para uma boa abertura:
 
@@ -149,7 +151,7 @@ Sim. Pokémon, Magic, Yu-Gi-Oh!, One Piece, Lorcana e outros TCGs são bem-vindo
 Use **Novo**.
 
 **O comprador pode escolher não abrir o produto?**
-Sim. Depois de pagar, ele escolhe **Abrir** ou **Manter lacrado**. Se não responder, o item fica lacrado.
+Sim. Depois de pagar, ele escolhe **Abrir** ou **Não abrir** (no iPhone, **Não abra**). Ele também pode escolher **Manter lacrado** para a live inteira, em **Meus dados nesta live**. Se não responder, o item fica lacrado.
 
 **Posso vender um booster que já foi aberto?**
 Não como lacrado. Depois de aberto, venda as cartas que saíram do pacote.

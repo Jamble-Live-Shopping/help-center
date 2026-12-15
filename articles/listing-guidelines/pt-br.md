@@ -27,13 +27,13 @@ O **Título** usa o nome real da carta com identificadores (set, raridade, gradi
 
 Listagens com título genérico, preço fora do limite, descrição promocional e categoria vazia raramente vendem, e podem ser sinalizadas pela equipe da Jamble.
 
-![Formulário de listagem ruim com título em maiúscula CARTA RARA PROMOÇÃO IMPERDÍVEL, preço R$ 9.999,00 acima do limite, descrição vazia](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/listing-guidelines__bad-listing-form__pt-br__v2.png)
+![Formulário de listagem ruim com título em maiúscula CARTA RARA PROMOÇÃO IMPERDÍVEL, preço R$ 9.999,00, descrição vazia](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/listing-guidelines__bad-listing-form__pt-br__v2.png)
 
-Os 4 erros marcados são os mais comuns: **título** em maiúscula sem o nome do item, **preço** acima do limite de R$ 5.000,00, **descrição** promocional sem informação útil, **categoria** vazia.
+Os erros mais comuns são: **título** em maiúscula sem o nome do item, **descrição** promocional sem informação útil, **categoria** vazia. O preço máximo hoje é R$ 50.000,00, então o preço marcado nesta imagem não está acima do limite.
 
 ## Fotos: faça e não faça
 
-Fotos são opcionais, mas listagens com fotos vendem muito mais. Compare exemplos de boas fotos e de fotos que devem ser evitadas.
+Os [Termos de Uso](https://jamble.com/terms) exigem fotos reais do produto anunciado, em número suficiente para identificá-lo. E listagens com boas fotos vendem muito mais. Compare exemplos de boas fotos e de fotos que devem ser evitadas.
 
 ![Comparativo de fotos: três boas fotos de cartas Pokémon e Hot Wheels em fundo claro, contra três fotos ruins (escura, com marca dágua STOCK, com vários itens misturados)](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/listing-guidelines__photo-do-dont__pt-br__v2.png)
 
@@ -43,12 +43,12 @@ Fotos são opcionais, mas listagens com fotos vendem muito mais. Compare exemplo
 
 ## Diretrizes de título
 
-Seu título tem no máximo **60 caracteres**. Cada caractere conta.
+Seu título tem no máximo **40 caracteres**. Cada caractere conta.
 
 **Faça:**
 - Use o nome real do item: "Charizard VMAX Holo Swsh Promo PSA 10"
-- Inclua marca, set, raridade, grading quando relevante: "Hot Wheels Super Treasure Hunt 2019 Datsun"
-- Para boosters lacrados, mencione o set: "Booster Pokémon TCG Escarlate e Violeta Lacrado"
+- Inclua marca, set, raridade, grading quando relevante: "Hot Wheels Super Treasure Hunt Datsun"
+- Para boosters lacrados, mencione o set: "Booster Escarlate e Violeta Lacrado"
 
 **Não faça:**
 - Usar títulos vagos: "Carta legal" ou "Item à venda"
@@ -59,7 +59,7 @@ Seu título tem no máximo **60 caracteres**. Cada caractere conta.
 
 ## Diretrizes de fotos
 
-Você pode adicionar até **10 fotos** por listagem. As fotos são opcionais ao listar para um show, mas fazem grande diferença na decisão de compra.
+Você pode adicionar até **10 fotos** por listagem. Use fotos reais do item, em número suficiente para identificá-lo. Elas fazem grande diferença na decisão de compra.
 
 **Faça:**
 - Use luz natural perto de uma janela
@@ -90,14 +90,14 @@ Descrições são limitadas a **120 caracteres**. Use bem esse espaço.
 
 ## Precisão na condição
 
-A Jamble tem 5 níveis de condição: Novo com etiquetas, Novo sem etiquetas, Muito bom, Bom e Satisfatório.
+As opções de condição dependem da categoria. [Veja as condições de cada categoria](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288101).
 
 A regra de ouro: **na dúvida, avalie um nível abaixo.** Um comprador que recebe um item "Bom" avaliado como "Bom" fica feliz. Um comprador que recebe um item "Bom" avaliado como "Muito bom" fica decepcionado e pode abrir uma disputa.
 
 ## Diretrizes de preço
 
 - Preço mínimo: **R$ 5,00**
-- Preço máximo: **R$ 5.000,00**
+- Preço máximo: **R$ 50.000,00**
 
 Defina seu preço com base na condição, raridade e em quanto itens similares vendem. Não há regra contra preços altos, mas preços irreais não vendem.
 
@@ -107,9 +107,9 @@ Se você adicionar um **preço de varejo**, certifique-se que é o preço real d
 
 Ao selecionar categoria, marca, cor e outros atributos:
 
-- Escolha a **categoria e subcategoria precisa**: uma carta deve estar em Trading Cards, não em Outros
-- Selecione a **marca certa** (Pokémon, Hot Wheels, Mattel, etc.)
-- Escolha a **cor precisa** dominante do item, use "Multi" para itens multicoloridos
+- Escolha a **categoria e subcategoria precisa**: uma carta deve estar em TCG, não em Outros
+- Selecione a **marca certa** quando o campo aparecer (cartas esportivas, moda, artigos esportivos). Em TCG e carros miniatura não há campo de marca
+- Escolha a **cor precisa** dominante do item, use "Colorido" para itens multicoloridos
 
 Produtos mal classificados confundem compradores e podem ser sinalizados pela plataforma.
 
@@ -123,10 +123,18 @@ A Jamble Brasil é focada em colecionáveis. As listagens devem ser produtos fí
 - **Produtos lacrados de novo**, itens abertos e lacrados outra vez como se fossem novos
 - **Produtos roubados**, itens sem direito legal de venda
 - **Itens ilegais**, qualquer coisa proibida pela lei brasileira
-- **Armas, drogas ou materiais perigosos**
+- **Armas de fogo, munição, explosivos** e outros materiais perigosos
+- **Drogas ilícitas e parafernália de drogas**
+- **Produtos de tabaco ou nicotina**
+- **Material obsceno ou pornografia**
+- **Partes do corpo humano**
 - **Itens que não correspondem à listagem**, listar uma coisa e enviar outra
 - **Listagens vazias**, sem produto real (toda listagem deve representar um item que você tem em mãos)
 - **Itens apenas digitais**, tudo vendido na Jamble deve ser físico e enviado
+
+**Cosméticos** (maquiagem, skincare, perfumes e similares) só podem ser vendidos lacrados na embalagem original, dentro da validade e com menos de 3 anos contados do código de lote (batch code), a menos que você mostre esse código na live. Cosméticos abertos ou usados não são permitidos, salvo os abertos ao vivo só para demonstração, sem uso.
+
+Na listagem, não coloque telefone, perfis de redes sociais, sites ou outros canais de venda. Vender em outros canais é permitido; usar a Jamble para levar compradores até eles, não.
 
 Réplicas de outros itens, como moedas de fantasia, só podem ser vendidas se estiverem claramente identificadas como réplica no título e na descrição e não puderem ser confundidas com o original.
 
@@ -139,13 +147,17 @@ Quando uma listagem é reportada por um comprador ou sinalizada pela equipe da J
 1. A listagem (e às vezes o show) pode ser **removida dos resultados de busca**
 2. Você pode receber um **aviso** da equipe de suporte
 3. Para violações repetidas ou graves, seus **privilégios de venda podem ser restringidos**
+4. Nos casos mais graves, sua conta pode ser **suspensa ou cancelada**
+5. Os compradores afetados podem ser **reembolsados**, com o valor descontado do vendedor
+
+A Jamble informa a medida e o motivo. Você pode contestar pelo suporte, no prazo indicado no aviso, e pedir que uma pessoa revise uma decisão automática escrevendo para support@jamble.com: a resposta chega em até 15 dias.
 
 A equipe de operações da Jamble revisa denúncias e toma medidas para manter a marketplace segura.
 
 ## Dicas importantes
 
 - **Liste apenas itens que você tem em mãos.** Não liste itens que planeja comprar ou estão em trânsito. Compradores esperam envio rápido
-- **Uma listagem por item.** Não duplique a mesma carta em shows diferentes. Use a função Clonar para mover produtos entre shows
+- **Uma listagem por item.** Não duplique a mesma carta em shows diferentes. Para levar um produto a outro show, use Clonar: ele cria uma cópia, e o original continua onde estava
 - **Mantenha as listagens atualizadas.** Se você descobrir um defeito ou a embalagem se danificar, atualize antes do show
 - **Responda às dúvidas.** Quando um comprador pergunta sobre condição ou edição durante o show, seja honesto e específico
 - **Construa sua reputação.** Listagens precisas levam a boas avaliações, e boas avaliações trazem mais compradores
@@ -168,8 +180,8 @@ As mesmas diretrizes gerais se aplicam. Para cartas, seja especialmente preciso 
 Sim, desde que o item esteja no Brasil e possa ser enviado pelos Correios. Mencionar que um item é importado ajuda o comprador.
 
 **Existe um número mínimo de fotos obrigatório?**
-Não. Fotos são opcionais. Mas listagens com fotos vendem muito melhor. Recomendamos pelo menos 3 a 4 fotos mostrando o item de ângulos diferentes.
+Não há um número fixo, mas os [Termos de Uso](https://jamble.com/terms) exigem fotos reais do produto, em número suficiente para identificá-lo. Recomendamos pelo menos 3 a 4 fotos mostrando o item de ângulos diferentes.
 
 ## Precisa de ajuda?
 
-Entre em contato pelo chat do app ou envie um email para support@jambleapp.com.
+Entre em contato pelo chat do app ou envie um email para support@jamble.com.

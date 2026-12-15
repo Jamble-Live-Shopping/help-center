@@ -14,7 +14,10 @@ In some lives, the seller opens the purchased items live, such as boosters, pack
 2. For products the seller marked for live opening, the app asks: **Permitir a abertura deste item ao vivo?** (allow this item to be opened live?)
 3. Tap **Abrir** (open) for the seller to open the item in the live, or choose not to open it to receive the item sealed.
 
-The choice is made for each purchase and you have a few seconds to answer. If you don't answer, the item stays sealed.
+Without a preference for the live, the choice is made for each purchase and you have a few seconds to answer. If you don't answer, the item stays sealed.
+
+**Choosing for the whole live**
+You can also choose once for the whole live. In the live, open **Meus dados nesta live** (my settings for this show) > **Abertura de produtos** (product opening) and choose **Perguntar a cada compra** (ask for each purchase), **Abrir na live** (open live) or **Manter lacrado** (keep sealed). With **Abrir na live** or **Manter lacrado**, the choice applies to each eligible purchase in that live and the app does not ask again. With **Perguntar a cada compra**, the app asks for each purchase, as described above.
 
 The seller sees your choice in the list of sold items, as **Aberto** (opened) or **Lacrado** (sealed), and can only open the item if you allowed it.
 

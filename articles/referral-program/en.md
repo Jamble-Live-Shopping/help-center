@@ -8,7 +8,7 @@ How to invite other people to sell on Jamble, when a referral counts and where t
 
 1. You share your invite link or code with someone who does not sell on Jamble yet.
 2. They sign up and are approved as a seller.
-3. The referral is completed when they make their first sale within the deadline, to a buyer other than you.
+3. The referral is completed when they make their first sale in a live, within the deadline, to a buyer other than you. Sales outside a live do not count.
 4. You both get a reward.
 
 The reward amounts and conditions always show on the app's referral screen, under **Indicar vendedores** (refer sellers). They can change during special events, such as double dates.
@@ -29,11 +29,11 @@ Send your link or code through WhatsApp, Instagram or any other app. The link al
 
 ### Step 3: They sign up as a seller
 
-They use your code, sign up as a seller and need to be approved. Then they have a set time to make their first sale, shown on the referral screen.
+They use your code, sign up as a seller and need to be approved. Then they have a set time to make their first sale in a live, shown on the referral screen.
 
 ### Step 4: The referral is completed
 
-When the first sale happens within the deadline, the referral shows as completed and the reward is released.
+When the first sale in a live happens within the deadline, the referral shows as completed and the reward is released.
 
 ## How to follow your referrals
 
@@ -41,7 +41,7 @@ Under **Suas Indicações** (your referrals), you see:
 
 - **Indicações Pendentes** (pending): people who used your code and are still within the deadline
 - **Indicações Finalizadas** (completed): completed referrals
-- **Indicações Expiradas** (expired): people who did not make their first sale in time
+- **Indicações Expiradas** (expired): people who did not make their first sale in a live in time
 
 ## Important rules
 
@@ -54,7 +54,7 @@ Under **Suas Indicações** (your referrals), you see:
 **How much do I earn per referral?**
 The amounts and conditions show on the app's referral screen, under **Indicar vendedores**.
 
-**How long do they have to make their first sale?**
+**How long do they have to make their first sale in a live?**
 The deadline shows on the app's referral screen.
 
 **I can't refer sellers. Why?**

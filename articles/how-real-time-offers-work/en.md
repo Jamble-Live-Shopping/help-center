@@ -2,7 +2,7 @@
 
 ## What you will learn
 
-Real-time offers are the heart of live selling on Jamble. When you start a sale during your live, buyers compete by making offers, and the highest offer wins. This guide shows how it works, from setting up the product to the buyer's payment.
+Real-time offers are the heart of live selling on Jamble. When you start a sale during your live, buyers compete by making offers, and the highest offer is sent to you. This guide shows how it works, from setting up the product to the buyer's payment.
 
 ## Before you start
 
@@ -14,7 +14,7 @@ Real-time offers are the heart of live selling on Jamble. When you start a sale 
 
 When you add a product to your live, you choose a sell mode:
 
-- **Oferta em tempo real** (real-time offer): buyers compete with offers, the timer extends when offers come in at the end, and the highest offer wins
+- **Oferta em tempo real** (real-time offer): buyers compete with offers, the timer extends when offers come in at the end, and the highest offer is sent to you
 - **Morte súbita** (sudden death): same as a real-time offer, but the timer does **not** extend. When time runs out, the sale ends
 - **Comprar agora** (buy now): fixed price, the buyer buys right away at the price you set
 
@@ -24,9 +24,9 @@ This article covers the two modes with offers: **Oferta em tempo real** and **Mo
 
 When creating or editing the product, choose **Oferta em tempo real** or **Morte súbita** as the sell mode and fill in:
 
-![Sell mode screen with Real-time offers selected, Starting price and Duration fields visible](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/how-real-time-offers-work__sell-mode-picker__en__v3.png)
+![Sell mode screen with Real-time offers selected, starting price and time fields visible](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/how-real-time-offers-work__sell-mode-picker__en__v3.png)
 
-- **Starting price:** the amount of the first offer. The minimum is $5
+- **Start at:** the amount of the first offer. The minimum is $5
 - **Timer:** how long the sale lasts, in seconds
 
 ## Step 2: Start the sale during your live
@@ -57,9 +57,9 @@ If two offers have the same amount, the one that came in first wins.
 
 When the timer reaches zero:
 
-- The highest offer wins
-- The winning buyer has a few minutes to complete the payment, by Pix or card
-- The sale shows in your sales list. After the live ends, you confirm the sales on the live dashboard, with **Confirmar Vendas** (Confirm sales), within the time shown there
+- The highest offer is sent to you
+- The amount is charged automatically to the buyer's saved payment method. If that charge fails, they have a few minutes to complete the payment, by Pix or card
+- The sale shows in your sales list. It is only final once you confirm it on the live dashboard, with **Confirmar Vendas** (Confirm sales), after the live and within the time shown there
 
 If the payment is not completed in time, the sale is cancelled and you can put the product up for sale again. If nobody makes an offer, the product stays unsold and can be started again later.
 
@@ -72,7 +72,7 @@ Pre-offers are only available when the product's quantity is **1**. See [Pre-off
 ## Key tips
 
 - **Start with a low starting price.** $5 attracts more offers, and competition pushes the final price up
-- **But only use a price you accept.** If only one person makes an offer, the product sells at that price
+- **But only use a price you accept.** If only one person makes an offer, their offer, at that price, is the one sent to you to confirm
 - **Talk while the timer runs.** Describe the product and encourage your audience
 - **Mix both modes in the same live** to vary the pace
 - **15 to 30 seconds usually works well.** Too short and buyers do not react, too long and they lose interest
@@ -99,7 +99,7 @@ The sale is cancelled and you can put the product up for sale again.
 No. One sale runs on screen at a time. **Comprar agora** products you have already shown stay available to buy in your live while there is stock.
 
 **Is there a commission on sales?**
-Yes. Jamble's standard commission is 10% of the final price, in every sell mode. It is deducted before the amount reaches your wallet.
+Yes. Jamble's standard commission is 10% of the product price, shipping excluded. Your rate shows in the app and can be lower during campaigns. It is deducted before the amount reaches your wallet.
 
 ## Need help?
 

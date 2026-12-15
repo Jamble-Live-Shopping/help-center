@@ -7,7 +7,7 @@ As promoções são uma ferramenta pra atrair compradores e deixar sua live mais
 - **Frete:** quem compra na sua live ganha desconto no frete. Na tela aparece "Economize no frete" e quantas vagas ainda restam, um bom motivo pra comprar na hora.
 - **Battle:** os compradores disputam em equipes e os melhores da equipe vencedora levam os prêmios. A live vira um jogo.
 
-Aqui você vê como criar, adicionar e iniciar uma promoção, como funciona o Saldo Marketing e o presente da Jamble na Cyber Week.
+Aqui você vê como criar, adicionar e iniciar uma promoção, e como funciona o Saldo Marketing.
 
 ## Antes de começar
 
@@ -19,7 +19,7 @@ Você precisa de:
 
 ## Onde encontrar
 
-No app, abra **Configurações** e toque em **Marketing**. A tela tem três abas:
+No iPhone, abra **Ajustes** > **Minha loja** > **Marketing**. No Android, abra **Configurações** e, na seção **Vender**, toque em **Marketing**. A tela tem três abas:
 
 - **Carteira:** seu Saldo Marketing, o botão **Adicionar créditos** e o **Histórico** dos seus créditos
 - **Promoções:** as promoções que você criou, prontas pra usar em qualquer live
@@ -31,7 +31,7 @@ Em Minhas lives, as lives com promoção aparecem marcadas e te levam direto pra
 
 O Saldo Marketing é separado das suas vendas e serve só pras promoções das suas lives. Ele pode ter dois tipos de crédito:
 
-- **Créditos Jamble:** oferecidos pela Jamble, como o presente da Cyber Week
+- **Créditos Jamble:** oferecidos pela Jamble, por exemplo em campanhas
 - **Créditos comprados:** créditos que você mesmo adiciona, se quiser
 
 Os créditos Jamble são usados primeiro. Os créditos não podem ser sacados e não mudam nada nos seus ganhos com as vendas.
@@ -55,7 +55,7 @@ Depois defina o limite por pessoa e quantas pessoas podem participar. O app most
 - A **Divisão do prêmio**: Proporcional (pelos pontos de cada um na equipe vencedora), Igual (mesmo valor pra cada vencedor) ou Por posição (pelo ranking)
 - O número de **Vencedores** e a **Duração**
 
-Os prêmios da battle chegam aos vencedores como cupons de frete.
+Os prêmios da battle chegam como cupons de desconto no frete aos participantes da equipe vencedora que o app indica e que ainda estão na live no fim da battle. O cupom é pessoal, não pode ser transferido e só vale na Jamble. O resultado depende só dos pontos de cada equipe, e participar não exige compra.
 
 Depois de criar, só o nome da promoção pode ser alterado. Ela fica salva em Promoções e pode ser usada em várias lives.
 
@@ -71,7 +71,7 @@ Confirmar não inicia a promoção: ela fica **Não iniciada** até você inicia
 
 ### Passo 4: iniciar durante a live
 
-Com a live no ar, abra as promoções da live e toque em **Iniciar promoção** (frete) ou **Iniciar batalha**.
+Com a live no ar, abra as promoções da live e toque em **Iniciar promoção** (frete) ou **Iniciar battle**.
 
 - **Frete:** o desconto vale pras compras feitas a partir desse momento. Compras anteriores não recebem o desconto
 - **Battle:** começa na hora e dura o tempo escolhido, ou até o fim da live
@@ -91,22 +91,9 @@ Em **Lives promovidos**, abra a promoção pra ver o orçamento, os descontos us
 
 Tudo aparece em Carteira > Histórico.
 
-## Cyber Week: um presente da Jamble
-
-De 30/11 a 04/12, a Jamble te dá de presente **3% das suas vendas em live** (valor dos produtos, sem o frete) em créditos no seu Saldo Marketing. É a Jamble que oferece, nada sai das suas vendas e sua taxa continua a mesma.
-
-- Vale pras vendas em live confirmadas nesse período. Vendas na Loja não contam
-- O crédito cai quando as vendas da live são confirmadas
-- No Histórico, aparece com o nome da live
-- Não precisa ativar nada
-- **Atenção:** o que conta é a hora em que você confirma as vendas. Fez live na sexta? Confirme antes da meia-noite (23h59 de 04/12)
-
-**Exemplo:** vendeu R$ 10.000 em live na semana? A Jamble te dá R$ 300 em créditos. Dá pra baixar o frete em R$ 10 pra 30 compradores na próxima live.
-
 ## Dicas
 
 - Anuncie a promoção no começo da live e inicie cedo: só as compras depois do início recebem o desconto no frete
-- Use os créditos da Cyber Week numa promoção de frete pra incentivar quem compra vários itens
 - Escolha uma duração de battle que você consiga segurar e lembre o chat de ficar até o fim
 - Confira o Histórico pra ver de onde veio cada crédito
 
@@ -121,10 +108,6 @@ De 30/11 a 04/12, a Jamble te dá de presente **3% das suas vendas em live** (va
 **Se eu encerrar uma promoção de frete, quem já comprou perde o desconto?** Não. Os novos pedidos deixam de ter o desconto, mas os descontos já reservados continuam valendo.
 
 **O comprador precisa fazer alguma coisa?** Não. O desconto aparece no checkout das compras na live e é confirmado com o pagamento.
-
-**Quando recebo o presente da Cyber Week?** Quando as vendas da live são confirmadas. O crédito aparece em Carteira > Histórico.
-
-**Vale pras vendas na Loja?** Não. Só pras vendas em live de 30/11 a 04/12.
 
 ## Precisa de ajuda?
 

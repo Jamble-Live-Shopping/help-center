@@ -73,7 +73,7 @@ You will fill in a short application and, once approved and your bank details ar
 2. **Activate your wallet.** Follow the link Jamble sends you on WhatsApp. Choose individual (CPF) or business (CNPJ/MEI), then fill in your registration and bank details. If identity verification is requested, complete it through the official link and follow the result. Sending your details does not mean your wallet is already active.
 3. **Prepare your first live.** Once your wallet is active, check your address and shipping preferences, add your products, schedule the live and try practice mode. At the scheduled time, open the live and start streaming.
 
-**I did not get the message or I am stuck.** Open your wallet in the app to see if an action is pending. You can also check Jamble's messages in the app or contact support under Profile > Settings > Contact customer support. You do not need to fill in the form again just because you did not get the WhatsApp message.
+**I did not get the message or I am stuck.** Open your wallet in the app to see if an action is pending. You can also check Jamble's messages in the app or contact support under Profile > Settings > **Contact Support**. You do not need to fill in the form again just because you did not get the WhatsApp message.
 
 **Chose CPF or CNPJ by mistake?**
 Contact support before you continue. Only enter documents and bank details in the official registration Jamble asks for.
@@ -113,7 +113,7 @@ Offers let you sell products in real time within a limited period, set when you 
 
 When you start the sale, buyers send offers until the timer reaches 0 seconds.
 
-When time runs out, the highest offer wins and the buyer completes the payment, by Pix or card.
+When time runs out, the highest offer is sent to you and the buyer completes the payment, by Pix or card. The sale is only final once you confirm it in **Confirmar Vendas** (Confirm sales) after the live.
 
 If the payment is not completed, the sale is cancelled and you can put the product up for sale again.
 
@@ -140,7 +140,7 @@ Sellers are responsible for:
 - Confirming the sales. Live sales are confirmed on the live dashboard, with **Confirmar Vendas** (Confirm sales), after the live ends. Loja (shop) sales are confirmed one by one, in **Revisar vendas pendentes** (Review pending sales)
 - Choosing the invoice (nota fiscal) preference
 - Creating the shipping label
-- Posting the items on time. The deadline is usually about 10 days after confirmation, and can go up to 20 days in exceptional situations, such as a Correios strike. The exact deadline shows on the order, under **Prazo de envio**
+- Posting the items on time. The shipping deadline is shown on the order, under **Prazo de envio**. Today it is 20 days from when the sale is confirmed
 
 1. Check the items in each order and confirm the sales first, within the time shown in the app.
 2. Fill in the tax information requested in the app, according to your registration.
@@ -152,7 +152,7 @@ Sellers are responsible for:
 
 ## How do I get paid for my orders?
 
-Your earnings become available to withdraw when **the order is completed and the payment is released**. A confirmed delivery on its own does not mean the money is already in your bank account.
+Your earnings become available to withdraw when **the order is completed and the payment is released**. A confirmed delivery on its own does not mean the money is already in your bank account. Sellers enabled by Jamble for early release can have their money released from when the product is shipped.
 
 Register your bank details in your wallet. When you have an available balance, tap **Sacar** (withdraw) and follow the status in the app. The money goes to your registered bank account and usually arrives within 5 business days, depending on your bank.
 
@@ -173,7 +173,7 @@ For a faster resolution, always give accurate descriptions and clear photos of y
 
 ## How do I contact Jamble support?
 
-Go to Profile > Settings > Contact customer support.
+Go to Profile > Settings > **Contact Support**.
 
 ---
 
@@ -181,7 +181,7 @@ Go to Profile > Settings > Contact customer support.
 
 ## Can I sell from my computer?
 
-Yes. With the **Seller Hub**, at jamble.com/seller/dashboard, you create products, schedule and host lives, confirm sales, print labels and withdraw your earnings, all in your browser. You sign in with the same phone number as your app account. [See how to use the Seller Hub](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588489).
+Yes. With the **Seller Hub**, at jamble.com/seller/dashboard, you create products, schedule and host lives, confirm sales, print labels and withdraw your earnings, all in your browser. You sign in with the same phone number as your app account, or with your Google or Apple account if that is the one you use in the app. [See how to use the Seller Hub](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588489).
 
 **The Seller Hub shows "Desative sua VPN" (turn off your VPN).** The Seller Hub does not work in the browser with a VPN on. Turn off the VPN and reload the page.
 

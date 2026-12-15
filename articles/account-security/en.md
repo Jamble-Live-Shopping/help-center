@@ -32,11 +32,11 @@ After you tap **Continuar**, the **Por favor, digite o código** (Please enter t
 
 ## Log in to the Seller Hub on a computer
 
-If you are an approved seller, you can also use the Seller Hub in your browser, at jamble.com/seller/dashboard. Log in with the **same method you use in the app**: the same phone number (the code arrives by WhatsApp), or the same Google or Apple account. You cannot create a new account on the Seller Hub. [See how to use the Seller Hub](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588489).
+If you are an approved seller, you can also use the Seller Hub in your browser, at jamble.com/seller/dashboard. Log in with the **same method you use in the app**: the same phone number (the code arrives by WhatsApp), or the same Google or Apple account. If you log in on the site with a number that has no account yet, a new account is created. Applying to sell is only done in the app. [See how to use the Seller Hub](https://intercom.help/jamble-bb4bea116bbe/en/articles/17588489).
 
 ## Your personal data
 
-In the app, open **Ajustes** (Settings) and go to the **Conta** (Account) section > **Informações Pessoais** (Personal Information). There you find:
+In the app, open **Ajustes** (Settings; on Android, **Configurações**) and go to **Informações Pessoais** (Personal Information), in the **Minha conta** (My account) section (on Android, **Conta**). There you find:
 
 - **Informações Pessoais** (Personal Information): first name, last name and date of birth
 - **Informações de Contato** (Contact Information): email and phone number
@@ -44,7 +44,7 @@ In the app, open **Ajustes** (Settings) and go to the **Conta** (Account) sectio
 
 To change your email or phone number, tap **Editar** (Edit) on the field and follow the instructions. You may be asked for a verification code to confirm the new details. The CPF cannot be changed in the app once it is saved. If it is wrong, talk to us through the app chat.
 
-In the same **Conta** section, you also find **Notificações** (Notifications), **Editar meu perfil** (Edit my profile) and **Perfis bloqueados** (Blocked profiles).
+In the same section, you also find **Editar meu perfil** (Edit my profile) and **Perfis bloqueados** (Blocked profiles). **Notificações** (Notifications) is in the **Preferências** (Preferences) section on iPhone and in the **Conta** section on Android.
 
 ## Moderators for your lives
 
@@ -61,7 +61,9 @@ To end the session on the device, open **Ajustes**, scroll to the bottom and tap
 3. Tap **Excluir conta** (Delete account)
 4. Confirm
 
-**This action cannot be undone.** Your data is permanently removed. Before deleting, finish your ongoing orders and, if you sell, withdraw the available balance from your wallet.
+Your account is closed and your profile stops showing right away. After 30 days, your personal data is deleted or anonymised, except what the law requires us to keep or what is needed to prevent fraud and resolve disputes. Until then, you can change your mind by writing to support.
+
+Credits, coupons and gems can no longer be used. Ongoing orders, returns and disputes continue until they are finished. Before deleting, finish your ongoing orders and, if you sell, withdraw the available balance from your wallet. Learn more in the [Privacy Policy](https://jamble.com/privacy).
 
 ## Security tips
 
@@ -80,7 +82,7 @@ Wait for the counter and ask for a new code. Check WhatsApp and SMS, and make su
 Try your phone number first. If you see the sign up for a new account instead of yours, go back and try Google or Apple.
 
 **Can I log in to the Seller Hub with another number?**
-No. Use the same number, or the same Google or Apple account, that you use in the app.
+No. Another number logs in to another account. Use the same number, or the same Google or Apple account, that you use in the app.
 
 **Can I have more than one account?**
 Each phone number, Google account or Apple account is linked to a single Jamble account.

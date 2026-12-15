@@ -12,7 +12,7 @@ last_sync: 2026-08-21T09:33:36Z
 locales:
   pt-br:
     title: 'Cancelamentos'
-    description: 'Como cancelar uma compra da Loja, o que fazer em compras de lives e quando o cancelamento é automático.'
+    description: 'Como cancelar uma compra feita em uma live ou na Loja, até quando dá para cancelar e quando o cancelamento é automático.'
   en:
     title: 'Cancellations'
-    description: 'How to cancel a Loja purchase, what to do for live purchases and when a purchase is canceled automatically.'
+    description: 'How to cancel a purchase made in a live or in the Loja, how long you can cancel and when a purchase is canceled automatically.'

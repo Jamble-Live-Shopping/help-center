@@ -14,7 +14,7 @@ Você não define o frete. A Jamble calcula automaticamente com base em:
 - **Preferência de entrega do comprador**: **Mais barato** ou **Premium**
 - **Quantos itens o comprador leva** com você. Cada item a mais só soma a diferença no frete
 
-O comprador vê o valor do frete antes de pagar e paga no checkout. A comissão da Jamble é calculada sobre o preço do produto, sem incluir o frete.
+O comprador vê o valor do frete antes de pagar e paga no checkout, exceto quando o frete é grátis ou fica mais barato com um cupom ou uma promoção de frete. A comissão da Jamble é calculada sobre o preço do produto, sem incluir o frete.
 
 ## Problemas comuns
 
@@ -31,6 +31,7 @@ O comprador vê o valor do frete antes de pagar e paga no checkout. A comissão 
 2. **Revise suas Preferências de envio.** Se seus itens permitirem, deixe Mini e PAC ligados
 3. **Incentive compras de vários itens.** Na mesma live, o frete dos itens extras é só a diferença
 4. **Explique ao comprador** que o frete depende do peso, do tamanho, da distância e do serviço
+5. **Crie uma promoção de frete.** Em **Marketing**, você pode dar desconto no frete nas suas lives. Veja [Promoções: frete com desconto e battles nas suas lives](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/18669885)
 
 ### "O frete parece barato demais"
 
@@ -42,7 +43,7 @@ O comprador vê o valor do frete antes de pagar e paga no checkout. A comissão 
 
 ### "Compradores diferentes veem fretes diferentes para o mesmo produto"
 
-É normal. O frete depende da distância até cada comprador, da preferência de entrega de cada um e de quantos itens cada um leva.
+É normal. O frete depende da distância até cada comprador, da preferência de entrega de cada um e de quantos itens cada um leva. Um comprador também pode ter um cupom, inclusive de frete grátis, ou aproveitar uma promoção de frete na sua live.
 
 ### "O frete mudou para o mesmo produto"
 
@@ -72,10 +73,10 @@ Se você editar um perfil de envio, os produtos que usam esse perfil também pas
 ## Perguntas frequentes
 
 **Posso definir o preço do frete?**
-Não. O frete é calculado automaticamente.
+Não. O frete é calculado automaticamente. Para baixar o frete dos compradores, você pode criar uma promoção de frete.
 
 **Posso mudar o frete depois da venda?**
-Não. O comprador paga o frete no momento da compra, e esse valor não muda depois.
+Não. O comprador paga o frete no momento da compra, exceto quando o frete é grátis ou fica mais barato com um cupom ou uma promoção de frete. Esse valor não muda depois.
 
 **Por que o frete para algumas regiões é mais caro?**
 O frete depende da distância. Envios para regiões mais distantes costumam custar mais.

@@ -10,7 +10,7 @@ You need:
 
 - A confirmed sale
 - A printer (standard or thermal)
-- Address and label format configured in your shipping preferences
+- Your address saved in **Shipping addresses** (on Android, **Shipping Addresses**)
 
 ## How label generation works
 
@@ -41,7 +41,7 @@ The label is issued in a few seconds. You then find it under **Ver Etiqueta** (s
 
 ### Step 3: Check the label format
 
-If you haven't chosen a default format yet, the app asks you to select one before issuing. Open **Settings > Shipping Preferences > Label Format** and choose one of three options:
+There is always a default format: **Half Page**, unless you chose another one. The app doesn't ask before issuing. To change it, open **Settings** > **Shipping Preferences** > **Label File Type** and choose one of three options:
 
 ![Format selector with Half Page, Full Page and Thermal](./assets/mockups/generate-and-print-shipping-labels__label-format-picker__en__v2.png)
 
@@ -53,7 +53,7 @@ The label appears as a PDF within the app. You can view it, share it to another 
 
 ![Shipping label preview with Print button](./assets/mockups/generate-and-print-shipping-labels__shipping-label-ready__en__v2.png)
 
-The label also arrives in your registered email as a backup.
+The label also arrives in your registered email when the package is a Loja sale with a single item, or when you generate the live's labels with **Generate Shipping Labels** on the live dashboard. For live sales, **Resend Shipping Labels** on the live dashboard sends the email again.
 
 ### Step 5: Stick the label on the package and take it to Correios
 
@@ -65,7 +65,7 @@ In the Seller Hub (jamble.com/seller/dashboard), open **Envios** and use **Impri
 
 ## Label formats
 
-Jamble supports three formats. You set the default in **Shipping Preferences** and all following labels will use that format.
+Jamble supports three formats. You set the default in **Shipping Preferences** > **Label File Type** and all following labels will use that format.
 
 **Half Page (8.5 x 11)**
 - Standard. Works on any regular printer
@@ -111,7 +111,7 @@ Yes. The app generates, views and shares the PDF directly from your phone. To pr
 Yes. Sign in to the Seller Hub, open **Envios** and use **Imprimir Etiqueta**. You don't need to email the PDF to yourself.
 
 **What if the label doesn't generate?**
-Check that your shipping preferences are complete (address, format) and that the invoice step is done. If everything is correct and the button doesn't work, contact support. The most common causes are address validation or temporary system instability.
+Check that your address is saved in **Shipping addresses** (on Android, **Shipping Addresses**) and that the invoice step is done. If everything is correct and the button doesn't work, contact support. The most common causes are address validation or temporary system instability.
 
 **Can I regenerate a label?**
 If the first one came out poorly printed or expired, it may be possible to regenerate it. Contact support to request a replacement label.
@@ -121,4 +121,4 @@ Yes. Every label includes the Correios number and barcode. You and the buyer use
 
 ## Need help?
 
-Talk to us through the app's chat or by email at support@jambleapp.com.
+Talk to us through the app's chat or by email at support@jamble.com.

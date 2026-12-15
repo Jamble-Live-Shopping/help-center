@@ -56,7 +56,7 @@ Os cupons dão desconto no frete e são aplicados automaticamente no checkout. P
 
 ## Como indico amigos?
 
-No app, abra **Indicar compradores** e compartilhe o seu link ou código de convite. Os valores e as condições aparecem nessa tela. Veja [Programa de Indicação para Compradores](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14975215).
+No app, abra **Convide Amigos** nos ajustes e compartilhe o seu link ou código de convite. Os valores e as condições aparecem nessa tela. Veja [Programa de Indicação para Compradores](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14975215).
 
 ## Para que servem as gems?
 

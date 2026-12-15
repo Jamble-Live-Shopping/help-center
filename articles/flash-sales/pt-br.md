@@ -26,17 +26,17 @@ Ao criar ou editar uma listagem, selecione **Comprar agora** como modo de venda.
 
 ![Tela do modo de venda Comprar agora com toggle Venda relâmpago ativo, campos de Desconto e Duração visíveis](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/flash-sales__flash-sales-config__pt-br__v2.png)
 
-A seção mostra três campos a preencher quando o toggle **Venda relâmpago** está ligado.
+Com o toggle **Venda relâmpago** ligado, você preenche o preço e os dois novos campos.
 
 - **Preço.** O preço cheio do produto. O desconto é calculado a partir daqui.
-- **Desconto (%).** A porcentagem de desconto. Você pode definir qualquer valor entre 10 e 90 por cento. Em um produto de R$ 200,00 com 30 por cento de desconto, o comprador paga R$ 140,00.
-- **Duração (segundos).** Quanto tempo a venda relâmpago dura. Você escolhe dentro dos limites mostrados no app.
+- **Desconto (%)** no iPhone, **Desconto** no Android. A porcentagem de desconto. Você pode definir qualquer valor entre 10 e 90 por cento. Em um produto de R$ 200,00 com 30 por cento de desconto, o comprador paga R$ 140,00.
+- **Temporizador** no iPhone, **Duração** no Android. Quanto tempo a venda relâmpago dura, em segundos. Você escolhe dentro dos limites mostrados no app.
 
 Salve a listagem. A venda relâmpago está configurada e pronta para ser ativada durante seu show.
 
 ## Inicie a venda relâmpago durante o show
 
-Quando estiver ao vivo, encontre o produto na sua lista e toque em **Start**. Como esse produto tem a venda relâmpago ativada, o app mostra uma escolha.
+Quando estiver ao vivo, encontre o produto na sua lista e toque em **Iniciar**. Como esse produto tem a venda relâmpago ativada, o app mostra uma escolha.
 
 ![Alerta nativo do iOS perguntando Começar como uma venda rápida ou comprar agora, com três opções: Venda relâmpago, Comprar agora e Mais tarde](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/flash-sales__flash-sale-mode-picker__pt-br__v2.png)
 
@@ -120,4 +120,4 @@ Não. O desconto e a duração são definidos quando você cria a listagem. Para
 
 ## Precisa de ajuda?
 
-Entre em contato pelo chat do app ou envie um email para support@jambleapp.com.
+Entre em contato pelo chat do app ou envie um email para support@jamble.com.

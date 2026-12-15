@@ -46,11 +46,11 @@ You can look for a product with **Pesquisar uma listagem** (Search for a listing
 
 ### Add products during the live
 
-![Menu with the options New Quickie Listing, Clone Past Shows Listings and Cancel](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/livestream-tools-everything-you-can-do-while-hosting__add-products-sheet__en__v3.png)
+![Menu with the options New Quickie Listing, Clone listings and Cancel](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/livestream-tools-everything-you-can-do-while-hosting__add-products-sheet__en__v3.png)
 
 Tap the **+** button and choose:
 - **Nova listagem rápida** (New quick listing): creates a product without leaving the live
-- **Clonar listagens de lives anteriores** (Clone listings from past lives): brings products from a past live
+- **Clonar anúncios** (Clone listings): opens a screen to clone products from your shop or from past lives
 
 ## Sales
 
@@ -127,7 +127,7 @@ The dashboard shows the live summary (total sold, value after fees, items sold, 
 ## Frequently asked questions
 
 **Can I add products while the live is running?**
-Yes. Tap **+** and create a **Nova listagem rápida** (New quick listing) or clone products from a past live.
+Yes. Tap **+** and create a **Nova listagem rápida** (New quick listing) or tap **Clonar anúncios** (Clone listings) to bring in products from your shop or from a past live.
 
 **Can I run two offer sales at the same time?**
 No. Only one sale is featured at a time. **Comprar Agora** (Buy it now) items with stock stay available while you present another product.

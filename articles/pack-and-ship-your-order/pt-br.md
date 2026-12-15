@@ -14,9 +14,9 @@ Você precisa de:
 
 ## Seu prazo para enviar
 
-O prazo para enviar costuma ser de cerca de 10 dias depois que a venda é confirmada. Em situações excepcionais, como uma greve dos Correios, ele pode ser estendido para até 20 dias. O prazo exato aparece sempre no pedido, em Prazo de envio.
+O prazo para enviar aparece no pedido, em Prazo de envio. Hoje, ele é de 20 dias a partir da confirmação da venda.
 
-Se o prazo passar, o pedido mostra **Envio atrasado**. Você ainda pode enviar, mas faça isso o quanto antes: depois de alguns dias, a venda é cancelada e o comprador é reembolsado automaticamente.
+Se o prazo passar, o pedido aparece como **Envio atrasado**. Você ainda pode enviar, mas faça isso o quanto antes: se o pacote não for postado em 5 dias, ele é cancelado e o comprador é reembolsado.
 
 ## Passo 1: Encontre o pacote
 
@@ -67,7 +67,7 @@ Quando os Correios registram o pacote, o pedido passa para **Enviado** e o rastr
 
 ## Passo 7: Conclusão do pedido
 
-Depois da entrega, o comprador pode confirmar que recebeu. Se ele não confirmar, o pedido é concluído automaticamente alguns dias depois da entrega. Com o pedido concluído, o valor segue para a sua carteira. Saiba mais em [Como você recebe seus ganhos](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288155).
+Depois da entrega, o comprador pode confirmar que recebeu. Se ele não confirmar, o pedido é concluído automaticamente alguns dias depois da entrega. Com o pedido concluído, o valor segue para a sua carteira. Os vendedores habilitados pela Jamble ao repasse antecipado podem ter os valores liberados a partir do envio do produto. Saiba mais em [Como você recebe seus ganhos](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288155).
 
 ## Boas práticas
 

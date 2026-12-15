@@ -47,7 +47,7 @@ Tudo fica sincronizado com o app, então você pode começar no celular e contin
 
 Baixe a Jamble na App Store (iPhone) ou Google Play Store (Android). Abra o app e comece o cadastro.
 
-![Tela de boas-vindas da Jamble com opções de cadastro por email e telefone](./assets/mockups/start-selling-on-jamble__welcome-jamble__pt-br.png)
+![Tela de boas-vindas da Jamble para criar a conta por telefone, Google ou Apple](./assets/mockups/start-selling-on-jamble__welcome-jamble__pt-br.png)
 
 O fluxo é rápido:
 
@@ -158,7 +158,7 @@ Você não precisa mostrar o rosto. Muitos vendedores apontam a câmera só para
 
 Assim que a live termina, toque em **Meu painel de controle** para ver o painel da live, com todas as vendas e pacotes. Confirme as vendas em **Confirmar Vendas** dentro do tempo mostrado no painel. Só depois disso você pode comprar as etiquetas. Se você não confirmar a tempo, as vendas são canceladas e os compradores são reembolsados. Você também encontra seus pacotes em **Envios**, no app e no Seller Hub. As vendas da **Loja** precisam ser confirmadas por você dentro do prazo mostrado no app.
 
-O prazo para enviar costuma ser de cerca de 10 dias depois que a venda é confirmada. Em situações excepcionais, como uma greve dos Correios, ele pode ser estendido para até 20 dias. O prazo exato aparece sempre no pedido, em **Prazo de envio**.
+O prazo para enviar aparece no pedido, em **Prazo de envio**. Hoje, ele é de 20 dias a partir da confirmação da venda.
 
 Para cada pacote:
 
@@ -213,11 +213,11 @@ A comissão padrão da Jamble é de 10% sobre o preço do produto vendido. A tax
 Primeiro, o pedido precisa estar concluído e o pagamento liberado. Depois, você solicita o saque do saldo disponível e acompanha o processamento na carteira. [Veja as etapas de pagamento e saque](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/14288155).
 
 **Posso vender qualquer coisa?**
-A Jamble foca em colecionáveis (Pokémon TCG, Hot Wheels, One Piece TCG, Magic, diecast, etc.). Itens ilegais, falsificados ou perigosos não são permitidos. Confira os Termos de Uso, seção 10 sobre uso aceitável.
+A Jamble foca em colecionáveis (Pokémon TCG, Hot Wheels, One Piece TCG, Magic, diecast, etc.). Itens ilegais, falsificados ou perigosos não são permitidos. Confira os Termos de Uso, seção 7 sobre uso aceitável.
 
 **Quem paga o frete?**
 O comprador paga o frete. O custo é calculado automaticamente com base no tamanho do pacote e na localização do comprador.
 
 ## Precisa de ajuda?
 
-Fale com a gente pelo chat do app ou envie um email para [support@jambleapp.com](mailto:support@jambleapp.com).
+Fale com a gente pelo chat do app ou envie um email para [support@jamble.com](mailto:support@jamble.com).

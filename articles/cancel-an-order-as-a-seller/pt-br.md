@@ -29,9 +29,9 @@ Você tem alguns dias depois do fim da live para confirmar, e o tempo restante a
 
 Depois que todas as vendas do pacote são confirmadas, você pode gerar a etiqueta e enviar. Se você recusar uma venda, o comprador é reembolsado. Essa ação não pode ser desfeita.
 
-Você também pode abrir a venda em **Ajustes** > **Minhas vendas** e usar os botões **Confirmar** ou **Recusar** no fim da tela.
+Você também pode abrir a venda em **Ajustes** > **Minhas vendas** e usar os botões **Confirmar** ou **Rejeitar** no fim da tela.
 
-Enquanto você ainda não confirmou, o comprador pode cancelar o pedido da Loja pelo app. Nesse caso, a venda some das suas vendas pendentes e o comprador é reembolsado.
+Enquanto você ainda não confirmou, o comprador pode cancelar o pedido pelo app, seja da live ou da Loja. Nesse caso, a venda some das suas vendas pendentes e o comprador é reembolsado.
 
 ## Cancelar uma venda já confirmada
 
@@ -73,9 +73,9 @@ Se o pacote já foi postado, o cancelamento pelo app pode não estar disponível
 
 ## Cancelamento automático por atraso no envio
 
-O prazo para enviar costuma ser de cerca de 10 dias depois que a venda é confirmada. Em situações excepcionais, como uma greve dos Correios, ele pode ser estendido para até 20 dias. O prazo exato aparece sempre no pedido, em Prazo de envio.
+O prazo para enviar aparece no pedido, em Prazo de envio. Hoje, ele é de 20 dias a partir da confirmação da venda.
 
-Se o prazo passar, o pedido mostra **Envio atrasado**. Se o item continuar sem ser postado alguns dias depois, a venda é cancelada e o comprador é reembolsado automaticamente.
+Se o prazo passar, o pedido aparece como **Envio atrasado** e, se o pacote não for postado em 5 dias, ele é cancelado e o comprador é reembolsado.
 
 ## Dicas importantes
 
@@ -97,7 +97,7 @@ Não. A confirmação só fica disponível depois que a live termina.
 A venda é cancelada quando o prazo mostrado no app termina, e o comprador é reembolsado.
 
 **O comprador pode cancelar?**
-Sim, em pedidos da Loja, enquanto você ainda não confirmou a venda. Compras feitas na live não podem ser canceladas pelo comprador no app.
+Sim. O comprador pode cancelar qualquer compra, inclusive uma compra feita na live, até o envio. Enquanto você ainda não confirmou a venda, ele cancela pelo app. Depois disso, ele pede o cancelamento a você pelo chat ou ao suporte.
 
 **Cancelar prejudica minha conta?**
 Um cancelamento pontual por um motivo real é normal. Cancelamentos frequentes podem levar a restrições na conta.

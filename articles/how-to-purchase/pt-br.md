@@ -101,7 +101,7 @@ Exemplo: a oferta atual é R$ 10 e você define uma Oferta máxima de R$ 20. Se 
 
 ## Pré-oferta
 
-Em alguns produtos de lives agendadas, o vendedor permite fazer uma **Pré-oferta** antes de a live começar. Você escolhe o seu valor máximo e, quando a venda desse produto começa, a sua Pré-oferta funciona como uma Oferta máxima. Você só paga se ganhar a venda.
+Em alguns produtos de lives agendadas, o vendedor permite fazer uma **Pré-oferta** antes de a venda desse produto começar, mesmo com a live já em andamento. Você escolhe o seu valor máximo e, quando a venda desse produto começa, a sua Pré-oferta funciona como uma Oferta máxima. Depois de enviada, a Pré-oferta não pode ser retirada, só aumentada. Você só paga se ganhar a venda.
 
 ## O cronômetro
 
@@ -109,11 +109,13 @@ Em alguns produtos de lives agendadas, o vendedor permite fazer uma **Pré-ofert
 - **Morte súbita:** o cronômetro não muda. Quando chega a zero, a venda acaba
 - **Comprar agora:** não há disputa. Quem comprar primeiro leva, pelo preço fixo
 
-Vence quem tiver a maior oferta quando o tempo acabar. Se duas ofertas tiverem o mesmo valor, vale a que chegou primeiro.
+Quando o tempo acaba, a maior oferta é enviada ao vendedor. Se duas ofertas tiverem o mesmo valor, vale a que chegou primeiro.
 
 ## Depois de ganhar
 
 Você tem alguns minutos para concluir o pagamento, no cartão ou no Pix. Se o pagamento não for concluído a tempo, a compra é cancelada.
+
+A compra só é fechada quando o vendedor confirma a venda, depois da live. Se ele não confirmar, o valor volta inteiro para você.
 
 ## Comprar sem live
 

@@ -97,7 +97,7 @@ Você precisará preencher uma inscrição rápida e, após a aprovação e o ca
 2. **Ative sua carteira.** Siga o link enviado pela Jamble no WhatsApp. Escolha pessoa física (CPF) ou pessoa jurídica (CNPJ/MEI), preencha o cadastro e os dados bancários. Se for solicitada verificação de identidade, conclua essa etapa pelo link oficial e acompanhe o resultado. Enviar os dados não significa que a carteira já está ativa.
 3. **Prepare sua primeira live.** Com a carteira ativa, confira o endereço e as preferências de envio, cadastre os produtos, agende a live e teste o modo de prática. Na hora marcada, abra a live e inicie a transmissão.
 
-**Não recebi a mensagem ou fiquei travado.** Abra sua carteira no app para conferir se há uma ação pendente. Você também pode verificar as mensagens da Jamble no aplicativo ou procurar o suporte em Perfil > Configurações > Contatar o suporte ao cliente. Não precisa preencher novamente o formulário só porque não recebeu o WhatsApp.
+**Não recebi a mensagem ou fiquei travado.** Abra sua carteira no app para conferir se há uma ação pendente. Você também pode verificar as mensagens da Jamble no aplicativo ou procurar o suporte em Perfil > Configurações > **Contate o suporte**. Não precisa preencher novamente o formulário só porque não recebeu o WhatsApp.
 
 ​
 
@@ -159,7 +159,7 @@ Quando o vendedor inicia a venda, os compradores enviam ofertas até o cronômet
 
 ​
 
-Quando o tempo termina, a maior oferta vence e o comprador conclui o pagamento, no Pix ou no cartão.
+Quando o tempo acaba, a maior oferta é enviada a você e o comprador conclui o pagamento, no Pix ou no cartão. A venda só é fechada quando você a confirma em **Confirmar Vendas**, depois da live.
 
 ​
 
@@ -198,7 +198,7 @@ Os vendedores são responsáveis por:
 - Confirmar as vendas. As vendas da live são confirmadas no painel da live, em **Confirmar Vendas**, depois que a live termina. As vendas da Loja são confirmadas uma a uma, em **Revisar vendas pendentes**
 - Selecionar a preferência de nota fiscal
 - Gerar a etiqueta de envio
-- Postar os itens dentro do prazo. Ele costuma ser de cerca de 10 dias depois da confirmação, e pode chegar a até 20 dias em situações excepcionais, como uma greve dos Correios. O prazo exato aparece no pedido, em **Prazo de envio**
+- Postar os itens dentro do prazo. O prazo para enviar aparece no pedido, em **Prazo de envio**. Hoje, ele é de 20 dias a partir da confirmação da venda
 
 1. Confira os itens de cada pedido e confirme as vendas primeiro, dentro do tempo mostrado no app.
 2. Preencha as informações fiscais solicitadas no app, conforme o seu cadastro.
@@ -212,7 +212,7 @@ Os vendedores são responsáveis por:
 
 ## Como recebo pelos meus pedidos?
 
-Seus ganhos ficam disponíveis para saque quando **o pedido estiver concluído e o pagamento estiver liberado**. A confirmação da entrega, sozinha, não significa que o dinheiro já caiu na sua conta bancária.
+Seus ganhos ficam disponíveis para saque quando **o pedido estiver concluído e o pagamento estiver liberado**. A confirmação da entrega, sozinha, não significa que o dinheiro já caiu na sua conta bancária. Os vendedores habilitados pela Jamble ao repasse antecipado podem ter os valores liberados a partir do envio do produto.
 
 ​
 
@@ -245,7 +245,7 @@ Para uma resolução mais rápida, forneça sempre descrições precisas e fotos
 
 ## Como entro em contato com o suporte do Jamble?
 
-Acesse Perfil > Configurações > Contatar o suporte ao cliente.
+Acesse Perfil > Configurações > **Contate o suporte**.
 
 ---
 
@@ -255,7 +255,7 @@ Acesse Perfil > Configurações > Contatar o suporte ao cliente.
 
 ## Posso vender pelo computador?
 
-Sim. Pelo **Seller Hub**, em jamble.com/seller/dashboard, você cria produtos, agenda e faz lives, confirma vendas, imprime etiquetas e saca seus ganhos, tudo pelo navegador. Você entra com o mesmo telefone da sua conta no app. [Veja como usar o Seller Hub](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588489).
+Sim. Pelo **Seller Hub**, em jamble.com/seller/dashboard, você cria produtos, agenda e faz lives, confirma vendas, imprime etiquetas e saca seus ganhos, tudo pelo navegador. Você entra com o mesmo telefone da sua conta no app, ou com a sua conta Google ou Apple, se for a que você usa no app. [Veja como usar o Seller Hub](https://intercom.help/jamble-bb4bea116bbe/pt-BR/articles/17588489).
 
 ​
 

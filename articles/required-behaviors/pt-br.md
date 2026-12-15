@@ -29,6 +29,10 @@ Assédio, intimidação, informações enganosas ou comportamentos que atrapalha
 - Abrir ao vivo somente os itens com abertura autorizada pelo comprador
 - Confirmar as vendas da Loja dentro do prazo mostrado no app
 - Enviar os pedidos dentro do prazo que aparece no pedido, em **Prazo de envio**
+- Não divulgar outros canais de venda nas lives, nos anúncios ou nos chats, nem convidar compradores a comprar ou pagar fora do Jamble
+- Não colocar nos pacotes folhetos, cupons ou bilhetes que convidem o comprador a fazer pedidos fora do Jamble
+
+Vender em outros canais é permitido. O que não é permitido é usar o Jamble para levar compradores até eles.
 
 ## Responsabilidades de quem compra
 

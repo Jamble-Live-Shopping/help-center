@@ -2,7 +2,7 @@
 
 ## O que você vai aprender
 
-As Ofertas em tempo real são o coração das vendas ao vivo na Jamble. Quando você inicia uma venda durante a live, os compradores competem fazendo ofertas, e a oferta mais alta vence. Este guia mostra como funciona, da configuração do produto ao pagamento do comprador.
+As Ofertas em tempo real são o coração das vendas ao vivo na Jamble. Quando você inicia uma venda durante a live, os compradores competem fazendo ofertas, e a maior oferta é enviada a você. Este guia mostra como funciona, da configuração do produto ao pagamento do comprador.
 
 ## Antes de começar
 
@@ -14,7 +14,7 @@ As Ofertas em tempo real são o coração das vendas ao vivo na Jamble. Quando v
 
 Quando você adiciona um produto à live, escolhe um modo de venda:
 
-- **Oferta em tempo real:** os compradores competem com ofertas, o cronômetro estende quando chegam ofertas no final, e a oferta mais alta vence
+- **Oferta em tempo real:** os compradores competem com ofertas, o cronômetro estende quando chegam ofertas no final, e a maior oferta é enviada a você
 - **Morte súbita:** igual à Oferta em tempo real, mas o cronômetro **não** estende. Quando o tempo acaba, a venda termina
 - **Comprar agora:** preço fixo, o comprador compra na hora pelo valor que você definiu
 
@@ -24,10 +24,10 @@ Este artigo fala dos dois modos com ofertas: **Oferta em tempo real** e **Morte 
 
 Ao criar ou editar o produto, escolha **Oferta em tempo real** ou **Morte súbita** como modo de venda e preencha:
 
-![Tela Modo de venda com Oferta em tempo real selecionada, campos Preço inicial e Duração visíveis](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/how-real-time-offers-work__sell-mode-picker__pt-br__v3.png)
+![Tela Modo de venda com Oferta em tempo real selecionada, campos de preço inicial e de tempo visíveis](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/how-real-time-offers-work__sell-mode-picker__pt-br__v3.png)
 
-- **Preço inicial:** o valor da primeira oferta. O mínimo é R$ 5
-- **Timer:** quanto tempo a venda dura, em segundos
+- **Começar em** no iPhone, **Começa em** no Android: o valor da primeira oferta. O mínimo é R$ 5
+- **Temporizador** no iPhone, **Duração** no Android: quanto tempo a venda dura, em segundos
 
 ## Passo 2: inicie a venda durante a live
 
@@ -57,9 +57,9 @@ Se duas ofertas tiverem o mesmo valor, vale a que chegou primeiro.
 
 Quando o cronômetro chega a zero:
 
-- A oferta mais alta vence
-- O comprador vencedor tem alguns minutos para concluir o pagamento, no Pix ou no cartão
-- A venda aparece na sua lista de vendas. Depois que a live termina, você confirma as vendas no painel da live, em **Confirmar Vendas**, dentro do tempo mostrado ali
+- A maior oferta é enviada a você
+- O valor é cobrado automaticamente no meio de pagamento salvo do comprador. Se essa cobrança não der certo, ele tem alguns minutos para concluir o pagamento, no Pix ou no cartão
+- A venda aparece na sua lista de vendas. Ela só é fechada quando você a confirma no painel da live, em **Confirmar Vendas**, depois da live e dentro do tempo mostrado ali
 
 Se o pagamento não for concluído a tempo, a venda é cancelada e você pode colocar o produto à venda de novo. Se ninguém ofertar, o produto fica sem vender e pode ser iniciado de novo depois.
 
@@ -72,7 +72,7 @@ As pré-ofertas só estão disponíveis quando a quantidade do produto é **1**.
 ## Dicas importantes
 
 - **Comece com um preço inicial baixo.** R$ 5 atrai mais ofertas, e a competição empurra o preço final para cima
-- **Mas só use um preço que você aceite.** Se só uma pessoa ofertar, o produto é vendido por esse valor
+- **Mas só use um preço que você aceite.** Se só uma pessoa ofertar, a oferta dela, nesse valor, é a que chega para você confirmar
 - **Fale enquanto o cronômetro roda.** Descreva o produto e incentive o público
 - **Misture os dois modos na mesma live** para variar o ritmo
 - **De 15 a 30 segundos costuma funcionar bem.** Curto demais e o público não reage, longo demais e perde o interesse
@@ -99,7 +99,7 @@ A venda é cancelada e você pode colocar o produto à venda de novo.
 Não. Uma venda fica em andamento por vez na tela. Os produtos de **Comprar agora** que você já mostrou continuam disponíveis para compra na sua live enquanto houver estoque.
 
 **Tem comissão nas vendas?**
-Sim. A comissão padrão da Jamble é de 10% sobre o preço final, em qualquer modo de venda. Ela é descontada antes de o valor entrar na sua carteira.
+Sim. A comissão padrão da Jamble é de 10% sobre o preço do produto, sem contar o frete. A sua taxa aparece no app e pode ser menor em campanhas. Ela é descontada antes de o valor entrar na sua carteira.
 
 ## Precisa de ajuda?
 

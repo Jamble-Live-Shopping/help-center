@@ -14,7 +14,10 @@ Em algumas lives, o vendedor abre ao vivo os itens comprados, como boosters, pac
 2. Em produtos que o vendedor marcou para abertura ao vivo, o app pergunta: **Permitir a abertura deste item ao vivo?**
 3. Toque em **Abrir** para que o vendedor abra o item na live, ou escolha não abrir para receber o item lacrado.
 
-A escolha é feita para cada compra e você tem poucos segundos para responder. Se você não responder, o item fica lacrado.
+Sem uma preferência para a live, a escolha é feita para cada compra e você tem poucos segundos para responder. Se você não responder, o item fica lacrado.
+
+**Escolher para a live toda**
+Você também pode escolher uma vez para a live inteira. Na live, abra **Meus dados nesta live** > **Abertura de produtos** e escolha **Perguntar a cada compra**, **Abrir na live** ou **Manter lacrado**. Com **Abrir na live** ou **Manter lacrado**, a escolha vale para cada compra elegível dessa live e o app não pergunta mais. Com **Perguntar a cada compra**, o app pergunta a cada compra, como descrito acima.
 
 O vendedor vê a sua escolha na lista de itens vendidos, como **Aberto** ou **Lacrado**, e só pode abrir o item se você autorizou.
 

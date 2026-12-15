@@ -21,7 +21,7 @@ When the same buyer buys several of your items, Jamble groups them into one **pa
 
 Bundling is automatic. You do not need to do anything.
 
-- **In a live:** the items the same buyer gets from you in the same live go into the same parcel
+- **In a live:** the items the same buyer gets from you in the same live go into the same parcel. If there are many items or large ones, the app can split that shipment into a few parcels, each with its own label
 - **In different lives:** each live creates its own parcels
 - **In the Loja:** each purchase completed at checkout with you becomes one shipment. If there are many or large items, the app can split this shipment into a few parcels, each with its own label
 - **Different buyers:** each buyer has their own parcel
@@ -43,7 +43,7 @@ You generate **one label per parcel**, not one per item.
 3. Complete the invoice step, if you see **Adicionar NF** (Add invoice) or **Isentar NF** (Exempt invoice)
 4. Tap **Adicionar Etiqueta** (Add label) and then open it with **Ver Etiqueta** (See label)
 
-In the live dashboard, you can also generate the labels for all parcels at once. In the Seller Hub, use **Envios** and **Imprimir Etiqueta** (Print label). See [Generate and print shipping labels](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288141).
+In the live dashboard, you can also generate the labels for all parcels at once. Parcels that still need a nota fiscal are left out: complete their nota fiscal and generate those labels afterwards. In the Seller Hub, use **Envios** and **Imprimir Etiqueta** (Print label). See [Generate and print shipping labels](https://intercom.help/jamble-bb4bea116bbe/en/articles/14288141).
 
 **Golden rule:** all items in the parcel go together in the same box, with the parcel's label.
 
@@ -66,7 +66,7 @@ It leaves the parcel and the buyer is refunded for it. The other items stay toge
 One per parcel. All items in the parcel go together.
 
 **What if the items do not fit in one box?**
-Contact support before generating the label.
+The app already splits the items into a few parcels when they don't fit in one, each with its own label. If there is still a problem, contact support before generating the label.
 
 **Can items from different lives go together?**
 No. Each live creates its own parcels.

@@ -30,9 +30,11 @@ In more serious cases, Jamble may limit account features, suspend the account fo
 
 ## What can lead to a restriction
 
-Jamble may take action when it identifies signs of fraud or misuse, such as payments that are not completed, accounts created to get around the rules or purchases made with other people's details. Measures are proportional to the situation and may be applied without prior notice to protect the community.
+Jamble may take action when it identifies signs of fraud or misuse, such as payments that are not completed, accounts created to get around the rules or purchases made with other people's details. Measures are proportional to the situation. During a review, a temporary measure may be applied first, as a precaution. Jamble tells you the measure and the reason.
 
-For security reasons, Jamble does not disclose the criteria used in these checks.
+Some of these checks are automated. They take into account, for example, the history of incidents and chargebacks (card purchase disputes), and the age and activity of the account.
+
+Accounts that use the same device or the same network may be treated as linked. A measure taken against one of them may affect the others, including when people in the same household share a device.
 
 ## How to protect yourself
 
@@ -57,7 +59,7 @@ For some purchases, the only option available may be Pix. You can complete the p
 The app shows until when purchases are paused. If you think this is a mistake, contact support through the in-app chat.
 
 **Why was my account restricted?**
-For security reasons, the details of these checks are not disclosed. If you believe there was a mistake, contact support and explain the situation.
+Jamble tells you the measure and the reason. You can challenge it through support, within the time given in the notice, and ask for a person to review an automated decision by writing to support@jamble.com: you get an answer within 15 days.
 
 ## Need help?
 

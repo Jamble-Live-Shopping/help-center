@@ -26,15 +26,13 @@ Tudo começa na mesma tela, **Clonar anúncios**:
 
 As duas origens funcionam antes da live e durante a live.
 
-**Onde está disponível:** a origem **Da sua Loja** está no app para iPhone e no Seller Hub. No app para Android, por enquanto, você só pode clonar de lives anteriores.
+**Onde está disponível:** as duas origens estão no app para iPhone, no app para Android e no Seller Hub.
 
 ## Onde encontrar
 
 **No app:** abra a sua live e toque no botão **+**. Você verá um menu de ações. Toque em **Clonar anúncios**. Você também encontra **Clonar anúncios** logo depois de criar uma live.
 
 ![Menu de ações do iOS com três opções para adicionar produtos à live: Nova listagem rápida, Clonar anúncios e Cancelar](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/cloning-items__add-products-action-sheet__pt-br__v3.png)
-
-No Android, use a opção de clonar de shows anteriores, no mesmo menu.
 
 **No Seller Hub:** abra a live e clique em **Clonar anúncios**.
 
@@ -61,13 +59,22 @@ Toque em uma live para ver seus produtos. A tela **Selecionar listagens** mostra
 
 ![Tela Selecionar listagens com detalhes do show Fashion Finds Friday no topo, três produtos (Nike Air Max 90 selecionado, Camiseta vintage não selecionada, Calça Levis 501 marcada como Added) e botão Clone na parte inferior](https://raw.githubusercontent.com/Jamble-Live-Shopping/help-center/main/assets/mockups/cloning-items__select-listings__pt-br__v2.png)
 
-Toque em um produto para selecioná-lo, uma marca de seleção aparece. Produtos que já foram clonados para a sua live atual aparecem acinzentados com **(Added)** e não podem ser selecionados novamente.
+Toque em um produto para selecioná-lo, uma marca de seleção aparece. Produtos que já foram clonados para a sua live atual aparecem acinzentados com **(Adicionado)** e não podem ser selecionados novamente.
 
 Você pode voltar e selecionar produtos de **várias lives** antes de clonar. O contador na parte inferior mostra quantos produtos você selecionou no total.
 
 ### Passo 3: Clone os produtos
 
 Quando terminar de selecionar, toque em **Clonar N anúncios** na parte inferior (onde N é o número de produtos selecionados). Os produtos selecionados são copiados para a sua live.
+
+## Clonar um produto da lista da live
+
+Na lista de produtos da sua live, cada card de produto também tem a opção **Clonar**:
+
+- **Produto que ainda vai entrar ou não vendido:** Clonar cria uma cópia do produto na mesma live
+- **Produto vendido e pago:** Clonar anuncia o item de novo, como um produto novo na mesma live
+
+O original não muda. **No Seller Hub**, a mesma ação se chama **Duplicar**, no menu de cada produto em **Catálogo**: o produto é duplicado na mesma live em que já está.
 
 ## O que é copiado quando você clona
 
@@ -96,7 +103,7 @@ O clone é um **produto novo** na sua live. Você pode editar qualquer campo no 
 
 ## Regras e limitações
 
-- **Você não pode clonar o mesmo produto duas vezes** na mesma live. Se um produto já foi clonado para a sua live atual, ele aparece acinzentado com **(Added)** e não pode ser selecionado novamente
+- **Na tela Clonar anúncios, você não pode escolher o mesmo produto duas vezes** para a mesma live. Se um produto já foi clonado para a sua live atual, ele aparece acinzentado com **(Adicionado)** e não pode ser selecionado novamente
 - **Você pode selecionar de várias lives.** Navegue por diferentes lives e selecione produtos de cada uma antes de clonar todos de uma vez
 - **Não é possível clonar para uma live que já terminou**
 - **Edições em um clone são independentes.** Mudar o preço, título ou qualquer detalhe em um produto clonado não afeta o original
@@ -120,7 +127,7 @@ Não. Você só pode clonar seus próprios produtos, das suas lives e da sua Loj
 Sim. Você pode clonar da sua Loja e de lives anteriores enquanto está ao vivo. Isso é útil se esqueceu de adicionar um produto ou se um comprador pergunta sobre algo de uma live anterior.
 
 **Por que não vejo a opção Da sua Loja?**
-Ela aparece só quando você tem anúncios na sua Loja. No app para Android, ela ainda não está disponível: use o app para iPhone ou o Seller Hub.
+Ela aparece só quando você tem anúncios na sua Loja.
 
 **Posso clonar um produto e mudar o modo de venda?**
 Sim. Depois de clonar, você pode editar o clone e mudar qualquer campo, incluindo o modo de venda. Por exemplo, você pode clonar um produto Comprar agora e mudar para Ofertas em tempo real.
@@ -130,4 +137,4 @@ Nada acontece com o clone. Uma vez que um produto é clonado, ele é um anúncio
 
 ## Precisa de ajuda?
 
-Entre em contato pelo chat do app ou envie um email para support@jambleapp.com.
+Entre em contato pelo chat do app ou envie um email para support@jamble.com.

@@ -164,4 +164,4 @@ Sim. As mensagens funcionam nas duas plataformas. Alguns detalhes mudam, como o 
 
 ## Precisa de ajuda?
 
-Entre em contato pelo chat do app ou envie um email para support@jambleapp.com.
+Entre em contato pelo chat do app ou envie um email para support@jamble.com.
